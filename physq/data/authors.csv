@@ -1,8 +1,8 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:stefano-markidis-dblpcfxcaga,Stefano Markidis,,3,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
-name:erik-m-asgrim-dblpecfxadbh,Erik M. Åsgrim,,1,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
-name:frej-larssen-dblpedhxjabj,Frej Larssen,,1,0,0,0,2026,2026,2026,2,0,high,one spelling of the name
-name:ivy-peng-dblpbgfxaaid,Ivy Peng,,1,0,0,0,2026,2026,2026,2,0,high,one spelling of the name
-name:marco-pasquale-dblpecdxeidf,Marco Pasquale,,1,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
-name:oscar-quevedo-teruel-dblpecxbaiag,Oscar Quevedo-Teruel,,1,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
-name:qingxin-yang-dblpbfxfgbc,Qingxin Yang,,1,0,0,0,2026,2026,2026,1,0,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:stefano-markidis-dblpcfxcaga,Stefano Markidis,,3,0,0,0,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
+name:erik-m-asgrim-dblpecfxadbh,Erik M. Åsgrim,,1,0,0,0,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:frej-larssen-dblpedhxjabj,Frej Larssen,,1,0,0,0,0,0,0,2026,2026,2026,2,0,high,one spelling of the name
+name:ivy-peng-dblpbgfxaaid,Ivy Peng,,1,0,0,0,0,0,0,2026,2026,2026,2,0,high,one spelling of the name
+name:marco-pasquale-dblpecdxeidf,Marco Pasquale,,1,0,0,0,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:oscar-quevedo-teruel-dblpecxbaiag,Oscar Quevedo-Teruel,,1,0,0,0,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:qingxin-yang-dblpbfxfgbc,Qingxin Yang,,1,0,0,0,0,0,0,2026,2026,2026,1,0,high,one spelling of the name

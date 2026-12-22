@@ -1,7 +1,7 @@
-edition,year,kind,title,people,session,programme
-1,2026,talk,A First Step Towards Unifying Benchmark Descriptions,Jayesh Badwaik; Andreas Herten,,rshpcbench2026.txt
-1,2026,talk,Continuous Benchmarking for Production HPC Centers,Parikshit Ardhapurkar; Sanjay Wandhekar,,rshpcbench2026.txt
-1,2026,talk,Phoeni6: A Container-Based Framework for Reproducible and Fair Energy Comparison of AI Workloads,Antônio Oliveira-Filho; Wellington Silva-de-Souza; Carlos A. Valderrama Sakuyama; Samuel Xavier-de-Souza,,rshpcbench2026.txt
-1,2026,talk,Reflections on Building Portable Benchmark Frameworks,Tuomas Koskela,,rshpcbench2026.txt
-1,2026,panel,Speaker Panel and Open Discussion,Olga Pearce,,rshpcbench2026.txt
-1,2026,paper,On Similarity of Computational Kernels in our Codes and Proxies,Michael McKinsey; Stephanie Brink; Olga Pearce,,rshpcbench2026.txt
+edition,year,kind,title,people,session,track,programme
+1,2026,talk,A First Step Towards Unifying Benchmark Descriptions,Jayesh Badwaik; Andreas Herten,,,rshpcbench2026.txt
+1,2026,talk,Continuous Benchmarking for Production HPC Centers,Parikshit Ardhapurkar; Sanjay Wandhekar,,,rshpcbench2026.txt
+1,2026,talk,Phoeni6: A Container-Based Framework for Reproducible and Fair Energy Comparison of AI Workloads,Antônio Oliveira-Filho; Wellington Silva-de-Souza; Carlos A. Valderrama Sakuyama; Samuel Xavier-de-Souza,,,rshpcbench2026.txt
+1,2026,talk,Reflections on Building Portable Benchmark Frameworks,Tuomas Koskela,,,rshpcbench2026.txt
+1,2026,panel,Speaker Panel and Open Discussion,Olga Pearce,,,rshpcbench2026.txt
+1,2026,paper,On Similarity of Computational Kernels in our Codes and Proxies,Michael McKinsey; Stephanie Brink; Olga Pearce,,,rshpcbench2026.txt

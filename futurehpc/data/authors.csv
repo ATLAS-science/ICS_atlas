@@ -1,33 +1,33 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:alfonso-tarancon-dblpdjxegeg,Alfonso Tarancón,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:andrea-maiorano-dblpagxeaec,Andrea Maiorano,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:andres-cruz-flor-dblpddxcjjh,Andres Cruz Flor,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:antonio-gordillo-guerrero-dblpjexchdc,Antonio Gordillo-Guerrero,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:antonio-munoz-sudupe-dblpgbxfahb,Antonio Munoz Sudupe,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:beatriz-seoane-dblpicxbbcgg,Beatriz Seoane,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:carlo-cavazzoni-dblphhxgjf,Carlo Cavazzoni,,1,0,0,0,2012,2012,2012,0,2,high,one spelling of the name
-name:damian-alvarez-mallon-dblpbexbdig,Damián Alvarez Mallón,,1,0,0,0,2012,2012,2012,5,1,high,one spelling of the name
-name:david-iniguez-dblpiexdfaj,David Iñiguez,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:david-yllanes-dblphixdjie,David Yllanes,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:denis-navarro-dblpgbxbejd,Denis Navarro,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:enzo-marinari-dblpdcxdfad,Enzo Marinari,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:estela-suarez-dblpbdjxdjjb,Estela Suarez,,1,0,0,0,2012,2012,2012,5,1,high,one spelling of the name
-name:federico-ricci-tersenghi-dblphjxgcca,Federico Ricci-Tersenghi,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:filippo-mantovani-dblpiixfjfc,Filippo Mantovani,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:giorgio-parisi-dblpdjxcbjj,Giorgio Parisi,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:giovanni-lapenta-dblpfaxcdci,Giovanni Lapenta,,1,0,0,0,2012,2012,2012,5,1,high,one spelling of the name
-name:jorge-monforte-garcia-dblpbfexhdji,Jorge Monforte-Garcia,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:jose-miguel-gil-narvion-dblpehxbbcgj,José Miguel Gil-Narvión,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:juan-jesus-ruiz-lorenzo-dblpbhxcjgc,Juan Jesus Ruiz-Lorenzo,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:luis-antonio-fernandez-dblpjjxjbd,Luis Antonio Fernández,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:marcello-pivanti-dblpbcxihhb,Marcello Pivanti,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:marco-baity-jesi-dblpfcxbbcgf,Marco Baity-Jesi,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:marco-guidetti-dblpibxhfif,Marco Guidetti,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:maria-elena-innocenti-dblpbcfxhgdc,Maria Elena Innocenti,,1,0,0,0,2012,2012,2012,5,1,high,one spelling of the name
-name:norbert-eicker-dblphcxejbi,Norbert Eicker,,1,0,0,0,2012,2012,2012,5,1,high,one spelling of the name
-name:rachel-a-banos-dblpbdjxacib,Rachel A. Baños,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:raffaele-tripiccione-dblphbxefeg,Raffaele Tripiccione,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:sebastiano-fabio-schifano-dblpabxfddf,Sebastiano Fabio Schifano,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:sergio-perez-gaviro-dblpbexgece,Sergio Perez Gaviro,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
-name:thomas-lippert-dblpbdxfbfj,Thomas Lippert,,1,0,0,0,2012,2012,2012,5,1,high,one spelling of the name
-name:victor-martin-mayor-dblpijxgigb,Victor Martin-Mayor,,1,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:alfonso-tarancon-dblpdjxegeg,Alfonso Tarancón,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:andrea-maiorano-dblpagxeaec,Andrea Maiorano,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:andres-cruz-flor-dblpddxcjjh,Andres Cruz Flor,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:antonio-gordillo-guerrero-dblpjexchdc,Antonio Gordillo-Guerrero,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:antonio-munoz-sudupe-dblpgbxfahb,Antonio Munoz Sudupe,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:beatriz-seoane-dblpicxbbcgg,Beatriz Seoane,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:carlo-cavazzoni-dblphhxgjf,Carlo Cavazzoni,,1,0,0,0,0,0,0,2012,2012,2012,0,2,high,one spelling of the name
+name:damian-alvarez-mallon-dblpbexbdig,Damián Alvarez Mallón,,1,0,0,0,0,0,0,2012,2012,2012,5,1,high,one spelling of the name
+name:david-iniguez-dblpiexdfaj,David Iñiguez,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:david-yllanes-dblphixdjie,David Yllanes,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:denis-navarro-dblpgbxbejd,Denis Navarro,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:enzo-marinari-dblpdcxdfad,Enzo Marinari,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:estela-suarez-dblpbdjxdjjb,Estela Suarez,,1,0,0,0,0,0,0,2012,2012,2012,5,1,high,one spelling of the name
+name:federico-ricci-tersenghi-dblphjxgcca,Federico Ricci-Tersenghi,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:filippo-mantovani-dblpiixfjfc,Filippo Mantovani,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:giorgio-parisi-dblpdjxcbjj,Giorgio Parisi,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:giovanni-lapenta-dblpfaxcdci,Giovanni Lapenta,,1,0,0,0,0,0,0,2012,2012,2012,5,1,high,one spelling of the name
+name:jorge-monforte-garcia-dblpbfexhdji,Jorge Monforte-Garcia,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:jose-miguel-gil-narvion-dblpehxbbcgj,José Miguel Gil-Narvión,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:juan-jesus-ruiz-lorenzo-dblpbhxcjgc,Juan Jesus Ruiz-Lorenzo,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:luis-antonio-fernandez-dblpjjxjbd,Luis Antonio Fernández,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:marcello-pivanti-dblpbcxihhb,Marcello Pivanti,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:marco-baity-jesi-dblpfcxbbcgf,Marco Baity-Jesi,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:marco-guidetti-dblpibxhfif,Marco Guidetti,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:maria-elena-innocenti-dblpbcfxhgdc,Maria Elena Innocenti,,1,0,0,0,0,0,0,2012,2012,2012,5,1,high,one spelling of the name
+name:norbert-eicker-dblphcxejbi,Norbert Eicker,,1,0,0,0,0,0,0,2012,2012,2012,5,1,high,one spelling of the name
+name:rachel-a-banos-dblpbdjxacib,Rachel A. Baños,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:raffaele-tripiccione-dblphbxefeg,Raffaele Tripiccione,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:sebastiano-fabio-schifano-dblpabxfddf,Sebastiano Fabio Schifano,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:sergio-perez-gaviro-dblpbexgece,Sergio Perez Gaviro,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name
+name:thomas-lippert-dblpbdxfbfj,Thomas Lippert,,1,0,0,0,0,0,0,2012,2012,2012,5,1,high,one spelling of the name
+name:victor-martin-mayor-dblpijxgigb,Victor Martin-Mayor,,1,0,0,0,0,0,0,2012,2012,2012,24,0,high,one spelling of the name

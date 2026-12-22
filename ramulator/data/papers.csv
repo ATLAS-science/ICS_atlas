@@ -1,9 +1,9 @@
-edition,year,kind,title,people,session,programme
-1,2026,talk,DRAM Bender (Introduction + Research Highlights),Ataberk Olgun,,ramulator2026.txt
-1,2026,talk,Deep Dive into Ramulator 2.1,Haocong Luo,,ramulator2026.txt
-1,2026,talk,Introduction to Ramulator and Memory System Simulation,Haocong Luo,,ramulator2026.txt
-1,2026,talk,Realistic DRAM Timing for HLS: Closing the Memory Fidelity Gap with Ramulator-Backed Co-Simulation,Antonino Tumeo,,ramulator2026.txt
-1,2026,talk,"Tools for Evaluating Memory and Memory-Centric Computing DRAM, Storage, Virtual Memory",Onur Mutlu,,ramulator2026.txt
-1,2026,paper,Extended Abstract: Re-Evaluating the Real-System Modeling Accuracy of Ramulator 2.0,Fatma Nisa Bostanci; Haocong Luo; Ataberk Olgun; Maria Makeenkova; Geraldo F. Oliveira; Abdullah Giray Yaglikçi; Onur Mutlu,,ramulator2026.txt
-1,2026,paper,A Modern Large-Scale Memory Characterization Laboratory,Ataberk Olgun; Haocong Luo; Ismail Emir Yuksel; Fatma Nisa Bostanci; Abdullah Giray Yaglikçi; Onur Mutlu,,ramulator2026.txt
-1,2026,paper,Ramulator 2.1: A Composable Memory System Simulator for Modern DRAM Systems,Haocong Luo; Fatma Nisa Bostanci; Ataberk Olgun; Maria Makeenkova; Ziad Malik; Ipek Akdeniz; Onur Mutlu,,ramulator2026.txt
+edition,year,kind,title,people,session,track,programme
+1,2026,talk,DRAM Bender (Introduction + Research Highlights),Ataberk Olgun,,,ramulator2026.txt
+1,2026,talk,Deep Dive into Ramulator 2.1,Haocong Luo,,,ramulator2026.txt
+1,2026,talk,Introduction to Ramulator and Memory System Simulation,Haocong Luo,,,ramulator2026.txt
+1,2026,talk,Realistic DRAM Timing for HLS: Closing the Memory Fidelity Gap with Ramulator-Backed Co-Simulation,Antonino Tumeo,,,ramulator2026.txt
+1,2026,talk,"Tools for Evaluating Memory and Memory-Centric Computing DRAM, Storage, Virtual Memory",Onur Mutlu,,,ramulator2026.txt
+1,2026,paper,Extended Abstract: Re-Evaluating the Real-System Modeling Accuracy of Ramulator 2.0,Fatma Nisa Bostanci; Haocong Luo; Ataberk Olgun; Maria Makeenkova; Geraldo F. Oliveira; Abdullah Giray Yaglikçi; Onur Mutlu,,,ramulator2026.txt
+1,2026,paper,A Modern Large-Scale Memory Characterization Laboratory,Ataberk Olgun; Haocong Luo; Ismail Emir Yuksel; Fatma Nisa Bostanci; Abdullah Giray Yaglikçi; Onur Mutlu,,,ramulator2026.txt
+1,2026,paper,Ramulator 2.1: A Composable Memory System Simulator for Modern DRAM Systems,Haocong Luo; Fatma Nisa Bostanci; Ataberk Olgun; Maria Makeenkova; Ziad Malik; Ipek Akdeniz; Onur Mutlu,,,ramulator2026.txt
