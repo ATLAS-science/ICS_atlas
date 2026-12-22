@@ -56,7 +56,8 @@ has a small atlas of its own, in a folder of this repository (data in `<folder>/
 `tools/import_workshops.py` from dblp (the workshop books, split by their pages) and from
 `data/sources/workshop-papers.tsv` (the programmes on the workshop sites).
 In the joint atlas of all conferences each workshop is a galaxy of its own inside the ICS galaxy.
-Workshops that also met with other conferences (ROSS, WOLFHPC, HMEM, MCCSys, Arch4Health, WOCC, QCCC, FTAC)
+Workshops that also met with other conferences (ROSS, WOLFHPC, HMEM, MCCSys, Arch4Health, WOCC, QCCC, FTAC,
+Ramulator & DRAM Bender)
 have atlases of their own in other repositories.
 
 | Workshop | Full name | Years | Folder |
@@ -67,7 +68,6 @@ have atlases of their own in other repositories.
 | [PhysQ](https://atlas-science.github.io/ICS_atlas/physq/) | Workshop on Physics-Driven Approaches to Quantum Computing | 2026 | [`physq/`](physq/) |
 | [NextAccel](https://atlas-science.github.io/ICS_atlas/nextaccel/) | International Workshop on Next-generation Accelerators for HPC, Data, and AI | 2026 | [`nextaccel/`](nextaccel/) |
 | [RS-HPCBench](https://atlas-science.github.io/ICS_atlas/rshpcbench/) | Workshop on Reproducible and Sustainable HPC Benchmarking | 2026 | [`rshpcbench/`](rshpcbench/) |
-| [Ramulator & DRAM Bender](https://atlas-science.github.io/ICS_atlas/ramulator/) | Workshop and Tutorial on Ramulator and DRAM Bender | 2026 | [`ramulator/`](ramulator/) |
 
 ## Not in yet
 

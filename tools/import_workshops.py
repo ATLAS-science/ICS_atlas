@@ -7,7 +7,7 @@ physq/ for PhysQ, with its data in physq/data/ and its page in docs/physq/ (buil
 editions say `host: ics`, so in the joint atlas its galaxy lies inside the ICS galaxy.
 
 Not made here: workshops that also met with other conferences (ROSS, WOLFHPC, HMEM, MCCSys, Arch4Health, WOCC,
-QCCC, FTAC, SHDA). They have atlases of their own in other repositories.
+QCCC, FTAC, SHDA, Ramulator). They have atlases of their own in other repositories.
 
 Where the papers come from:
 - dblp (the same file as for tools/import_dblp.py): the book of FutureHPC 2012 (conf/ics/2012futurehpc) and the
@@ -41,7 +41,6 @@ BOOKS = {
     ("conf/ics/2026w", 34, 79): ("ai4hpcc", 2026),
     ("conf/ics/2026w", 109, 132): ("physq", 2026),
     ("conf/ics/2026w", 133, 159): ("nextaccel", 2026),
-    ("conf/ics/2026w", 160, 179): ("ramulator", 2026),
 }
 # short invited texts in the workshop books: start of the title -> kind
 TALKS = {}
@@ -81,11 +80,6 @@ series("rshpcbench", "RS-HPCBench", "Workshop on Reproducible and Sustainable HP
        "a workshop on measuring supercomputers so that other people can repeat the measurement and get the same result",
        None, {2026: "July 6, 2026"}, {2026: "https://software.llnl.gov/benchpark/ics.html"},
        "three of the authors of the talk on continuous benchmarking, and the speakers of the panel.")
-series("ramulator", "Ramulator & DRAM Bender", "Workshop and Tutorial on Ramulator and DRAM Bender",
-       "a meeting on two free tools for studying computer memory: Ramulator imitates a memory in a program, DRAM Bender "
-       "tests real memory chips", {2026: 3}, {2026: "July 6, 2026"},
-       {2026: "https://events.safari.ethz.ch/ics26-ramulator-drambender/"},
-       "the first two meetings, and the co-authors of the talks.")
 
 
 def editions():

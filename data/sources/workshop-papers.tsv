@@ -20,8 +20,3 @@ rshpcbench	2026	talk	Phoeni6: A Container-Based Framework for Reproducible and F
 rshpcbench	2026	talk	Continuous Benchmarking for Production HPC Centers	Parikshit Ardhapurkar#396/1176;Sanjay Wandhekar#206/0011		https://software.llnl.gov/benchpark/ics.html
 rshpcbench	2026	talk	Reflections on Building Portable Benchmark Frameworks	Tuomas Koskela#176/7300		https://software.llnl.gov/benchpark/ics.html
 rshpcbench	2026	panel	Speaker Panel and Open Discussion	Olga Pearce#30/8210		https://software.llnl.gov/benchpark/ics.html
-ramulator	2026	talk	Tools for Evaluating Memory and Memory-Centric Computing DRAM, Storage, Virtual Memory	Onur Mutlu#m/OnurMutlu		https://events.safari.ethz.ch/ics26-ramulator-drambender/
-ramulator	2026	talk	DRAM Bender (Introduction + Research Highlights)	Ataberk Olgun#285/5355		https://events.safari.ethz.ch/ics26-ramulator-drambender/
-ramulator	2026	talk	Realistic DRAM Timing for HLS: Closing the Memory Fidelity Gap with Ramulator-Backed Co-Simulation	Antonino Tumeo#53/3654		https://events.safari.ethz.ch/ics26-ramulator-drambender/
-ramulator	2026	talk	Introduction to Ramulator and Memory System Simulation	Haocong Luo#266/1450		https://events.safari.ethz.ch/ics26-ramulator-drambender/
-ramulator	2026	talk	Deep Dive into Ramulator 2.1	Haocong Luo#266/1450		https://events.safari.ethz.ch/ics26-ramulator-drambender/
