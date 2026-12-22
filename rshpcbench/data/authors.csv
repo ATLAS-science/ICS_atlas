@@ -1,13 +1,13 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:olga-pearce-dblpdaxicba,Olga Pearce,,1,0,1,0,2026,2026,2026,2,0,high,one spelling of the name
-name:michael-mckinsey-dblpdfexfbcj,Michael McKinsey,,1,0,0,0,2026,2026,2026,2,0,high,one spelling of the name
-name:stephanie-brink-dblpcfcxegaf,Stephanie Brink,,1,0,0,0,2026,2026,2026,2,0,high,one spelling of the name
-name:andreas-herten-dblpbehxgibj,Andreas Herten,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:antonio-oliveira-filho,Antônio Oliveira-Filho,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:carlos-a-valderrama-sakuyama-dblpajxhhjcyb,Carlos A. Valderrama Sakuyama,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:jayesh-badwaik-dblpcedxdgbe,Jayesh Badwaik,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:parikshit-ardhapurkar-dblpdjgxbbhg,Parikshit Ardhapurkar,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:samuel-xavier-de-souza-dblpjgxdad,Samuel Xavier-de-Souza,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:sanjay-wandhekar-dblpcagxaabb,Sanjay Wandhekar,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:tuomas-koskela-dblpbhgxhdaa,Tuomas Koskela,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:wellington-silva-de-souza-dblpcfexjeja,Wellington Silva-de-Souza,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:olga-pearce-dblpdaxicba,Olga Pearce,,1,0,0,0,0,1,0,2026,2026,2026,2,0,high,one spelling of the name
+name:michael-mckinsey-dblpdfexfbcj,Michael McKinsey,,1,0,0,0,0,0,0,2026,2026,2026,2,0,high,one spelling of the name
+name:stephanie-brink-dblpcfcxegaf,Stephanie Brink,,1,0,0,0,0,0,0,2026,2026,2026,2,0,high,one spelling of the name
+name:andreas-herten-dblpbehxgibj,Andreas Herten,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:antonio-oliveira-filho,Antônio Oliveira-Filho,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:carlos-a-valderrama-sakuyama-dblpajxhhjcyb,Carlos A. Valderrama Sakuyama,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:jayesh-badwaik-dblpcedxdgbe,Jayesh Badwaik,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:parikshit-ardhapurkar-dblpdjgxbbhg,Parikshit Ardhapurkar,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:samuel-xavier-de-souza-dblpjgxdad,Samuel Xavier-de-Souza,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:sanjay-wandhekar-dblpcagxaabb,Sanjay Wandhekar,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:tuomas-koskela-dblpbhgxhdaa,Tuomas Koskela,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:wellington-silva-de-souza-dblpcfexjeja,Wellington Silva-de-Souza,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"

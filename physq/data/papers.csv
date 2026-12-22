@@ -1,4 +1,4 @@
-edition,year,kind,title,people,session,programme
-1,2026,paper,Quantum Optimization for Electromagnetics: Physics-Informed QAOA for Reconfigurable Intelligent Surfaces,Marco Pasquale; Erik M. Åsgrim; Stefano Markidis; Oscar Quevedo-Teruel,,physq2026.txt
-1,2026,paper,Which Superconducting Qubit Model is Good Enough?: From Effective Two-Level to Circuit-Based Hamiltonians for Pulse-Level Simulation,Frej Larssen; Ivy Peng; Stefano Markidis,,physq2026.txt
-1,2026,paper,When Noisy Quantum Order Finding Remains Recoverable for Shor's Algorithm,Qingxin Yang; Stefano Markidis,,physq2026.txt
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Quantum Optimization for Electromagnetics: Physics-Informed QAOA for Reconfigurable Intelligent Surfaces,Marco Pasquale; Erik M. Åsgrim; Stefano Markidis; Oscar Quevedo-Teruel,,,physq2026.txt
+1,2026,paper,Which Superconducting Qubit Model is Good Enough?: From Effective Two-Level to Circuit-Based Hamiltonians for Pulse-Level Simulation,Frej Larssen; Ivy Peng; Stefano Markidis,,,physq2026.txt
+1,2026,paper,When Noisy Quantum Order Finding Remains Recoverable for Shor's Algorithm,Qingxin Yang; Stefano Markidis,,,physq2026.txt

@@ -1,37 +1,37 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:ales-podolnik-dblpdhfxbcdd,Ales Podolnik,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:david-tskhakaya-dblpcgxhjib,David Tskhakaya,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:erik-m-asgrim-dblpecfxadbh,Erik M. Åsgrim,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:erwin-laure-dblpbfxecca,Erwin Laure,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:etienne-renault-dblpebxjhcg,Etienne Renault,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:felix-jung-dblpdjaxgfdj,Felix Jung,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:filippo-mantovani-dblpiixfjfc,Filippo Mantovani,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:frank-jenko-dblpcexgcff,Frank Jenko,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:ivy-peng-dblpbgfxaaid,Ivy Peng,,1,0,0,0,2026,2026,2026,4,1,high,one spelling of the name
-name:jeremy-j-williams-dblpdfaxegbh,Jeremy J. Williams,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:julian-lenz-dblpdijxgaee,Julian Lenz,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:kallia-chronaki-dblpbdgxhjdb,Kallia Chronaki,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:leon-kos-dblpgdxhjib,Leon Kos,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:luca-pennati-dblpeabxjgab,Luca Pennati,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:mariusz-szczepaniak-dblpeebxiibe,Mariusz Szczepaniak,,1,0,0,0,2026,2026,2026,2,2,high,one spelling of the name
-name:marta-garcia-gasulla-dblpeaxhhif,Marta Garcia-Gasulla,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:martin-schulz-dblpahxgffj,Martin Schulz,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:maya-b-gokhale-dblphfxchd,Maya B. Gokhale,,1,0,0,0,2026,2026,2026,4,1,high,one spelling of the name
-name:michael-bussmann-dblpgexefjh,Michael Bussmann,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:minna-palmroth-dblpbcdxeege,Minna Palmroth,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:nikela-papadopoulou-dblpbhaxcbjd,Nikela Papadopoulou,,1,0,0,0,2026,2026,2026,2,2,high,one spelling of the name
-name:ron-minnich-dblpmxronaldminnich,Ron Minnich,,1,0,0,0,2026,2026,2026,4,1,high,one spelling of the name
-name:ruimin-shi-dblpdcexbiea,Ruimin Shi,,1,0,0,0,2026,2026,2026,4,1,high,one spelling of the name
-name:samuel-miksits-dblpdijxgaaa,Samuel Miksits,,1,0,0,0,2026,2026,2026,4,1,high,one spelling of the name
-name:stefan-costea-dblpbjaxegba,Stefan Costea,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:stefano-markidis-dblpcfxcaga,Stefano Markidis,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:syed-waqar-nabi-dblpccxgicc,Syed Waqar Nabi,,1,0,0,0,2026,2026,2026,2,2,high,one spelling of the name
-name:tapish-narwal-dblpdifxadjg,Tapish Narwal,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:urs-ganse-dblpbcfxhhgf,Urs Ganse,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:valentin-seitz-dblpeadxiijb,Valentin Seitz,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:vassilis-papaefstathiou-dblpjbxebcb,Vassilis Papaefstathiou,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:yi-ju-dblpccbxficb,Yi Ju,,1,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
-name:antonino-tumeo-dblpfdxdgfe,Antonino Tumeo,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:marco-angioli-dblpdegxcgaa,Marco Angioli,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:onur-mutlu-dblpmxonurmutlu,Onur Mutlu,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:stefano-di-carlo-dblphixbbgj,Stefano Di Carlo,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:ales-podolnik-dblpdhfxbcdd,Ales Podolnik,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:david-tskhakaya-dblpcgxhjib,David Tskhakaya,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:erik-m-asgrim-dblpecfxadbh,Erik M. Åsgrim,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:erwin-laure-dblpbfxecca,Erwin Laure,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:etienne-renault-dblpebxjhcg,Etienne Renault,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:felix-jung-dblpdjaxgfdj,Felix Jung,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:filippo-mantovani-dblpiixfjfc,Filippo Mantovani,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:frank-jenko-dblpcexgcff,Frank Jenko,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:ivy-peng-dblpbgfxaaid,Ivy Peng,,1,0,0,0,0,0,0,2026,2026,2026,4,1,high,one spelling of the name
+name:jeremy-j-williams-dblpdfaxegbh,Jeremy J. Williams,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:julian-lenz-dblpdijxgaee,Julian Lenz,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:kallia-chronaki-dblpbdgxhjdb,Kallia Chronaki,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:leon-kos-dblpgdxhjib,Leon Kos,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:luca-pennati-dblpeabxjgab,Luca Pennati,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:mariusz-szczepaniak-dblpeebxiibe,Mariusz Szczepaniak,,1,0,0,0,0,0,0,2026,2026,2026,2,2,high,one spelling of the name
+name:marta-garcia-gasulla-dblpeaxhhif,Marta Garcia-Gasulla,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:martin-schulz-dblpahxgffj,Martin Schulz,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:maya-b-gokhale-dblphfxchd,Maya B. Gokhale,,1,0,0,0,0,0,0,2026,2026,2026,4,1,high,one spelling of the name
+name:michael-bussmann-dblpgexefjh,Michael Bussmann,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:minna-palmroth-dblpbcdxeege,Minna Palmroth,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:nikela-papadopoulou-dblpbhaxcbjd,Nikela Papadopoulou,,1,0,0,0,0,0,0,2026,2026,2026,2,2,high,one spelling of the name
+name:ron-minnich-dblpmxronaldminnich,Ron Minnich,,1,0,0,0,0,0,0,2026,2026,2026,4,1,high,one spelling of the name
+name:ruimin-shi-dblpdcexbiea,Ruimin Shi,,1,0,0,0,0,0,0,2026,2026,2026,4,1,high,one spelling of the name
+name:samuel-miksits-dblpdijxgaaa,Samuel Miksits,,1,0,0,0,0,0,0,2026,2026,2026,4,1,high,one spelling of the name
+name:stefan-costea-dblpbjaxegba,Stefan Costea,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:stefano-markidis-dblpcfxcaga,Stefano Markidis,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:syed-waqar-nabi-dblpccxgicc,Syed Waqar Nabi,,1,0,0,0,0,0,0,2026,2026,2026,2,2,high,one spelling of the name
+name:tapish-narwal-dblpdifxadjg,Tapish Narwal,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:urs-ganse-dblpbcfxhhgf,Urs Ganse,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:valentin-seitz-dblpeadxiijb,Valentin Seitz,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:vassilis-papaefstathiou-dblpjbxebcb,Vassilis Papaefstathiou,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:yi-ju-dblpccbxficb,Yi Ju,,1,0,0,0,0,0,0,2026,2026,2026,23,0,high,one spelling of the name
+name:antonino-tumeo-dblpfdxdgfe,Antonino Tumeo,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:marco-angioli-dblpdegxcgaa,Marco Angioli,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:onur-mutlu-dblpmxonurmutlu,Onur Mutlu,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:stefano-di-carlo-dblphixbbgj,Stefano Di Carlo,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"

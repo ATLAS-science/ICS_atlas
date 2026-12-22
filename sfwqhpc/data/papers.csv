@@ -1,11 +1,11 @@
-edition,year,kind,title,people,session,programme
-1,2025,invited,A Scalable Software Framework for Distributed Quantum-HPC Integration: Resource-Oriented Orchestration and Workflow Optimization,Kuan-Cheng Chen; Felix Burt; Kin K. Leung,,sfwqhpc2025.txt
-1,2025,paper,An Early Investigation of the HHL Quantum Linear Solver for Scientific Applications,Muqing Zheng; Chenxu Liu; Samuel Stein; Xiangyu Li; Johannes Mülmenstädt; Yousu Chen; Ang Li,,sfwqhpc2025.txt
-1,2025,paper,Assessing the Variational Quantum Linear Solver for Fluid Dynamics on a Hybrid Quantum-HPC Stack,Chao Lu; Muralikrishnan Gopalakrishnan Meena; Eduardo Antonio Coello Pérez; Amir Shehata; Seongmin Kim; In-Saeng Suh,,sfwqhpc2025.txt
-1,2025,paper,Hybrid Quantum-Classical Architecture for Large Language Model Fine-Tuning: Toward Hybrid CPU + GPU + QPU,Claudio Girotto; Erica Stump; Sang Hyub Kim; Jonathan Mei; Masako Yamada; Martin Roetteler,,sfwqhpc2025.txt
-1,2025,talk,ORNL Quantum Software Stacks Overview and Demonstration,Amir Shehata,,sfwqhpc2025.txt
-1,2025,talk,Overview of Distributed Variational Optimization Algorithms on Large-scale Quantum-HPC Ecosystems,Seongmin Kim,,sfwqhpc2025.txt
-1,2025,keynote,Preparing for Scalable Quantum Computing at NERSC,Katherine Klymko; Anastasiia Butko; Doru Thom Popovici; Daan Camps; Nicolas Sawaya,,sfwqhpc2025.txt
-1,2025,paper,Q-IRIS: The Evolution of the IRIS Task-Based Runtime to Enable Classical-Quantum Workflows,Elaine Wong; Narasinga Rao Miniskar; Mohammad Alaul Haque Monil; Vicente Leyton-Ortega; Seth R. Johnson; Jeffrey S. Vetter; Travis S. Humble,,sfwqhpc2025.txt
-1,2025,paper,QUANTUMX: A Few-Shot-Learning Approach for Quantum Performance Modeling in HPC,Arunavo Dey; Jae-Seung Yeom; Tanzima Z. Islam,,sfwqhpc2025.txt
-1,2025,talk,Quantum+HPC Utility-scale Algorithms,Mirko Amico; Vincent Pascuzzi,,sfwqhpc2025.txt
+edition,year,kind,title,people,session,track,programme
+1,2025,invited,A Scalable Software Framework for Distributed Quantum-HPC Integration: Resource-Oriented Orchestration and Workflow Optimization,Kuan-Cheng Chen; Felix Burt; Kin K. Leung,,,sfwqhpc2025.txt
+1,2025,paper,An Early Investigation of the HHL Quantum Linear Solver for Scientific Applications,Muqing Zheng; Chenxu Liu; Samuel Stein; Xiangyu Li; Johannes Mülmenstädt; Yousu Chen; Ang Li,,,sfwqhpc2025.txt
+1,2025,paper,Assessing the Variational Quantum Linear Solver for Fluid Dynamics on a Hybrid Quantum-HPC Stack,Chao Lu; Muralikrishnan Gopalakrishnan Meena; Eduardo Antonio Coello Pérez; Amir Shehata; Seongmin Kim; In-Saeng Suh,,,sfwqhpc2025.txt
+1,2025,paper,Hybrid Quantum-Classical Architecture for Large Language Model Fine-Tuning: Toward Hybrid CPU + GPU + QPU,Claudio Girotto; Erica Stump; Sang Hyub Kim; Jonathan Mei; Masako Yamada; Martin Roetteler,,,sfwqhpc2025.txt
+1,2025,talk,ORNL Quantum Software Stacks Overview and Demonstration,Amir Shehata,,,sfwqhpc2025.txt
+1,2025,talk,Overview of Distributed Variational Optimization Algorithms on Large-scale Quantum-HPC Ecosystems,Seongmin Kim,,,sfwqhpc2025.txt
+1,2025,keynote,Preparing for Scalable Quantum Computing at NERSC,Katherine Klymko; Anastasiia Butko; Doru Thom Popovici; Daan Camps; Nicolas Sawaya,,,sfwqhpc2025.txt
+1,2025,paper,Q-IRIS: The Evolution of the IRIS Task-Based Runtime to Enable Classical-Quantum Workflows,Elaine Wong; Narasinga Rao Miniskar; Mohammad Alaul Haque Monil; Vicente Leyton-Ortega; Seth R. Johnson; Jeffrey S. Vetter; Travis S. Humble,,,sfwqhpc2025.txt
+1,2025,paper,QUANTUMX: A Few-Shot-Learning Approach for Quantum Performance Modeling in HPC,Arunavo Dey; Jae-Seung Yeom; Tanzima Z. Islam,,,sfwqhpc2025.txt
+1,2025,talk,Quantum+HPC Utility-scale Algorithms,Mirko Amico; Vincent Pascuzzi,,,sfwqhpc2025.txt

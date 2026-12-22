@@ -20,6 +20,12 @@ Characterization of Feasible Retimings | Philip Chong; Robert K. Brayton
 ```
 
 - A line with no `@` is a **paper** of the workshop.
+- `@industry`, `@demo`, `@poster`, `@journal`: an industry paper, a demonstration, a poster, a journal paper
+  presented at the conference. They make co-author links like a paper, and every kind is counted apart.
+  A line with no `@` becomes one of them when its session or its title says so ("Poster Session 2",
+  "Live demonstration: ..."), or when the field `kinds` of `data/atlas.yaml` names its session.
+- `@track industry Industry Track`: the lines below are industry papers of the "Industry Track" (this name is
+  shown with each of them), until the next `@track`; `@track` alone goes back to the main part.
 - `@keynote`, `@invited`, `@talk`, `@panel` are talks that are not papers.
   They are shown in the atlas, but they never change the paper numbers.
 - `@session` starts a session and names its chairs (the part after `|` may be empty).
