@@ -1,0 +1,13 @@
+# AI4HPCC 2026, held with ICS 2026
+# source: https://dblp.org/ (conf/ics/2026w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (the workshop's programme, read 2026-12-21)
+@talk CompLift: LLM-Assisted Compiler API Migration with Semantic Alignment | Yang Yang
+Towards Fully Automated Compiler Backend Generation with Multi-Agent Systems: How Far Are We? | Ming Zhong {Ming Zhong Dblpjcxccjcybg}; Lei Qiu {Lei Qiu Dblpjaxheahyh}; Lulin Wang {Lulin Wang Dblpcgjxdijj}; Hongna Geng {Hongna Geng Dblpbjdxccjd}; Xin Sun {Xin Sun Dblpcaxdfdf}; Fang Lv {Fang Lv Dblpjhxbagch}
+Enhance Performance Tuning via LLM-guided Search Templates | Yassine Marzouki {Yassine Marzouki Dblpeebxihbi}; Chunwei Xia {Chunwei Xia Dblpbijxigbi}; Vardan Voskanyan {Vardan Voskanyan Dblpddgxgdaf}; Mike Basios {Mike Basios Dblpbcdxfcjd}; Leslie Kanthan {Leslie Kanthan Dblpcacxbjeb}; Zheng Wang {Zheng Wang Dblpwxzhengwangb}
+RV-IR: An MLIR-Based Architecture-Aware Intermediate Representation for Heterogeneous RISC-V AI Acceleration | Zexin Jian {Zexin Jian Dblpdfbxfgca}; Shuhui Jia {Shuhui Jia Dblpeebxiaeg}; Chunwei Xia {Chunwei Xia Dblpbijxigbi}; Di Wang {Di Wang Dblpbixfebaybh}; Chenxi Wang {Chenxi Wang Dblpfcxdbcbyf}
+Compiler-ASR: Bridging the IR-to-Assembly Gap for Compiler Optimization via Architecture-Specific Reward | Kai Zhang {Kai Zhang Dblpffxjfh}; Shigang Li {Shigang Li Dblpcexgbhiyc}; Xueying Wang {Xueying Wang Dblpicxbaefyd}
+FHECrafter: A Multi-Agent Framework for Automated Fully Homomorphic Encrypted Tensor Program Generation | Qiuchu Yu {Qiuchu Yu Dblpdfixbibf}; Ruiyuan Xu {Ruiyuan Xu Dblpbedxiebj}; Guangli Li {Guangli Li Dblpafxhafc}
+From Naive CUDA to Triton: A Systematic Evaluation of AI-Era HPC Operator Development | Yixian Chen {Yixian Chen Dblpbicxjbdd}; Chunwei Xia {Chunwei Xia Dblpbijxigbi}
+Agent-Agnostic End-to-End C/C++ Application Performance Optimization | Hanning Lu {Hanning Lu Dblpdihxeiic}; Chunwei Xia {Chunwei Xia Dblpbijxigbi}
+Augmenting LLM Code Translation with Compiler Analysis for C to Triton Kernel Generation | Xiao Qin {Xiao Qin Dblpbjjxehae}; Chunwei Xia {Chunwei Xia Dblpbijxigbi}; Zheng Wang {Zheng Wang Dblpwxzhengwangb}
+CoLo: Correcting LLM-Generated IR with Precise Error Location | Jiahao Chen {Jiahao Chen Dblpbejxcggb}; Xianbo He {Xianbo He Dblpcfgxhfeh}; Lulin Wang {Lulin Wang Dblpcgjxdijj}

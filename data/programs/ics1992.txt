@@ -1,0 +1,52 @@
+# ICS 1992
+# source: https://dblp.org/ (conf/ics/1992)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Evaluation of compiler optimizations for Fortran D on MIMD distributed memory machines | Seema Hiranandani {Seema Hiranandani Dblpdjxbdcg}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}; Chau-Wen Tseng {Chau-Wen Tseng Dblptxchauwentseng}
+Evaluation of compiler generated parallel programs on three multicomputers | Roland Rühl {Roland Rühl Dblpbexgjfd}
+Automatic data mapping for distributed-memory parallel computers | Skef Wholey {Skef Wholey Dblpeaxbbae}
+Characterizing memory performance in vector multiprocessors | J. E. Smith {J. E. Smith Dblpcdxdaij}; W. R. Taylor {W. R. Taylor Dblpcaxdibi}
+Performance analysis of the CM-2, a massively parallel SIMD computer | Jukka Helin {Jukka Helin Dblpjhxgegh}
+Evaluation of the lock mechanism in a snooping cache | Toshiaki Tarui {Toshiaki Tarui Dblpijxehcc}; Takayuki Nakagawa {Takayuki Nakagawa Dblpghxcfbd}; Noriyasu Ido {Noriyasu Ido Dblpejxcif}; Machiko Asaie {Machiko Asaie Dblpbbxffjh}; Mamoru Sugie {Mamoru Sugie Dblpaexdddb}
+Processor allocation and loop scheduling on multiprocessor computers | Nadia Tawbi {Nadia Tawbi Dblpgixeafe}; Paul Feautrier {Paul Feautrier Dblpfcxffdh}
+Low level scheduling using the hierarchical task graph | David R. Wallace {David R. Wallace Dblphfxcgid}
+Deriving good transformations for mapping nested loops on hierarchical parallel machines in polynomial time | Kamlesh G. Kumar {Kamlesh G. Kumar Dblpedxbgae}; Dattatraya Kulkarni {Dattatraya Kulkarni Dblpedxeegb}; Anupam Basu {Anupam Basu Dblpddxbdi}
+ABCL/onEM-4: a new software/hardware architecture for object-oriented concurrent computing on an extended dataflow supercomputer | Masahiro Yasugi {Masahiro Yasugi Dblpghxbbha}; Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}; Akinori Yonezawa {Akinori Yonezawa Dblpyxakinoriyonezawa}
+Tolerating data access latency with register preloading | William Y. Chen {William Y. Chen Dblpdgxfidi}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}; Tokuzo Kiyohara {Tokuzo Kiyohara Dblpibxdjcc}; Pohua P. Chang {Pohua P. Chang Dblpbjxbgji}
+Supercomputing and transputers | Falk Langhammer {Falk Langhammer Dblpejxffbj}; Francis Wray {Francis Wray Dblpdhxjba}
+Automatic software cache coherence through vectorization | Ervan Darnell {Ervan Darnell Dblpcexeiic}; John M. Mellor-Crummey {John M. Mellor-Crummey Dblpmxjmmellorcrummey}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+Life span strategy - a compiler-based approach to cache coherence | Hoichi Cheong {Hoichi Cheong Dblpfaxfhe}
+Conflict-free access of vectors with power-of-two strides | Mateo Valero {Mateo Valero Dblpvxmateovalero}; Tomás Lang {Tomás Lang Dblpffxghge}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}
+Parallel program visualization using SIEVE.1 | Sekhar R. Sarukkai {Sekhar R. Sarukkai Dblpagxeeej}; Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}
+The CODE 2.0 graphical parallel programming language | Peter W. Newton {Peter W. Newton Dblphbxgibc}; James C. Browne {James C. Browne Dblpbdxbacc}
+Paralex: an environment for parallel programming in distributed systems | Özalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}; Lorenzo Alvisi {Lorenzo Alvisi Dblpaxlalvisi}; Alessandro Amoroso {Alessandro Amoroso Dblphjxecea}; Renzo Davoli {Renzo Davoli Dblpcexeba}; Luigi-Alberto Giachini {Luigi-Alberto Giachini Dblpjaxfbje}
+Exploiting heterogeneous parallelism on a multithreaded multiprocessor | Gail A. Alverson {Gail A. Alverson Dblpfixcech}; Robert Alverson {Robert Alverson Dblpifxfdce}; David Callahan {David Callahan Dblpeaxcife}; Brian D. Koblenz {Brian D. Koblenz Dblpfaxbec}; Allan Porterfield {Allan Porterfield Dblphhxfceh}; Burton J. Smith {Burton J. Smith Dblpdgxgbae}
+An architectural framework for migration from CISC to higher performance platforms | Gabriel M. Silberman {Gabriel M. Silberman Dblpejxfbjc}; Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}
+Manchester data-flow: a progress report | John R. Gurd {John R. Gurd Dblpecxdgdc}; David F. Snelling {David F. Snelling Dblpegxehha}
+Array abstractions using semantic analysis of trapezoid congruences | François Masdupuy {François Masdupuy Dblpadxcgec}
+A comprehensive approach to parallel data flow analysis | Yong-Fong Lee {Yong-Fong Lee Dblpafxdicc}; Barbara G. Ryder {Barbara G. Ryder Dblprxbarbaragryder}
+Compile-time analysis of communicating processes | Peter B. Ladkin {Peter B. Ladkin Dblplxpbladkin}; Barbara Simons {Barbara Simons Dblpsxbarbarabsimons}
+Register requirements of pipelined processors | William H. Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}; Santosh G. Abraham {Santosh G. Abraham Dblpabxgaeg}; Edward S. Davidson {Edward S. Davidson Dblpdxesdavidson}
+Benchmarking a vector-processor prototype based on multithreaded streaming/FIFO vector (MSFV) architecture | Tetsuo Hironaka {Tetsuo Hironaka Dblphbxcdjf}; Takashi Hashimoto {Takashi Hashimoto Dblpghxfdgh}; Keizo Okazaki {Keizo Okazaki Dblpdhxbjfd}; Kazuaki J. Murakami {Kazuaki J. Murakami Dblphaxbggd}; Shinji Tomita {Shinji Tomita Dblpiexgdha}
+On storage schemes for parallel array access | Zhiyong Liu {Zhiyong Liu Dblpbgxfcaf}; Xiaobo Li {Xiaobo Li Dblplxxiaoboliyb}; Jia-Huai You {Jia-Huai You Dblpyxjiahuaiyou}
+A general algorithm for data dependence analysis | Christine Eisenbeis {Christine Eisenbeis Dblpgcxdajc}; Jean-Claude Sogno {Jean-Claude Sogno Dblpgbxgjif}
+On exact data dependence analysis | Kleanthis Psarris {Kleanthis Psarris Dblpebxjfj}
+Array privatization for parallel execution of loops | Zhiyuan Li {Zhiyuan Li Dblplxzhiyuanliyb}
+Optimizing for parallelism and data locality | Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+A transformational approach to compiling Sisal for distributed memory architectures | Michael F. P. O'Boyle {Michael F. P. O'Boyle Dblpahxfcb}; G. A. Hedayat {G. A. Hedayat Dblpcixdcfe}
+Automatic performance prediction to support parallelization of Fortran programs for massively parallel systems | Thomas Fahringer {Thomas Fahringer Dblpdbxfeee}; Roman Blasko {Roman Blasko Dblpfixehdd}; Hans P. Zima {Hans P. Zima Dblpghxfcff}
+A methodology for high-level synthesis of communication on multicomputers | Manish Gupta {Manish Gupta Dblpbibxcicd}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
+A parallel execution environment for a sequential object oriented language | Jean-Marc Jézéquel {Jean-Marc Jézéquel Dblpjxjeanmarcjezequel}; Françoise André {Françoise André Dblpejxcgfc}; F. Bergheul {F. Bergheul Dblpehxcbbf}
+Scheduling in parallel systems with a hierarchical organization of tasks | S. P. Cheng {S. P. Cheng Dblpgaxefid}; Sivarama P. Dandamudi {Sivarama P. Dandamudi Dblpdxspdandamudi}
+A scalable, object-oriented finite element solver for partial differential equations on multicomputers | Graham F. Carey {Graham F. Carey Dblpifxdehg}; Joe Schmidt {Joe Schmidt Dblpgfxcegb}; Vineet Singh {Vineet Singh Dblpfjxfaif}; Dennis Yelton {Dennis Yelton Dblpagxfiah}
+Experiments with an ocean circulation model on CEDAR | Luiz De Rose {Luiz De Rose Dblpjbxdfh}; Kyle A. Gallivan {Kyle A. Gallivan Dblpgxkyleagallivan}; Efstratios Gallopoulos {Efstratios Gallopoulos Dblpgxefstratiosgallopoulos}
+Minimizing the Lennard-Jones potential function on a massively parallel computer | Guoliang Xue {Guoliang Xue Dblpgexedje}; Robert S. Maier {Robert S. Maier Dblpjfxdijbyc}; J. Ben Rosen {J. Ben Rosen Dblpiixccaf}
+Supercomputing out of recycled garbage: preliminary experience with Piranha | David Gelernter {David Gelernter Dblpgxdavidgelernter}; David Kaminsky {David Kaminsky Dblpdcxfe}
+PYRROS: static task scheduling and code generation for message passing multiprocessors | Tao Yang {Tao Yang Dblpghxbbcayj}; Apostolos Gerasoulis {Apostolos Gerasoulis Dblpgxagerasoulis}
+Compiler and runtime support for irregularly coupled regular meshes | Craig M. Chase {Craig M. Chase Dblpcxcraigmchase}; Kay Crowley {Kay Crowley Dblpeexdcda}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}; Anthony P. Reeves {Anthony P. Reeves Dblprxapreeves}
+Parallel SAS multicluster algorithms for solving linear systems with reflexive coefficient matrices | Hsin-Chu Chen {Hsin-Chu Chen Dblpedxgcii}
+Orthogonal s-step methods for nonsymmetric linear systems of equations | Charles D. Swanson {Charles D. Swanson Dblpdcxfcda}; Anthony T. Chronopoulos {Anthony T. Chronopoulos Dblpgjxhj}
+Speedup of band linear recurrences in the presence of resource constraints | Haigeng Wang {Haigeng Wang Dblpgaxcbfi}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}
+Preconditioning parallel multisplittings for solving linear systems of equations | Chiou-Ming Huang {Chiou-Ming Huang Dblpbdxfaid}; Dianne P. O'Leary {Dianne P. O'Leary Dblpoxdiannepoleary}

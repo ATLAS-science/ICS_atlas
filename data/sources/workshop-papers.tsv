@@ -1,0 +1,27 @@
+# Talks of workshops held with ICS, from the programmes of the workshops (read 2026-12-21). Read by tools/import_workshops.py.
+workshop	year	kind	title	people (Name#dblp id)	pages	source
+sfwqhpc	2025	keynote	Preparing for Scalable Quantum Computing at NERSC	Katherine Klymko#288/1233;Anastasiia Butko#120/2710;Doru Thom Popovici#136/0337;Daan Camps#152/4940;Nicolas Sawaya#175/1388		https://sfwqhe.github.io/sfwqhpc/program-schedule.html
+sfwqhpc	2025	paper	Q-IRIS: The Evolution of the IRIS Task-Based Runtime to Enable Classical-Quantum Workflows	Elaine Wong#;Narasinga Rao Miniskar#82/7182;Mohammad Alaul Haque Monil#136/7851;Vicente Leyton-Ortega#287/8289;Seth R. Johnson#174/8791;Jeffrey S. Vetter#13/5280;Travis S. Humble#134/5278		https://sfwqhe.github.io/sfwqhpc/program-schedule.html
+sfwqhpc	2025	paper	QUANTUMX: A Few-Shot-Learning Approach for Quantum Performance Modeling in HPC	Arunavo Dey#309/9582;Jae-Seung Yeom#89/1807;Tanzima Z. Islam#10/7555		https://sfwqhe.github.io/sfwqhpc/program-schedule.html
+sfwqhpc	2025	invited	A Scalable Software Framework for Distributed Quantum-HPC Integration: Resource-Oriented Orchestration and Workflow Optimization	Kuan-Cheng Chen#04/1933;Felix Burt#383/8860;Kin K. Leung#04/2707		https://sfwqhe.github.io/sfwqhpc/program-schedule.html
+sfwqhpc	2025	paper	Hybrid Quantum-Classical Architecture for Large Language Model Fine-Tuning: Toward Hybrid CPU + GPU + QPU	Claudio Girotto#402/5548;Erica Stump#435/9388;Sang Hyub Kim#405/8723;Jonathan Mei#142/0040;Masako Yamada#138/8802;Martin Roetteler#r/MartinRottler		https://sfwqhe.github.io/sfwqhpc/program-schedule.html
+sfwqhpc	2025	paper	Assessing the Variational Quantum Linear Solver for Fluid Dynamics on a Hybrid Quantum-HPC Stack	Chao Lu#;Muralikrishnan Gopalakrishnan Meena#248/7765;Eduardo Antonio Coello Pérez#363/1233;Amir Shehata#363/1022;Seongmin Kim#26/5029;In-Saeng Suh#169/5860		https://sfwqhe.github.io/sfwqhpc/program-schedule.html
+sfwqhpc	2025	paper	An Early Investigation of the HHL Quantum Linear Solver for Scientific Applications	Muqing Zheng#276/7578;Chenxu Liu#238/7812;Samuel Stein#274/7675;Xiangyu Li#;Johannes Mülmenstädt#416/4343;Yousu Chen#62/9083;Ang Li#33/2805-6		https://sfwqhe.github.io/sfwqhpc/program-schedule.html
+sfwqhpc	2025	talk	Overview of Distributed Variational Optimization Algorithms on Large-scale Quantum-HPC Ecosystems	Seongmin Kim#26/5029		https://sfwqhe.github.io/sfwqhpc/program-schedule.html
+sfwqhpc	2025	talk	Quantum+HPC Utility-scale Algorithms	Mirko Amico#318/1542;Vincent Pascuzzi#289/1747		https://sfwqhe.github.io/sfwqhpc/program-schedule.html
+sfwqhpc	2025	talk	ORNL Quantum Software Stacks Overview and Demonstration	Amir Shehata#363/1022		https://sfwqhe.github.io/sfwqhpc/program-schedule.html
+ai4hpcc	2026	talk	CompLift: LLM-Assisted Compiler API Migration with Semantic Alignment	Yang Yang#		https://ai4hpcc.github.io/ai4hpcc-2026/
+nextaccel	2026	keynote	Memory-Centric Computing: Enabling Fundamentally Efficient & Intelligent Machines	Onur Mutlu#m/OnurMutlu		https://kth-scalab.github.io/events/nextaccel26
+nextaccel	2026	invited	Abstract Chemical Programs to Concrete Chemical Accelerators	Antonino Tumeo#53/3654		https://kth-scalab.github.io/events/nextaccel26
+nextaccel	2026	invited	HDCU - A Configurable, General-Purpose RISC-V Accelerator for Hyperdimensional Computing	Marco Angioli#346/2600		https://kth-scalab.github.io/events/nextaccel26
+nextaccel	2026	invited	Spiker: Open FPGA-powered Neuromorphic Computing Acceleration with Local Learning at the Edge	Stefano Di Carlo#78/1169		https://kth-scalab.github.io/events/nextaccel26
+rshpcbench	2026	talk	A First Step Towards Unifying Benchmark Descriptions	Jayesh Badwaik#243/3614;Andreas Herten#147/6819		https://software.llnl.gov/benchpark/ics.html
+rshpcbench	2026	talk	Phoeni6: A Container-Based Framework for Reproducible and Fair Energy Comparison of AI Workloads	Antônio Oliveira-Filho#;Wellington Silva-de-Souza#254/9490;Carlos A. Valderrama Sakuyama#09/7792-1;Samuel Xavier-de-Souza#96/303		https://software.llnl.gov/benchpark/ics.html
+rshpcbench	2026	talk	Continuous Benchmarking for Production HPC Centers	Parikshit Ardhapurkar#396/1176;Sanjay Wandhekar#206/0011		https://software.llnl.gov/benchpark/ics.html
+rshpcbench	2026	talk	Reflections on Building Portable Benchmark Frameworks	Tuomas Koskela#176/7300		https://software.llnl.gov/benchpark/ics.html
+rshpcbench	2026	panel	Speaker Panel and Open Discussion	Olga Pearce#30/8210		https://software.llnl.gov/benchpark/ics.html
+ramulator	2026	talk	Tools for Evaluating Memory and Memory-Centric Computing DRAM, Storage, Virtual Memory	Onur Mutlu#m/OnurMutlu		https://events.safari.ethz.ch/ics26-ramulator-drambender/
+ramulator	2026	talk	DRAM Bender (Introduction + Research Highlights)	Ataberk Olgun#285/5355		https://events.safari.ethz.ch/ics26-ramulator-drambender/
+ramulator	2026	talk	Realistic DRAM Timing for HLS: Closing the Memory Fidelity Gap with Ramulator-Backed Co-Simulation	Antonino Tumeo#53/3654		https://events.safari.ethz.ch/ics26-ramulator-drambender/
+ramulator	2026	talk	Introduction to Ramulator and Memory System Simulation	Haocong Luo#266/1450		https://events.safari.ethz.ch/ics26-ramulator-drambender/
+ramulator	2026	talk	Deep Dive into Ramulator 2.1	Haocong Luo#266/1450		https://events.safari.ethz.ch/ics26-ramulator-drambender/

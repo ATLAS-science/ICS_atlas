@@ -1,0 +1,48 @@
+# ICS 1990
+# source: https://dblp.org/ (conf/ics/1990)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+The Tera computer system | Robert Alverson {Robert Alverson Dblpifxfdce}; David Callahan {David Callahan Dblpeaxcife}; Daniel Cummings {Daniel Cummings Dblpiixffd}; Brian D. Koblenz {Brian D. Koblenz Dblpfaxbec}; Allan Porterfield {Allan Porterfield Dblphhxfceh}; Burton J. Smith {Burton J. Smith Dblpdgxgbae}
+OMP: a RISC-based multiprocessor using orthogonal-access memories and multiple spanning buses | Kai Hwang {Kai Hwang Dblpifxchgyb}; Michel Dubois {Michel Dubois Dblpiaxbidgyb}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}; S. Rao {S. Rao Dblpegxcecg}; Shisheng Shang {Shisheng Shang Dblphbxeaf}; Aydin Üresin {Aydin Üresin Dblpcaxgahe}; W. Mao {W. Mao Dblpfjxfdbh}; H. Nair {H. Nair Dblpihxdjcj}; M. Lytwyn {M. Lytwyn Dblpiexefgi}; F. Hsieh {F. Hsieh Dblpjixib}; J. Liu {J. Liu Dblpbbxefdi}; Sharad Mehrotra {Sharad Mehrotra Dblpmxsharadmehrotra}; Chien-Ming Cheng {Chien-Ming Cheng Dblpajxdibc}
+A basic architecture supporting LGDG computation | Kechang Dai {Kechang Dai Dblpdixggjb}; Wolfgang K. Giloi {Wolfgang K. Giloi Dblpcexebhe}
+An efficient caching support for critical sections in large-scale shared-memory multiprocessors | Sang Lyul Min {Sang Lyul Min Dblpdexfbaj}; Jean-Loup Baer {Jean-Loup Baer Dblpbxjlbaer}; Hyoung-Joo Kim {Hyoung-Joo Kim Dblpbibxceij}
+An improvement of I/O function for auxiliary storage: parallel I/O for a large scale supercomputing | Umpei Nagashima {Umpei Nagashima Dblpggxfgjf}; Fumio Nishimoto {Fumio Nishimoto Dblpbcxcjff}; Takashi Shibata {Takashi Shibata Dblpdhxccdeyf}; Hiroshi Itoh {Hiroshi Itoh Dblpcdxfeih}; Minoru Gotoh {Minoru Gotoh Dblpjfxgjcj}
+Analysis of a variant hypercube topology | Nian-Feng Tzeng {Nian-Feng Tzeng Dblpicxeich}
+Parallel ODE solvers | P. J. van der Houwen {P. J. van der Houwen Dblpaaxcdcd}; Ben P. Sommeijer {Ben P. Sommeijer Dblpeixcaga}
+Use of parallel level 3 BLAS in LU factorization on three vector multiprocessors the ALLIANT FX/80, the CRAY-2, and the IBM 3090 VF | Michel J. Daydé {Michel J. Daydé Dblpabxeeib}; Iain S. Duff {Iain S. Duff Dblphfxicb}
+PELLPACK: a numerical simulation programming environment for parallel MIMD machines | Elias N. Houstis {Elias N. Houstis Dblpffxfgde}; John R. Rice {John R. Rice Dblprxjohnrrice}; Nikos Chrisochoides {Nikos Chrisochoides Dblpebxfccc}; H. C. Karathanasis {H. C. Karathanasis Dblpgexebjf}; P. N. Papachiou {P. N. Papachiou Dblpahxcfdf}; M. K. Samartzis {M. K. Samartzis Dblpidxgaii}; Emmanuel A. Vavalis {Emmanuel A. Vavalis Dblpbexcjff}; Ko-Yang Wang {Ko-Yang Wang Dblpbdxghcc}; Sanjiva Weerawarana {Sanjiva Weerawarana Dblpwxsweerawarana}
+Schur complement preconditioned conjugate gradient methods for spline collocation equations | Christina C. Christara {Christina C. Christara Dblpfcxdcab}
+Cost-optimal parallel B-spline interpolations | Kuo-Liang Chung {Kuo-Liang Chung Dblpgcxdhbd}; Ferng-Ching Lin {Ferng-Ching Lin Dblpcixeabi}; Wen-Chin Chen {Wen-Chin Chen Dblpjdxbadh}
+Solving general sparse linear systems using conjugate gradient-type methods | Kyle A. Gallivan {Kyle A. Gallivan Dblpgxkyleagallivan}; Ahmed H. Sameh {Ahmed H. Sameh Dblpegxcehd}; Zahari Zlatev {Zahari Zlatev Dblpzxzaharizlatev}
+Dataflow computer development in Japan | Toshitsugu Yuba {Toshitsugu Yuba Dblpbfxdhj}; Toshio Shimada {Toshio Shimada Dblphixdbfc}; Yoshinori Yamaguchi {Yoshinori Yamaguchi Dblpfgxegga}; Kei Hiraki {Kei Hiraki Dblpaexefcc}; Shuichi Sakai {Shuichi Sakai Dblpfgxccgd}
+POSC - a partitioning and optimizing SISAL compiler | Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}; David C. Cann {David C. Cann Dblpadxfcia}
+Loop optimization for horizontal microcoded machines | François Bodin {François Bodin Dblpgcxbbgg}; François Charot {François Charot Dblphfxegjb}
+Compiler techniques for data synchronization in nested parallel loops | Peiyi Tang {Peiyi Tang Dblpdjxggcc}; Pen-Chung Yew {Pen-Chung Yew Dblpyxpenchungyew}; Chuan-Qi Zhu {Chuan-Qi Zhu Dblpzxchuanqizhu}
+Compiler techniques for data partitioning of sequentially iterated parallel loops | David E. Hudak {David E. Hudak Dblpibxdecd}; Santosh G. Abraham {Santosh G. Abraham Dblpabxgaeg}
+On the perfect accuracy of an approximate subscript analysis test | David Klappholz {David Klappholz Dblpkxdavidklappholz}; Kleanthis Psarris {Kleanthis Psarris Dblpebxjfj}; Xiangyun Kong {Xiangyun Kong Dblpdcxhadh}
+A hardware-based performance monitor for the Intel iPSC/2 hypercube | Allen D. Malony {Allen D. Malony Dblpdfxehgb}; Daniel A. Reed {Daniel A. Reed Dblpihxcbab}
+Performance degradation due to multiprogramming and system overheads in real workloads: case study on a shared memory multiprocessor | Robert T. Dimpsey {Robert T. Dimpsey Dblphaxdaji}; Ravishankar K. Iyer {Ravishankar K. Iyer Dblpixravishankarkiyer}
+SPARK: a benchmark package for sparse computations | Yousef Saad {Yousef Saad Dblpsxyousefsaad}; Harry A. G. Wijshoff {Harry A. G. Wijshoff Dblpwxharryagwijshoff}
+Supercomputer performance evaluation and the Perfect Benchmarks | George Cybenko {George Cybenko Dblpcxgcybenko}; Lyle D. Kipp {Lyle D. Kipp Dblpdbxegdi}; Lynn Pointer {Lynn Pointer Dblpfgxbeca}; David J. Kuck {David J. Kuck Dblpfjxbigh}
+Strategies for large-scale structural problems on high-performance computers | Ahmed K. Noor {Ahmed K. Noor Dblpaexgihf}; Jeanne M. Peters {Jeanne M. Peters Dblpefxgcfa}
+Elastodynamics on clustered vector multiprocessors | Vittorio Zecca {Vittorio Zecca Dblpjhxdjci}; Aladin Kamel {Aladin Kamel Dblpbbxbjba}
+Implementation of 5-point/9-point multi-level methods on hypercube architectures | Victor Eijkhout {Victor Eijkhout Dblpgcxgcei}
+Supercomputer-based visualization systems used for analyzing output data of a numerical weather prediction model | Philip C. Chen {Philip C. Chen Dblpabxffce}
+Parallel automated wire-routing with a number of competing processors | Yoshizo Takahashi {Yoshizo Takahashi Dblpfdxhaf}; Shigetaka Sasaki {Shigetaka Sasaki Dblpccxiag}
+Hierarchical algorithms and architectures for parallel scientific computing | Tony F. Chan {Tony F. Chan Dblpgbxcfif}
+Incremental dependence analysis for interactive parallelization | Kevin Smith {Kevin Smith Dblpahxecebyc}; William F. Appelbe {William F. Appelbe Dblpdjxgiae}; Kurt Stirewalt {Kurt Stirewalt Dblpsxrekurtstirewalt}
+Parallelization of FORTRAN code on distributed-memory parallel processors | Roland Rühl {Roland Rühl Dblpbexgjfd}; Marco Annaratone {Marco Annaratone Dblpfbxcbdf}
+Compiler-directed data prefetching in multiprocessors with memory hierarchies | Edward H. Gornish {Edward H. Gornish Dblpiixbcge}; Elana D. Granston {Elana D. Granston Dblpcixeiii}; Alexander V. Veidenbaum {Alexander V. Veidenbaum Dblpvxalexandervveidenbaum}
+Towards efficient fine-grain software pipelining | Guang R. Gao {Guang R. Gao Dblpgxguangrgao}; Herbert H. J. Hum {Herbert H. J. Hum Dblpibxdgbg}; Yue-Bong Wong {Yue-Bong Wong Dblpgbxdhfj}
+Pandore: a system to manage data distribution | Françoise André {Françoise André Dblpejxcgfc}; Jean-Louis Pazat {Jean-Louis Pazat Dblpjaxffae}; Henry Thomas {Henry Thomas Dblpcexgehe}
+Vector performance analysis of the NEC SX-2 | Rod Fatoohi {Rod Fatoohi Dblpjexgcgj}
+Performance evaluation and prediction for parallel algorithms on the BBN GP1000 | François Bodin {François Bodin Dblpgcxbbgg}; Daniel Windheiser {Daniel Windheiser Dblpjcxfebf}; William Jalby {William Jalby Dblpadxgcee}; Daya Atapattu {Daya Atapattu Dblpedxbiab}; Mann-Ho Lee {Mann-Ho Lee Dblpcexfacc}; Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}
+Designing algorithms on hierarchical memory multiprocessors | Luigi Brochard {Luigi Brochard Dblpeexhadb}; Alex Freau {Alex Freau Dblpdhxcbjg}
+Access conflicts in multiprocessor memories queueing models and simulation studies | Ingrid Y. Bucher {Ingrid Y. Bucher Dblpjixfgid}; Donald A. Calahan {Donald A. Calahan Dblpgcxfdib}
+Impact of task duplication on static-scheduling performance in multiprocessor systems with variable execution-time tasks | Emilio Luque {Emilio Luque Dblpjcxejec}; Ana Ripoll {Ana Ripoll Dblpchxcjbf}; Porfidio Hernández {Porfidio Hernández Dblpiaxhfj}; Tomàs Margalef {Tomàs Margalef Dblpcjxbdbg}
+Clustering task graphs for message passing architectures | Apostolos Gerasoulis {Apostolos Gerasoulis Dblpgxagerasoulis}; Sesh Venugopal {Sesh Venugopal Dblpcexdhef}; Tao Yang {Tao Yang Dblpghxbbcayj}
+A method for parallel program generation with an application to the Booster language | Edwin M. R. M. Paalvast {Edwin M. R. M. Paalvast Dblpiexgcch}; Arjan J. C. van Gemund {Arjan J. C. van Gemund Dblpibxdeag}; Henk J. Sips {Henk J. Sips Dblpsxhjsips}
+A run time support system for multiprocessor machines | M. A. Tsoukarellas {M. A. Tsoukarellas Dblphhxgcdb}; Theodore S. Papatheodorou {Theodore S. Papatheodorou Dblpgfxdjad}
+Supercomputing with transputers - past, present and future | Anthony J. G. Hey {Anthony J. G. Hey Dblphxanthonyjghey}

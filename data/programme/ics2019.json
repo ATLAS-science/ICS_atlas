@@ -1,0 +1,369 @@
+{
+ "year": 2019,
+ "source": "https://ics19.eecis.udel.edu/program/ics19-program.pdf",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Using the SPEC HPG Benchmarks for Better Analysis and Evaluation of Current and Future HPC Systems",
+     "authors": [
+      "Robert Henschel {Robert Henschel Dblpefxfcef}",
+      "Sandra Wienke {Sandra Wienke Dblphixjhhh}",
+      "Bo Wang",
+      "Sunita Chandrasekaran {Sunita Chandrasekaran Dblpcixcicg}",
+      "Jimmy Cheng {Jimmy Cheng Dblpjfxhdgc}",
+      "Guido Juckeland {Guido Juckeland Dblpjdxdijd}",
+      "Junjie Li {Junjie Li Dblpidxfbeeyi}",
+      "Veronica G. Vergara Larrea {Verónica G. Vergara Larrea Dblpbhfxgiea}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "OpenPOWER and AI",
+     "authors": [
+      "Catherine Cuong Diep",
+      "Amit Jain {Amit Jain Dblpffxeghc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Developing HPC accelerators using SDAccel for Xilinx FPGAs on-premise or in-cloud",
+     "authors": [
+      "Parimal Patel {Parimal Patel Dblpdfxfbjh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "HPC Applications",
+   "chairs": [
+    "Rudolf Eigenmann {Rudolf Eigenmann Dblpexrudolfeigenmann}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A scalable framework for adaptive computational general relativity on heterogeneous clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelizing cryo-EM 3D reconstruction on GPU cluster with a partitioned and streamed model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient GPU tree walks for effective distributed n-body simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hybrid CPU/GPU clustering in shared memory on the billion point scale",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Accelerator Programming",
+   "chairs": [
+    "Chen Ding {Chen Ding Dblpidxciccyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Accelerating reduction and scan using tensor core units",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Laius: Towards latency awareness and improved utilization of spatial multitasking accelerators in datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HYPHA: a framework based on separation of parallelisms to accelerate persistent homology matrix reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SDC: a software defined cache for efficient data indexing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "HPC Algorithms: Linear Algebra and Solvers",
+   "chairs": [
+    "Hari Sundar {Hari Sundar Dblpabxjjf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "IA-SpGEMM: an input-aware auto-tuning framework for parallel sparse matrix-matrix multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TSM2: optimizing tall-and-skinny matrix-matrix multiplication on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Least squares solvers for distributed-memory machines with GPU accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A communication-avoiding 3D sparse triangular solver",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using performance models to understand scalable Krylov solver performance at scale for structured grid problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance optimization of reactive molecular dynamics simulations with dynamic charge distribution models on distributed memory platforms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "HPC Computer Architectures / Accelerators",
+   "chairs": [
+    "Milind Kulkarni {Milind Kulkarni Dblpehxbaad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AMPT-GA: automatic mixed precision floating point tuning for GPU applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GPU snapshot: checkpoint offloading for GPU-dense systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Address-stride assisted approximate load value prediction in GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diligent TLBs: a mechanism for exploiting heterogeneity in TLB miss behavior",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QoSMT: supporting precise performance control for simultaneous multithreading architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An online quality management framework for approximate communication in network-on-chips",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "HPC Algorithms: Graphs and Tensors",
+   "chairs": [
+    "Sreepathi Pai {Sreepathi Pai Dblpbbixijhf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient and effective sparse tensor reordering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On optimizing distributed non-negative Tucker decomposition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GPU road network graph contraction and SSSP query",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-criteria partitioning of multi-block structured grids",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Modeling / Resource Management",
+   "chairs": [
+    "Xiaodong Zhang {Xiaodong Zhang Dblpdhxedfgyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Avalon: towards QoS awareness and improved utilization through multi-resource management in datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Can we trust profiling results?: understanding and fixing the inaccuracy in modern profilers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power efficient job scheduling by predicting the impact of processor manufacturing variability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GreenMM: energy efficient GPU matrix multiplication through undervolting",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Programming",
+   "chairs": [
+    "Jiang Song {Jiang Song Dblpbcexdgdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "WCCV: improving the vectorization of IF-statements with warp-coherent conditions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic construct selection and variable classification in OpenMP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient thread/page/parallelism autotuning for NUMA systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient hierarchical online-autotuning: a case study on polyhedral accelerator mapping",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Systems",
+   "chairs": [
+    "Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Software combining to mitigate multithreaded MPI contention",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing computation-communication overlap in asynchronous task-based programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Henosis: workload-driven small array consolidation and placement for HDF5 applications on heterogeneous data stores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DeepHiR: improving high-radix router throughput with deep hybrid memory buffer microarchitecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning Acceleration",
+   "chairs": [
+    "Jim Dehnert {James C. Dehnert Dblpicxigg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The anatomy of efficient FFT and winograd convolutions on modern CPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing the linear fascicle evaluation algorithm for many-core systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep reuse: streamline CNN inference on the fly via coarse-grained computation reuse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Full-stack optimization for accelerating CNNs using powers-of-two weights with FPGA validation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "O3BNN: an out-of-order architecture for high-performance binarized neural network inference with fine-grained pruning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RFAcc: a 3D ReRAM associative array based random forest accelerator",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Correctness, Efficiency and Security",
+   "chairs": [
+    "Zhen Jia {Zhen Jia Dblpagxbiayb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "BonVoision: leveraging spatial data smoothness for recovery from memory soft errors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GPUGuard: mitigating contention based side and covert channel attacks on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamically linked MSHRs for adaptive miss handling in GPUs",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxjjf": "01/995",
+  "Dblpagxbiayb": "06/180-1",
+  "Dblpbbixijhf": "118/8975",
+  "Dblpbcexdgdc": "124/3632",
+  "Dblpbhfxgiea": "175/6840",
+  "Dblpcixcicg": "28/2826",
+  "Dblpdhxedfgyb": "37/4356-1",
+  "Dblpefxfcef": "45/5245",
+  "Dblpehxbaad": "47/1003",
+  "Dblpexrudolfeigenmann": "e/RudolfEigenmann",
+  "Dblpffxeghc": "55/4672",
+  "Dblphixjhhh": "78/9777",
+  "Dblpicxigg": "82/866",
+  "Dblpidxciccyb": "83/2822-1",
+  "Dblpidxfbeeyi": "83/5144-8",
+  "Dblpifxfiea": "85/5840",
+  "Dblpjdxdijd": "93/3893",
+  "Dblpjfxhdgc": "95/7362",
+  "Dblpdfxfbjh": "35/5197"
+ }
+}

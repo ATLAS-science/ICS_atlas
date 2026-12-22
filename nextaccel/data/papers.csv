@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,programme
+1,2026,invited,Abstract Chemical Programs to Concrete Chemical Accelerators,Antonino Tumeo,,nextaccel2026.txt
+1,2026,invited,"HDCU - A Configurable, General-Purpose RISC-V Accelerator for Hyperdimensional Computing",Marco Angioli,,nextaccel2026.txt
+1,2026,keynote,Memory-Centric Computing: Enabling Fundamentally Efficient & Intelligent Machines,Onur Mutlu,,nextaccel2026.txt
+1,2026,invited,Spiker: Open FPGA-powered Neuromorphic Computing Acceleration with Local Learning at the Edge,Stefano Di Carlo,,nextaccel2026.txt
+1,2026,paper,Post-Moore Technologies for Plasma Simulation: A Community Roadmap,Luca Pennati; Erik M. Åsgrim; Jeremy J. Williams; Stefan Costea; David Tskhakaya; Leon Kos; Ales Podolnik; Yi Ju; Tapish Narwal; Julian Lenz; Michael Bussmann; Urs Ganse; Minna Palmroth; Kallia Chronaki; Vassilis Papaefstathiou; Etienne Renault; Felix Jung; Martin Schulz; Valentin Seitz; Marta Garcia-Gasulla; Filippo Mantovani; Frank Jenko; Erwin Laure; Stefano Markidis,,nextaccel2026.txt
+1,2026,paper,The RISC-V VecR extension: Adding internal registers to RVV,Mariusz Szczepaniak; Syed Waqar Nabi; Nikela Papadopoulou,,nextaccel2026.txt
+1,2026,paper,An Energy Characterization Study of ML operators in XNNPACK on RISC-V Vector Hardware,Ruimin Shi; Samuel Miksits; Ron Minnich; Maya B. Gokhale; Ivy Peng,,nextaccel2026.txt

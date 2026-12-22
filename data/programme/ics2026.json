@@ -1,0 +1,875 @@
+{
+ "year": 2026,
+ "source": "https://dipsa-qub.github.io/ICS2026-webpage/program/program.html",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Hans Vandierendonck {Hans Vandierendonck Dblpdexbdfa}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Scaling AI Computing Sustainably: A Journey Towards Sustainable AI",
+     "authors": [
+      "Carole-Jean Wu {Carole-Jean Wu Dblpcgxjgff}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Best Paper Candidates",
+   "chairs": [
+    "Didem Unat {Didem Unat Dblpjgxcjjh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coordinating GPU Data Centers and Power Grid Regulation Service for Exogenous Carbon Benefits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FLYING SERVING: On-the-Fly Parallelism Switching for Large Language Model Serving",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OCTANE: Breaking the Neighbor-List Bottleneck in GPU Molecular Dynamics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Runtime Scheduling and Adaptive Execution",
+   "chairs": [
+    "Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Barrier-Aware Task Scheduling for Bulk-Synchronous Parallel Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FaaSlim: Partial Caching of Snapshot-based VMs for Serverless Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Block-Aware Adaptive State Management for Optimistic Parallel Discrete Event Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lock Shielding: A General Technique for Misuse-Resilient Locks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compiler, Code Generation and Autotuning",
+   "chairs": [
+    "Shounak Chakraborty {Shounak Chakraborty Dblpbfgxifgfyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GRASP: Optimizing VLIW Instruction Scheduling via Graph Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuation-Preserving Tiling for Pointer-Chasing Optimization in Structured Mutual Recursion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "S2VEC: Compiler-Driven Stream Specialization for Linearized Vectorization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CKTI: A Domain-Specific Compiler for Lowering CUDA Kernels to Triton-IR",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Energy & Sustainability",
+   "chairs": [
+    "Martin Kong {Martin Kong Dblpbdaxggdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Wattchmen: Watching the Wattchers - High Fidelity, Flexible GPU Energy Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Agile QoS-aware Dynamic Power Management with eBPF Governors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SmartCap: Coordinated CPU-GPU Power Capping for Performance-Assurance Energy Efficiency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CATS: Correlation-aware Task Scheduling for GPU Power Optimization in AI Data Centers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Modeling & Insight",
+   "chairs": [
+    "Lingqi Zhang {Lingqi Zhang Dblpbidxgfhhyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GRASP: Fine-grained and Adaptive Sampled Simulation for GPU Performance Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mantis: Decoding HPC Telemetry Data for Robust System Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ViSim: A Lightweight SpMV Performance Simulator via Statistical and Visual Residual Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TenProf: A Tensor-Centric Profiler for Deep Learning Workload Analysis and Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "I/O & Storage",
+   "chairs": [
+    "Zhiling Lan {Zhiling Lan Dblpahxcaah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Harmonia: Enhancing Data Placement and Migration in Hybrid Storage Systems via Multi-Agent Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ColdMap: Compaction-Aware Cost-Benefit Zone Cleaning for ZNS-Based Key-Value Stores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CoCache: Accelerating Reads in KV Stores via Cooperative Metadata and Data Cache Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TOTO: Transparent I/O Tuning for HPC Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Miquel Moretó {Miquel Moretó Dblpiaxbjae}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "An Open-Source-First Approach: Multi-Level Compiler Design for AI and HPC",
+     "authors": [
+      "Tobias Grosser {Tobias Grosser Dblpjbxjcdb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "AI Training Systems",
+   "chairs": [
+    "Zheng Wang {Zheng Wang Dblpwxzhengwangb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Closing the Efficiency Gap: AI Datacenter Co-design Roadmap for Scalable Training of LLMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rudder: Steering Prefetching in Distributed GNN Training using LLM Agents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "COMETS: Cost-effective Multi-node Efficient Training System with Memory Pooling and Sharing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SPPO: Making Million-Token LLM Training Practical on Modest GPU Clusters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Search & Paths",
+   "chairs": [
+    "Tobias Grosser {Tobias Grosser Dblpjbxjcdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "G-PathGen: An Efficient GPU-Parallel k-Critical Path Generation Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Bidirectional A* Search for GPU-Accelerated Pathfinding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MPMOS: Massively Parallel Multi-Objective Shortest Paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DistroMatch: Distributed Disjoint Weighted Matchings in Demand-Aware Reconfigurable Optical Datacenters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Communication & Collectives",
+   "chairs": [
+    "Brian Dandurand"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SHIRO: Near-Optimal Communication Strategies for Distributed Sparse Matrix Multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PACER: A Userspace Network Rate Controller in MPI with Adaptive Compression for Parallel Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Skew-aware Adaptive All-to-allv Algorithms for Dynamic Deep Learning Workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "StencilMD: Optimizing Communication in Molecular Dynamics Simulations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "LLM Serving",
+   "chairs": [
+    "Ali Jannesari {Ali Jannesari Dblphexbchh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Taming Dynamic Diffusion LLM Inference through Virtual Static Execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SparseServe: Unlocking Parallelism for Dynamic Sparse Attention in Long-Context LLM Serving",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "InferFast: Bridging the Gap Between Unstructured LLM Sparsity and Practical GPU Throughput",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "dLLM-Serve: Bridging the Memory Gap in Diffusion Language Model Serving",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Analytics",
+   "chairs": [
+    "Marco D'Antonio {Marco D'Antonio Dblpdfjxfiee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DCSM: Enabling Inter-Batch Parallelism for Continuous Subgraph Matching on GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SVSIG: Incremental Streaming Graph Processing with Source Vertex Suppression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GAAF: Fast and Scalable Graph-based Vector Similarity Search with Any-Match Label Filtering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HoloGraph: Bridging the Throughput Gap in Heterogeneous Graph Pattern Matching via Workload-Aware Steering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Near-Memory Architectures",
+   "chairs": [
+    "Shounak Chakraborty {Shounak Chakraborty Dblpbfgxifgfyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DANMP: Accelerating Multi-Scale Deformable Attention Using Near-Memory-Processing Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RPFC: A Router Partitioning and Forward Channel Routing Framework for 2.5D MCM System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "UpDown: Efficient Manycore based on Many Threading and Scalable Memory Parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clutch: High Performance Vector-Scalar Comparison using DRAM via Chunked Temporal Coding",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Analytics & Compression",
+   "chairs": [
+    "Max Doblas {Max Doblas Dblpciaxceba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GPZ: GPU-Accelerated Lossy Compressor for Particle Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GFAz: State-of-the-Art Graphical Fragment Assembly Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Streaming Tensor Decomposition on GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DA-MLAD: Drift-Decomposed Meta-Learning for Continual Log Anomaly Detection in Supercomputing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TADS: Trend-Aware Dynamic Load Balancing for Large-Scale SNN Simulations with Delay-Sharded Graph Infrastructure",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Traversal & Connectivity",
+   "chairs": [
+    "Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "BLEST: Blazingly Efficient BFS using Tensor Cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DynLP: Parallel Dynamic Batch Update for Label Propagation in Graph-based Semi-Supervised Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parametric Mappings for Distributed-Memory Tensor Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "cuMIS: A Unified Scalable Framework for Computing Maximal Independent Sets on Trillion-Edge Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CORE-BFS: Communication-Optimized REctangular-partitioned BFS Achieving 160.845 TeraTEPS on Frontier Supercomputer",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "CXL & Memory Systems",
+   "chairs": [
+    "Abhinav Bhatele {Abhinav Bhatele Dblpicxgeeb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CXL-CCL: Inter-Node Collective GPU-Communication Using a CXL Shared Memory Pool",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IBEX: Internal Bandwidth‑Efficient Compression Architecture for Scalable CXL Memory Expansion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clone: A Collaborative Multi-device System for Retrieval-Augmented Generation over CXL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Anchoring Whole-System Persistence and Resilience in CXL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Griffin: Coherency-Aware Task Scheduling and Memory Allocation for CXL Interconnects",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Destination Earth: Digital twins of the earth system on Europe's most powerful supercomputers",
+     "authors": [
+      "Ioan Hadade {Ioan Hadade Dblpbegxdacf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cross-Layer Performance Optimization",
+   "chairs": [
+    "Paul H. J. Kelly {Paul H. J. Kelly Dblpgaxhdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "THAC: Unlocking Performance in Parallel HPC Applications via UQ-Aware Automated Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cross-Architecture Autotuning for Single-Source Heterogeneous Programming Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Look Before You Leap : Precision Instruction Supply via SmartScout",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "AI Inference",
+   "chairs": [
+    "Giulia Guidi {Giulia Guidi Dblpbidxiedj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LayerScope: Predictive Cross-Layer Scheduling for Efficient Multi-Batch MoE Inference on Legacy Servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Aurora: A Disaggregated GPU-PNM-PIM System for High-Throughput Mixed-Length LLM Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HOPO: Accelerating Multimodal Neural Networks Inference via Holistic Parallelism Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Latency-SLO-Aware Memory Offloading for Large Language Model Inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GPU-Accelerated Query and Geometry",
+   "chairs": [
+    "Doru-Thom Popovici {Doru-Thom Popovici Dblpbdgxaddh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Query Processing through Optimal Key Grouping on GPU-Based B+-Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "X-HD: Fast Hausdorff Distance Computation with Ray Tracing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rethinking Collision Detection on GPU Ray Tracing Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resilience and Error Detection",
+   "chairs": [
+    "Olga Pearce {Olga Pearce Dblpdaxicba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Not All Errors Are Equal: A Systematic Study of Error Propagation in Large Language Model Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SpinTune: Improving the Reliability of Quantum Sensor Networks for Practical Quantum-Classical Utility",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Harnessing MPI mutations for AI error detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "StreamGuard: Low-Overhead Resilience for Real-time HPC Data Streams",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "AI Kernels & Parallelism",
+   "chairs": [
+    "Taeweon Suh {Taeweon Suh Dblpgdxghh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HPMD: Enabling Hybrid Parallelism with Multi-Dimensional Adaptive DNN Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EPLoN: Exploiting Efficient Parallelism with Selective Rematerialization for Lightning Attention on Ascend NPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DynSpAttn: Efficient Attention via Dual-Side Dynamic Sparsity on Sparse Tensor Cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Three Birds, One Stone: Fast, Accurate-aware and Cost-Efficient Accelerator for Ternary LLM",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sparse & Tensor Kernels",
+   "chairs": [
+    "Doru-Thom Popovici {Doru-Thom Popovici Dblpbdgxaddh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Communication-Avoiding SpGEMM via Trident Partitioning on Hierarchical GPU Interconnect",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ocean: Fast Estimation-Based Sparse General Matrix-Matrix Multiplication on GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PolyKAN: A High-Performance and Universal GPU Operator Library for Polynomial Kolmogorov-Arnold Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Energy-Aware Systems",
+   "chairs": [
+    "Maxime Gonthier {Maxime Gonthier Dblpdccxajjc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DEFT: Joint Task Placement and DVFS for Energy-Efficient Multi-GPU Runtimes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Phase-aware Peak Power Reduction for Minimizing the Capital Expense of LLM Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Hybrid Energy Storage to Minimize the Carbon Footprint of AI Data Centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Performance-Power Frontier: A Model-Driven Approach to Energy-Aware Application Optimisation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Efficient Privacy Computing",
+   "chairs": [
+    "Didem Unat {Didem Unat Dblpjgxcjjh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MegaZK: A Memory Efficient GPU System Accelerating End-to-end Zero-Knowledge Proof",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SumcheckPIM: An Efficient HBM-Based PIM Architecture for Linear Complexity Zero Knowledge Proofs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GPIR: Enabling Practical Private Information Retrieval with GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scaling Long-Sequence Homomorphic Encrypted Transformer Inference via Hybrid Parallelism on Multi-GPU Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CipherSkip: Efficient Sparse Matrix Multiplication with FHE",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Numerical & Scientific Kernels",
+   "chairs": [
+    "Giulia Guidi {Giulia Guidi Dblpbidxiedj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "WindStencil: Unleashing GPU Potential for High-Order Stencil Computation in High-Performance Inviscid CFD Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cheetah: Optimizing Execution Pipelines for Matrix-Free Finite Element Operators on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AdaPolySI: Adaptive Polynomial Filtered Subspace Iteration for Hermitian Interior Eigenvalue Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Delayed Cholesky Factorization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Quadratic Selected Inversion in Quantum Transport Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Quantum Computing",
+   "chairs": [
+    "Miquel Moretó {Miquel Moretó Dblpiaxbjae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "quEStab: Towards Scalable Quantum Circuit Simulation on Multi-GPU using an Extended Stabilizer Formalism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EZCache: A Hierarchical Memory System for Zoned Neutral Atom Quantum Computers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TuniQ: Autotuning Compilation Passes for Quantum Workloads at Scale for Effectiveness and Efficiency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "C-3PQ: A Closeness Centrality-based Circuit Partitioner for Quantum Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diagonal-Budgeted Trotterization for Efficient Quantum Hamiltonian Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster session",
+   "chairs": [
+    "Mark Endrei {Mark Endrei Dblpcbaxhghi}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Taskflow: A General-purpose Task-parallel Programming System",
+     "authors": [
+      "Tsung-Wei Huang {Tsung-Wei Huang Dblpbdxhjdd}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "The XOR State Channel: A Two-Word Single-Writer Notification Primitive for Multi-Lane Host–Worker Coordination",
+     "authors": [
+      "Antony Vladimir Montemayor Terazas"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "TAAgent: Bridging the Intent-Execution Gap in Heterogeneous Medical AI Clusters with LLM-Driven Orchestration",
+     "authors": [
+      "Yan Wang {Yan Wang Dblpfjxccchycc}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Wave-Based Dispatch for Circuit Cutting in Hybrid HPC–Quantum Systems",
+     "authors": [
+      "Ricard Santiago Raigada García",
+      "Sergio Iserte {Sergio Iserte Dblpbbixheid}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Context-sensitive Floating-point Round-off Error Analysis",
+     "authors": [
+      "Charlie Joseph Keaney",
+      "Hans Vandierendonck {Hans Vandierendonck Dblpdexbdfa}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Faster Biobank-Scale Genomics through Sparse Linear Algebra on Genotype Representation Graph",
+     "authors": [
+      "Yifan Li {Yifan Li Dblpedxfgbb}",
+      "Qingyao Sun {Qingyao Sun Dblpchbxecfj}",
+      "Drew DeHaas {Drew DeHaas Dblpigxbbaj}",
+      "April Wei",
+      "Giulia Guidi {Giulia Guidi Dblpbidxiedj}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A Robust Examination of the Impacts of Asynchronous Estimation on the Outcomes of Molecular Dynamics Simulations",
+     "authors": [
+      "David Seaman {David Seaman Dblpjcxchji}",
+      "Hans Vandierendonck {Hans Vandierendonck Dblpdexbdfa}",
+      "Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}",
+      "Brian Dandurand"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "The RISC-V VecR extension: Adding Internal Registers to RVV",
+     "authors": [
+      "Mariusz Szczepaniak {Mariusz Szczepaniak Dblpeebxiibe}",
+      "Syed Waqar Nabi {Syed Waqar Nabi Dblpccxgicc}",
+      "Nikela Papadopoulou {Nikela Papadopoulou Dblpbhaxcbjd}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpahxcaah": "07/2007",
+  "Dblpbbixheid": "118/7483",
+  "Dblpbdaxggdd": "130/6633",
+  "Dblpbdgxaddh": "136/0337",
+  "Dblpbdxhjdd": "13/7933",
+  "Dblpbegxdacf": "146/3025",
+  "Dblpbfgxifgfyb": "156/8565-1",
+  "Dblpbhaxcbjd": "170/2193",
+  "Dblpbidxgfhhyb": "183/6577-1",
+  "Dblpbidxiedj": "183/8439",
+  "Dblpcbaxhghi": "210/7678",
+  "Dblpccxgicc": "22/6822",
+  "Dblpcgxjgff": "26/9655",
+  "Dblpchbxecfj": "271/4259",
+  "Dblpciaxceba": "280/2410",
+  "Dblpdaxicba": "30/8210",
+  "Dblpdccxajjc": "322/0992",
+  "Dblpdexbdfa": "34/1350",
+  "Dblpdfjxfiee": "359/5844",
+  "Dblpedxfgbb": "43/5611",
+  "Dblpeebxiibe": "441/8814",
+  "Dblpfaxbcdf": "50/1235",
+  "Dblpfdxdgfe": "53/3654",
+  "Dblpfjxccchycc": "59/2227-22",
+  "Dblpgaxhdc": "60/732",
+  "Dblpgdxghh": "63/677",
+  "Dblphexbchh": "74/1277",
+  "Dblpiaxbjae": "80/1904",
+  "Dblpicxgeeb": "82/6441",
+  "Dblpifxfiea": "85/5840",
+  "Dblpigxbbaj": "86/1109",
+  "Dblpjbxjcdb": "91/9231",
+  "Dblpjcxchji": "92/2798",
+  "Dblpjgxcjjh": "96/2997",
+  "Dblpwxzhengwangb": "w/ZhengWang1"
+ }
+}

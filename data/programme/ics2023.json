@@ -1,0 +1,316 @@
+{
+ "year": 2023,
+ "source": "https://nschiele.github.io/ICS2023/program.html",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Best Papers",
+   "chairs": [
+    "Bill Magro {Bill Magro Dblpbhexbbfi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FAZ: A flexible auto-tuned modular error-bounded compression framework for scientific data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Additive Modifications in LU Factorization Instead of Pivoting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FLORIA: A Fast and Featherlight Approach for Predicting Cache Performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilation and Scheduling",
+   "chairs": [
+    "Chen Ding {Chen Ding Dblpidxciccyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Transfer-learning-based Autotuning using Gaussian Copula",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Embeddings: A Similarity-Based Transfer Tuning Approach to Performance Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CMLCompiler: A Unified Compiler for Classical Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PAC: Preference-Aware Co-location Scheduling on Heterogeneous NUMA Architectures To Improve Resource Utilization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote Talk",
+   "chairs": [
+    "Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "HPC is dead, long live HPC! The future of HPC in a post-exascale era",
+     "authors": [
+      "William Magro {William Magro Dblpdjdxcfjg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tools and Libraries",
+   "chairs": [
+    "Dingwen Tao {Dingwen Tao Dblpbgcxaiac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "BiRFIA: Selective Binary Rewriting for Function Interception on ARM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight Huffman Coding for Efficient GPU Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards a Unified Implementation of GEMM in BLIS",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "I/O and Storage",
+   "chairs": [
+    "John Sopka"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Use Only What You Need: Judicious Parallelism For File Transfers in High Performance Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DStore: A Lightweight Scalable Learning Model Repository with Fine-Grain Tensor-Level Access",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DyVer: Dynamic Version Handling for Array Databases",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Accelerator Programming I",
+   "chairs": [
+    "Milind Kulkarni {Milind Kulkarni Dblpehxbaad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Accelerating BWA-MEM Read Mapping on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PERKS: a Locality-Optimized Execution Model for Iterative Memory-bound GPU Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wafer-Scale Fast Fourier Transforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-GPU Communication Schemes for Iterative Solvers: When CPUs are Not in Charge",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Large Scale Applications I",
+   "chairs": [
+    "Adnan Siraj Rakin {Adnan Siraj Rakin Dblpcbfxdgid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Hybrid Tensor-Expert-Data Parallelism Approach to Optimize Mixture-of-Experts Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable parallelization for the solution of phonon Boltzmann Transport Equation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Multi-grid Computation and Parallelization on Multi-cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FT-topo: Architecture-Driven Folded-Triangle Partitioning for Communication-efficient Graph Processing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Accelerator Programming II",
+   "chairs": [
+    "Amelie Chi Zhou {Amelie Chi Zhou Dblpbdbxggbj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Revisiting Temporal Blocking Stencil Optimizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BitGNN: Unleashing the Performance Potential of Binary Graph Neural Networks on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast All-Pairs Shortest Paths Algorithm in Large Sparse Graph",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RT-kNNS Unbound: Using RT Cores to Accelerate Unrestricted Neighbor Search",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Large Scale Applications II",
+   "chairs": [
+    "Piyush Sao {Piyush Sao Dblpbecxijhj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed-Memory Parallel JointNMF",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Software for Million-scale Exact Kernel Regression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HEAT: A Highly Efficient and Affordable Training System for Collaborative Filtering Based Recommendation on CPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Software-Hardware Co-design of Heterogeneous SmartNIC System for Recommendation Models Inference and Training",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Algorithms",
+   "chairs": [
+    "James McCombs {James R. McCombs Dblphhxeicc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GPULZ: Optimizing LZSS Lossless Compression for Multi-byte Data on Modern GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Anatomy of High-Performance GEMM with Online Fault Tolerance on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FMI: Fast and Cheap Message Passing for Serverless Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable algorithms for compact spanners on real world graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OpenFFT: An Adaptive Tuning Framework for 3D FFT on ARM Multicore CPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture and Interconnects",
+   "chairs": [
+    "Robert van Engelen {Robert van Engelen Dblpvxrobertavanengelen}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Seizing the Bandwidth Scaling of On-Package Interconnect in a Post-Moore's Law World",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Roar: A Router Microarchitecture for In-network Allreduce",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GRAP: Group-level Resource Allocation Policy for Reconfigurable Dragonfly Network in HPC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FLASH: FPGA-Accelerated Smart Switches with GCN Case Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SPARTA: Spatial Acceleration for Efficient and Scalable Horizontal Diffusion Weather Stencil Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling Reconfigurable HPC through MPI-based Inter-FPGA Communication",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbdbxggbj": "131/6619",
+  "Dblpbecxijhj": "142/8979",
+  "Dblpbgcxaiac": "162/0802",
+  "Dblpbhexbbfi": "174/1158",
+  "Dblpcbfxdgid": "215/3683",
+  "Dblpdjdxcfjg": "393/2596",
+  "Dblpehxbaad": "47/1003",
+  "Dblpfaxbcdf": "50/1235",
+  "Dblphhxeicc": "77/4822",
+  "Dblpidxciccyb": "83/2822-1",
+  "Dblpvxrobertavanengelen": "v/RobertAvanEngelen"
+ }
+}

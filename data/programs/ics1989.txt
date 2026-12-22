@@ -1,0 +1,57 @@
+# ICS 1989
+# source: https://dblp.org/ (conf/ics/1989)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Multicoloring with lots of colors | D. L. Harrar {D. L. Harrar Dblphgxbbfh}; James M. Ortega {James M. Ortega Dblphcxhhg}
+A formal framework handling the description and implementation of multigrid algorithms | Uwe Meyer {Uwe Meyer Dblphaxgfdgyd}; Guido Wirtz {Guido Wirtz Dblpwxguidowirtz}
+On the parallel solution of parabolic equations | Efstratios Gallopoulos {Efstratios Gallopoulos Dblpgxefstratiosgallopoulos}; Yousef Saad {Yousef Saad Dblpsxyousefsaad}
+The doconsider loop | Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}; Ravi Mirchandaney {Ravi Mirchandaney Dblpeaxbddd}; Kathleen Crowley {Kathleen Crowley Dblpcixehfi}
+Implementing Linda for distributed and parallel processing | Jerrold Leichter {Jerrold Leichter Dblpecxhadj}; Robert A. Whiteside {Robert A. Whiteside Dblpjjxcfig}
+An efficient message-passing scheduler based on guided self scheduling | David C. Rudolph {David C. Rudolph Dblpjexfjcj}; Constantine D. Polychronopoulos {Constantine D. Polychronopoulos Dblpgcxcgce}
+The composite binary cube - a family of interconnection networks for multiprocessors | Krishnan Padmanabhan {Krishnan Padmanabhan Dblpcixgjij}
+I/O issues for hypercubes | A. L. Narasimha Reddy {A. L. Narasimha Reddy Dblprxalnarasimhareddy}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
+Semi-iterative methods on distributed memory multiprocessor architectures | Apostolos Hadjidimos {Apostolos Hadjidimos Dblpiexbhcg}; Elias N. Houstis {Elias N. Houstis Dblpffxfgde}; John R. Rice {John R. Rice Dblprxjohnrrice}; M. K. Samartzis {M. K. Samartzis Dblpidxgaii}; Emmanuel A. Vavalis {Emmanuel A. Vavalis Dblpbexcjff}
+One-to-one mapping of process graphs onto a hypercube | Fikret Erçal {Fikret Erçal Dblpeaxcich}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+Automatic load balanced paritioning strategies for PDE computations | Nikos Chrisochoides {Nikos Chrisochoides Dblpebxfccc}; Catherine E. Houstis {Catherine E. Houstis Dblpaixeehj}; Elias N. Houstis {Elias N. Houstis Dblpffxfgde}; S. K. Kortesis {S. K. Kortesis Dblpfhxcbah}; John R. Rice {John R. Rice Dblprxjohnrrice}
+Multiprocessing algorithms for global spectral numerical weather prediction | Ross N. Hoffman {Ross N. Hoffman Dblpbbxgbdg}; Thomas Nehrkorn {Thomas Nehrkorn Dblphgxchc}
+Parallel calculations on the wind-driven oceanic circulation using Fourier pseudospectral methods | Zaphiris D. Christidis {Zaphiris D. Christidis Dblpiixbeei}
+Simulations of three-dimensional flows with the lattice Boltzmann equation on the IBM 3090/VF | Sauro Succi {Sauro Succi Dblphfxffhg}; Francisco J. Higuera {Francisco J. Higuera Dblphhxfadh}; Ferenc Szelényi {Ferenc Szelényi Dblpgaxcagj}
+Vectorized molecular dynamics algorithms for very large number of particles | Jacek Moscinski {Jacek Moscinski Dblphdxffie}; Monika Bargiel {Monika Bargiel Dblphgxgiag}; Jacek Kitowski {Jacek Kitowski Dblpdbxgicd}; Zbigniew Skotniczny {Zbigniew Skotniczny Dblpebxgbie}; Zbigniew A. Rycerz {Zbigniew A. Rycerz Dblpfaxeie}; Patrick W. M. Jacobs {Patrick W. M. Jacobs Dblpacxddjf}
+Control flow optimization for supercomputer scalar processing | Pohua P. Chang {Pohua P. Chang Dblpbjxbgji}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+A global resource-constrained parallelization technique | Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}
+Array distribution in SUPERB | Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}
+Compile-time detection of race conditions in a parallel program | Vasanth Balasundaram {Vasanth Balasundaram Dblpafxfac}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+A unified semantic approach for the vectorization and parallelization of generalized reductions | Pierre Jouvelot {Pierre Jouvelot Dblphjxgda}; Babak Dehbonei {Babak Dehbonei Dblpdixcfac}
+Constraint based vectorization | Brian D. Koblenz {Brian D. Koblenz Dblpfaxbec}; William B. Noyce {William B. Noyce Dblpjfxbaii}
+Intererence analysis tools for parallelizing programs with recursive data structures | Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}
+Data dependence analysis on multi-dimensional array references | Zhiyuan Li {Zhiyuan Li Dblplxzhiyuanliyb}; Pen-Chung Yew {Pen-Chung Yew Dblpyxpenchungyew}; Chuan-Qi Zhu {Chuan-Qi Zhu Dblpzxchuanqizhu}
+Interactive conversion of sequential to multitasking FORTRAN | Kevin Smith {Kevin Smith Dblpahxecebyc}; William F. Appelbe {William F. Appelbe Dblpdjxgiae}
+Alpha du centaur: a prototype environment for the design of parallel regular alorithms | Pierrick Gachet {Pierrick Gachet Dblphdxgigi}; Christophe Mauras {Christophe Mauras Dblpifxccgg}; Patrice Quinton {Patrice Quinton Dblpeexeagj}; Yannick Saouter {Yannick Saouter Dblpghxfigh}
+Parallelizing algorithms for MIMD architectures with shared memory | Jürgen Brehm {Jürgen Brehm Dblpffxfhdc}; Harry F. Jordan {Harry F. Jordan Dblpdhxgiid}
+Performance comparisons of Cholesky factorization algorithms using level-2 & 3 BLAS on the national advanced systems AS/XL Vector computer | Glenn R. Luecke {Glenn R. Luecke Dblpfixcadd}; Jae Heon Yun {Jae Heon Yun Dblpjjxeifj}; Howard W. Jespersen {Howard W. Jespersen Dblphaxfhfi}
+Portable and efficient factorization algorithms on the IBM 3090/VF | Peter Mayes {Peter Mayes Dblpgjxgija}; Giuseppe Radicati di Brozolo {Giuseppe Radicati di Brozolo Dblpggxhace}
+A comparison of parallel processing on Cray X-MP AND IBM 3090 VF multiprocessors | Ferenc Szelényi {Ferenc Szelényi Dblpgaxcagj}; Wolfgang E. Nagel {Wolfgang E. Nagel Dblpggxeabd}
+Data traffic reduction schemes for Cholesky factorization on asynchronous multiprocessor systems | Vijay K. Naik {Vijay K. Naik Dblphbxdabi}; Merrell L. Patrick {Merrell L. Patrick Dblpebxbgae}
+Rectangular spatial decomposition methods for parallel simulated annealing | Dan R. Greening {Dan R. Greening Dblpegxcf}; Frederica Darema {Frederica Darema Dblpgfxfcbd}
+Parallel algorithms for solution of tridiagonal systems on multicomputers | Xian-He Sun {Xian-He Sun Dblpsxxhsun}; Hong Zhang Sun {Hong Zhang Sun Dblpafxdhej}; Lionel M. Ni {Lionel M. Ni Dblpnxlionelmni}
+Very high-speed communication in large MIMD supercomputers | Wolfgang K. Giloi {Wolfgang K. Giloi Dblpcexebhe}; Wolfgang Schröder-Preikschat {Wolfgang Schröder-Preikschat Dblpcgxgeii}
+A version control approach to Cache coherence | Hoichi Cheong {Hoichi Cheong Dblpfaxfhe}; Alexander V. Veidenbaum {Alexander V. Veidenbaum Dblpvxalexandervveidenbaum}
+A asynchronous buffering network for tightly coupled multiprocessors | Yvon Jégou {Yvon Jégou Dblphgxbfdj}; André Seznec {André Seznec Dblpaixgaee}
+High-speed storage control schemes of HITACHI supercomputer S-820 system | Hideo Wada {Hideo Wada Dblpihxedeh}; Tadaaki Isobe {Tadaaki Isobe Dblpigxgjbg}; Masao Furukawa {Masao Furukawa Dblpajxggad}; Shun Kawabe {Shun Kawabe Dblpcfxedad}
+The Kyushu University reconfigurable parallel processor: design of memory and intercommunicaiton architectures | Kazuaki J. Murakami {Kazuaki J. Murakami Dblphaxbggd}; Shin-ichiro Mori {Shin-ichiro Mori Dblpfgxcjda}; Akira Fukuda {Akira Fukuda Dblpcbxghac}; Toshinori Sueyoshi {Toshinori Sueyoshi Dblpgdxedej}; Shinji Tomita {Shinji Tomita Dblpiexgdha}
+FEM-TORUS: token driven processor torus array functional simulation and performance evaluation - for processing of finite-element-method matrices | Kenji Onaga {Kenji Onaga Dblpcaxcgab}; Yoshiki Fushimi {Yoshiki Fushimi Dblpgbxdieh}; Toshimasa Watanabe {Toshimasa Watanabe Dblpfdxbgei}
+The specification of a new Manchester Dataflow machine | Yasuhiro Inagami {Yasuhiro Inagami Dblpcaxiaa}; John F. Foley {John F. Foley Dblpjexfbbg}
+The NOV-II super parallel computer for signal processing | Sadayasu Ono {Sadayasu Ono Dblpfexgaib}; Naohisa Ohta {Naohisa Ohta Dblpafxbecd}
+Supercomputer development in Europe | Wolfgang K. Giloi {Wolfgang K. Giloi Dblpcexebhe}
+Overview of a high-performance programmable pipeline structure | François Bodin {François Bodin Dblpgcxbbgg}; François Charot {François Charot Dblphfxegjb}; Charles Wagner {Charles Wagner Dblpegxgiha}
+Restricted Fetch&Phi operations for parallel processing | Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}; James E. Smith {James E. Smith Dblpbhxbjihyb}; James R. Goodman {James R. Goodman Dblpgxjamesrgoodman}
+Instruction fetch unit for parallel execution of branch instructions | Antonio González {Antonio González Dblpgxantoniogonzalezb}; José M. Llabería {José M. Llabería Dblplxjmllaberia}
+Performance benefits of large execution atomic units in dynamically scheduled machines | Stephen W. Melvin {Stephen W. Melvin Dblpcfxeejb}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Performance prediction of loop constructs on multiprocessor hierarchical-memory systems | Kyle A. Gallivan {Kyle A. Gallivan Dblpgxkyleagallivan}; William Jalby {William Jalby Dblpadxgcee}; Allen D. Malony {Allen D. Malony Dblpdfxehgb}; Harry A. G. Wijshoff {Harry A. G. Wijshoff Dblpwxharryagwijshoff}
+Influence of the stride on the cache utilization in the IBM 3090 VF | Giovanni Erbacci {Giovanni Erbacci Dblpiexegfd}; Giuseppe Paruolo {Giuseppe Paruolo Dblpbjxfbhb}; Giancarlo Tagliavini {Giancarlo Tagliavini Dblpaaxfgde}
+Performance analysis of buffered banyan networks under nonuniform traffic | Young Man Kim {Young Man Kim Dblpgixdgcj}; Kyungsook Y. Lee {Kyungsook Y. Lee Dblpgcxddac}
+Convergence rate and termination of asynchronous iterative algorithms | Dimitri P. Bertsekas {Dimitri P. Bertsekas Dblpbxdimitripbertsekas}; John N. Tsitsiklis {John N. Tsitsiklis Dblpaaxefgd}
+Acceleration of the outer conjugate gradient by reorthogonalization for a domain decomposition method for structural analysis problems | François-Xavier Roux {François-Xavier Roux Dblpbfxdhgi}
+Vectorizing a robust inner product algorithm | Dennis Weeks {Dennis Weeks Dblpbhxgfha}

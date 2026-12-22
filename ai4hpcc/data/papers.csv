@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,programme
+1,2026,talk,CompLift: LLM-Assisted Compiler API Migration with Semantic Alignment,Yang Yang,,ai4hpcc2026.txt
+1,2026,paper,Towards Fully Automated Compiler Backend Generation with Multi-Agent Systems: How Far Are We?,Ming Zhong; Lei Qiu; Lulin Wang; Hongna Geng; Xin Sun; Fang Lv,,ai4hpcc2026.txt
+1,2026,paper,Enhance Performance Tuning via LLM-guided Search Templates,Yassine Marzouki; Chunwei Xia; Vardan Voskanyan; Mike Basios; Leslie Kanthan; Zheng Wang,,ai4hpcc2026.txt
+1,2026,paper,RV-IR: An MLIR-Based Architecture-Aware Intermediate Representation for Heterogeneous RISC-V AI Acceleration,Zexin Jian; Shuhui Jia; Chunwei Xia; Di Wang; Chenxi Wang,,ai4hpcc2026.txt
+1,2026,paper,Compiler-ASR: Bridging the IR-to-Assembly Gap for Compiler Optimization via Architecture-Specific Reward,Kai Zhang; Shigang Li; Xueying Wang,,ai4hpcc2026.txt
+1,2026,paper,FHECrafter: A Multi-Agent Framework for Automated Fully Homomorphic Encrypted Tensor Program Generation,Qiuchu Yu; Ruiyuan Xu; Guangli Li,,ai4hpcc2026.txt
+1,2026,paper,From Naive CUDA to Triton: A Systematic Evaluation of AI-Era HPC Operator Development,Yixian Chen; Chunwei Xia,,ai4hpcc2026.txt
+1,2026,paper,Agent-Agnostic End-to-End C/C++ Application Performance Optimization,Hanning Lu; Chunwei Xia,,ai4hpcc2026.txt
+1,2026,paper,Augmenting LLM Code Translation with Compiler Analysis for C to Triton Kernel Generation,Xiao Qin; Chunwei Xia; Zheng Wang,,ai4hpcc2026.txt
+1,2026,paper,CoLo: Correcting LLM-Generated IR with Precise Error Location,Jiahao Chen; Xianbo He; Lulin Wang,,ai4hpcc2026.txt

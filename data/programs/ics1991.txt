@@ -1,0 +1,53 @@
+# ICS 1991
+# source: https://dblp.org/ (conf/ics/1991)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Parallel computer ADENART - its architecture and application | Hiroshi Kadota {Hiroshi Kadota Dblphaxcifa}; Katsuyuki Kaneko {Katsuyuki Kaneko Dblphdxggdh}; Ichiro Okabayashi {Ichiro Okabayashi Dblpbcfxabcd}; Tadashi Okamoto {Tadashi Okamoto Dblpbijxijie}; T. Mimura {T. Mimura Dblpccxebbc}; Yasuhiro Nakakura {Yasuhiro Nakakura Dblpfcxcgji}; Akiyoshi Wakatani {Akiyoshi Wakatani Dblpifxijb}; Masaitsu Nakajima {Masaitsu Nakajima Dblpdaxbhjd}; Junji Nishikawa {Junji Nishikawa Dblpbcfxabef}; K. Zaiki {K. Zaiki Dblphdxdijh}; Tatsuo Nogi {Tatsuo Nogi Dblpehxgife}
+The HyperDynamic architecture (massively parallel message-passing machine) - architecture and performance | Hojung Cha {Hojung Cha Dblpegxehih}; Peter Jones {Peter Jones Dblphjxcjah}
+High performance communication for MIMD supercomputers | Jochen Gries {Jochen Gries Dblpddxbgeg}; Axel Hahlweg {Axel Hahlweg Dblpidxbcij}; Ralf Harneit {Ralf Harneit Dblpbaxfcfh}; Axel Kern {Axel Kern Dblpggxcehf}; Hans Christoph Zeidler {Hans Christoph Zeidler Dblpeaxdbbj}
+Behavioral characterization of decoupled access/execute architecture | Daniel Windheiser {Daniel Windheiser Dblpjcxfebf}; William Jalby {William Jalby Dblpadxgcee}
+A space-efficient parallel garbage compaction algorithm | Wolfgang Küchlin {Wolfgang Küchlin Dblpkxwkuchlin}
+Vectorization and parallelization of irregular problems via graph coloring | Hans-Christian Hege {Hans-Christian Hege Dblpejxcid}; Hinnerk Stüben {Hinnerk Stüben Dblpcgxbbeh}
+Sequential description and parallel execution language DFCII dataflow supercomputers | Satoshi Sekiguchi {Satoshi Sekiguchi Dblpebxfaff}; Toshio Shimada {Toshio Shimada Dblphixdbfc}; Kei Hiraki {Kei Hiraki Dblpaexefcc}
+GRACIA: a software environment for graphical specification, automatic configuration and animation of parallel programs | Ottmar Krämer-Fuhrmann {Ottmar Krämer-Fuhrmann Dblpeexbcab}; T. Brandes {T. Brandes Dblpaaxbffe}
+A scheme to extract run-time parallelism form sequential loops | Chinhyun Kim {Chinhyun Kim Dblpdfxcfjg}; Jean-Luc Gaudiot {Jean-Luc Gaudiot Dblpgxjeanlucgaudiot}
+Compiler algorithms for event variable synchronization | Zhiyuan Li {Zhiyuan Li Dblplxzhiyuanliyb}
+Work distribution in parallel programs for distributed memory multiprocessors | Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}
+Routing and processor allocation on a Hypercycle-based multiprocessor | Nikitas J. Dimopoulos {Nikitas J. Dimopoulos Dblpjdxcffi}; Shivakumar Radhakrishnan {Shivakumar Radhakrishnan Dblpehxfcac}; Don Radvan {Don Radvan Dblpjixgcig}
+Geometry based mapping strategies for PDE computations | Nikos Chrisochoides {Nikos Chrisochoides Dblpebxfccc}; Elias N. Houstis {Elias N. Houstis Dblpffxfgde}; Catherine E. Houstis {Catherine E. Houstis Dblpaixeehj}
+Dynamic and static load scheduling performance on a NUMA shared memory multiprocessor | Xiaodong Zhang {Xiaodong Zhang Dblpdhxedfgyb}
+An algorithm for the generalized singular value decomposition on massively parallel computers | Haesun Park {Haesun Park Dblphixfdcc}; Lars-Magnus Ewerbring {Lars-Magnus Ewerbring Dblpbbxeaga}
+Exploiting parallelism in automatic differentiation | Christian H. Bischof {Christian H. Bischof Dblpbxchristianhbischof}; Andreas Griewank {Andreas Griewank Dblphjxbfjh}; David W. Juedes {David W. Juedes Dblpjxdavidwjuedes}
+Three-dimensional simulation of semiconductor devices on supercomputers | Karl P. Traar {Karl P. Traar Dblphdxdjai}; Martin Stiftinger {Martin Stiftinger Dblpabxegi}; Otto Heinreichsberger {Otto Heinreichsberger Dblpjjxdjgh}; Siegfried Selberherr {Siegfried Selberherr Dblpaaxgahg}
+Parallel conjugate gradient algorithms for solving the Neutron Diffusion Equation on SUPERNUM | Ansgar Böhm {Ansgar Böhm Dblpaaxbbja}; Jürgen Brehm {Jürgen Brehm Dblpffxfhdc}; Herbert Finnemann {Herbert Finnemann Dblpciaxjgie}
+Beyond loop partitioning: data assignment and overlap to reduce communication overhead | David E. Hudak {David E. Hudak Dblpibxdecd}; Santosh G. Abraham {Santosh G. Abraham Dblpabxgaeg}
+Automatic transformation of FORTRAN loops to reduce cache conflicts | Sesh Venugopal {Sesh Venugopal Dblpcexdhef}; William Eventoff {William Eventoff Dblpidxfccd}
+Optimization of array accesses by collective loop transformations | Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+Loop partitioning for distributed memory multiprocessors as unimodular transformations | Dattatraya Kulkarni {Dattatraya Kulkarni Dblpedxeegb}; Kamlesh G. Kumar {Kamlesh G. Kumar Dblpedxbgae}; Anupam Basu {Anupam Basu Dblpddxbdi}; Arogyaswami Paulraj {Arogyaswami Paulraj Dblppxarogyaswamipaulraj}
+A systolic array processor for biological information signal processing | E. T. Chow {E. T. Chow Dblphgxdjib}; John C. Peterson {John C. Peterson Dblpbhxbfbb}; Michael S. Waterman {Michael S. Waterman Dblpwxmichaelswaterman}; Tim Hunkapiller {Tim Hunkapiller Dblpebxgjjd}; Barbara A. Zimmermann {Barbara A. Zimmermann Dblpghxggc}
+Software and hardware parallelism on the iWarp multi-computer | Herbert G. Mayer {Herbert G. Mayer Dblpabxgeag}; Brent Baxter {Brent Baxter Dblpfaxgbga}
+Strip mining on SIMD architectures | Michael Weiss {Michael Weiss Dblpccdxhjef}
+Semantical interprocedural parallelization: an overview of the PIPS project | François Irigoin {François Irigoin Dblpbbxedgd}; Pierre Jouvelot {Pierre Jouvelot Dblphjxgda}; Rémi Triolet {Rémi Triolet Dblpbcxjf}
+The hierarchical task graph and its use in auto-scheduling | Constantine D. Polychronopoulos {Constantine D. Polychronopoulos Dblpgcxcgce}
+Accurate modelling of interconnection networks in vector supercomputers | J. E. Smith {J. E. Smith Dblpcdxdaij}; W. R. Taylor {W. R. Taylor Dblpcaxdibi}
+Combining hardware and software cache coherence strategies | David J. Lilja {David J. Lilja Dblpdixfgjc}; Pen-Chung Yew {Pen-Chung Yew Dblpyxpenchungyew}
+A software coherence scheme with the assistance of directories | Yung-Chin Chen {Yung-Chin Chen Dblpdcxbadb}; Alexander V. Veidenbaum {Alexander V. Veidenbaum Dblpvxalexandervveidenbaum}
+Mesh and pyramid algorithms for iconic indexing | Alok N. Choudhary {Alok N. Choudhary Dblpcxaloknchoudhary}; Sanjay Ranka {Sanjay Ranka Dblprxsanjayranka}
+Implementing partition on vector computers | Markus Hegland {Markus Hegland Dblphxmarkushegland}
+A parallel genetic algorithm for the graph partitioning problem | El-Ghazali Talbi {El-Ghazali Talbi Dblphexdaef}; Pierre Bessière {Pierre Bessière Dblpgcxfhdc}
+Experiences with data dependence abstractions | Michael Wolfe {Michael Wolfe Dblpacxbce}
+Extending the I test to direction vectors | Kleanthis Psarris {Kleanthis Psarris Dblpebxjfj}; Xiangyun Kong {Xiangyun Kong Dblpdcxhadh}; David Klappholz {David Klappholz Dblpkxdavidklappholz}
+Uniform techniques for loop optimization | William W. Pugh {William W. Pugh Dblppxwilliampugh}
+Supercomputers: where are the lost cycles? | Willi Schönauer {Willi Schönauer Dblpbbxcfji}; Hartmut Häfner {Hartmut Häfner Dblpicxeihh}
+Parallel programs and background load: efficiency studies with the PAR-Bench system | Wolfgang E. Nagel {Wolfgang E. Nagel Dblpggxeabd}; Markus A. Linn {Markus A. Linn Dblpbexehfg}
+Analyzing the performance of message passing MIMD Hypercubes: a study with the Intel iPSC/860 | Jukka Helin {Jukka Helin Dblpjhxgegh}; Rudolf Berrendorf {Rudolf Berrendorf Dblpjjxgjdg}
+Parallel program behavioral study on a shared-memory multiprocessor | Hock-Beng Lim {Hock-Beng Lim Dblpgjxgiji}; Pen-Chung Yew {Pen-Chung Yew Dblpyxpenchungyew}
+Analysis of scalability of parallel algorithms and architectures: a survey | Vipin Kumar {Vipin Kumar Dblpkxvipinkumaryb}; Anshul Gupta {Anshul Gupta Dblpejxdeaj}
+Solving banded systems using a parallel programming language with hierarchically data descriptive features | Fujio Yamamoto {Fujio Yamamoto Dblpafxgfji}
+Programming data parallel algorithms on distributed memory using Kali | Charles Koelbel {Charles Koelbel Dblpcxcharleskoelbel}; Piyush Mehrotra {Piyush Mehrotra Dblpddxdfe}
+PATCH - a new algorithm for rapid incremental dependence analysis | William F. Appelbe {William F. Appelbe Dblpdjxgiae}; Kevin Smith {Kevin Smith Dblpahxecebyc}; Kurt Stirewalt {Kurt Stirewalt Dblpsxrekurtstirewalt}
+Analysis and transformation in the ParaScope editor | Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}; Chau-Wen Tseng {Chau-Wen Tseng Dblptxchauwentseng}
+A performance bound analysis of multistage combining networks using a probabilistic model | Byung-Chang Kang {Byung-Chang Kang Dblpcjxdaha}; Gyungho Lee {Gyungho Lee Dblpgdxgadg}; Richard Y. Kain {Richard Y. Kain Dblpddxehii}
+Supercomputer workload decomposition and analysis | David K. Bradley {David K. Bradley Dblpaixbagh}; George Cybenko {George Cybenko Dblpcxgcybenko}; John L. Larson {John L. Larson Dblpejxejaf}; F. Ahmad {F. Ahmad Dblpifxgidd}; J. Golab {J. Golab Dblpahxgeie}; Mark Straka {Mark Straka Dblpbdgxhjjc}

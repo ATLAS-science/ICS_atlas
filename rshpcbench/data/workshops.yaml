@@ -1,0 +1,13 @@
+# All RS-HPCBench workshops, held together with ICS, at the same place, in the same week.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number, where known, is in the comment
+# year     year it took place
+# dates    the workshop's own day where known, else the days of the conference
+# place    city and country: the place of the conference that year
+# web      the page of the conference or of the proceedings
+# program  the file in data/programs/ with its papers ("" = not in yet)
+# checked  true when dates and papers were read in the proceedings or the programme
+# host     the conference it was held together with: always ICS (ics), so in the joint atlas
+#          its galaxy lies inside the ICS galaxy
+
+- {n: 1, year: 2026, dates: "July 6, 2026", place: "Belfast, UK", web: "https://software.llnl.gov/benchpark/ics.html", program: "rshpcbench2026.txt", checked: true, host: ics}   # with ICS 2026

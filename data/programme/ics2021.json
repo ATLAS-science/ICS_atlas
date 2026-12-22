@@ -1,0 +1,372 @@
+{
+ "year": 2021,
+ "source": "https://ics21.github.io/program",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Loop Optimizations",
+   "chairs": [
+    "Milind Chabbi {Milind Chabbi Dblpbbfxeiha}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Inter-loop optimization in RAJA using loop chains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tile size selection of affine programs for GPGPUs using polyhedral cross-compilation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A practical tile size selection model for affine loop nests",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Analysis and Benchmarking",
+   "chairs": [
+    "Xuechen Zhang {Xuechen Zhang Dblpfbxhedfyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Does it matter?: OMPSanitizer: an impact analyzer of reported data races in OpenMP programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NumaPerf: predictive NUMA profiling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NPBench: a benchmarking suite for high-performance NumPy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DSGEN: concolic testing GPU implementations of concurrent dynamic data structures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Managing Parallelism",
+   "chairs": [
+    "Dimitrios Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Task-graph scheduling extensions for efficient synchronization and communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "μSteal: a theory-backed framework for preemptive work and resource stealing in mixed-criticality microservices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ThundeRiNG: generating multiple independent random number sequences on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resilience and Security",
+   "chairs": [
+    "Dong Li {Dong Li Dblpehxeicgyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FT-BLAS: a high performance BLAS implementation with online fault tolerance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PSSM: achieving secure memory for GPUs with partitioned and sectored security metadata",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Jose Moreira {José E. Moreira Dblpbcxbfjd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Computational Microscopy of SARS-CoV-2",
+     "authors": [
+      "Rommie Amaro {Rommie E. Amaro Dblpdixbafbj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Yoav Etsion {Yoav Etsion Dblpijxgbaf}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Processing in Memory: Past, Present, and Future",
+     "authors": [
+      "Kevin Skadron {Kevin Skadron Dblpsxkevinskadron}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "New Architectures for HPC",
+   "chairs": [
+    "Trevor Mudge {Trevor N. Mudge Dblpmxtrevornmudge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Omegaflow: a high-performance dependency-based architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PLANAR: a programmable accelerator for near-memory data rearrangement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power and energy efficient routing for Mach-Zehnder interferometer based photonic switches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Exploiting Non-Volatile Memory",
+   "chairs": [
+    "Dhabaleswar Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Athena: high-performance sparse tensor contraction sequence on heterogeneous memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing large-scale plasma simulations on persistent memory-based heterogeneous memory with effective data placement across memory hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MD-HM: memoization-based molecular dynamics simulations on big memory system",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning (1)",
+   "chairs": [
+    "Dingwen Tao {Dingwen Tao Dblpbgcxaiac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enabling energy-efficient DNN training on hybrid GPU-FPGA accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proxima: accelerating the integration of machine learning in atomistic simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partitioning sparse deep neural networks for scalable training and inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning (2)",
+   "chairs": [
+    "Hui Guan {Hui Guan Dblphhxggefyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ClickTrain: efficient and accurate end-to-end deep learning training via fine-grained architecture-preserving pruning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SumMerge: an efficient algorithm and implementation for weight repetition-aware DNN inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating DNNs inference with predictive layer fusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AUTO-PRUNE: automated DNN pruning and mapping for ReRAM-based accelerator",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Frank Mueller {Frank Mueller Dblpegxcjddyb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Quantum Computing with Atoms",
+     "authors": [
+      "Chris Monroe {Christopher Monroe Dblpdaexegci}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Data Locality and Vectorization",
+   "chairs": [
+    "Peter Hofstee {H. Peter Hofstee Dblpghxbagh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance portable back-projection algorithms on CPUs: agnostic data locality and vectorization optimizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A systematic approach to improving data locality across Fourier transforms and linear algebra operations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms Adapting to High-Performance Networks",
+   "chairs": [
+    "Xin Yuan {Xin Yuan Dblphixhbdyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Delay sensitivity-driven congestion mitigation for HPC systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Topology-aware optimizations for multi-GPU ptychographic image reconstruction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Data Structures and Algorithms",
+   "chairs": [
+    "Kento Sato {Kento Sato Dblphbxdagj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed merge forest: a new fast and scalable approach for topological analysis at scale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sandslash: a two-level framework for efficient graph pattern mining",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelization Constrained by Data Dependencies",
+   "chairs": [
+    "Jiajia Li {Jiajia Li Dblpijxjadcyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the automatic parallelization of subscripted subscript patterns using array property analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ALTO: adaptive linearized storage of sparse tensors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An optimized tensor completion library for multiple GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed-memory parallel algorithms for sparse times tall-skinny-dense matrix multiplication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Paper Candidates",
+   "chairs": [
+    "Yoav Etsion {Yoav Etsion Dblpijxgbaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HyQuas: hybrid partitioner based quantum circuit simulation system on GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FULL-W2V: fully exploiting data reuse for W2V on GPU-accelerated systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A performance portability framework for Python",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ProMT: optimizing integrity tree updates for write-intensive pages in secure NVMs",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbbfxeiha": "115/4870",
+  "Dblpbcxbfjd": "12/1593",
+  "Dblpbgcxaiac": "162/0802",
+  "Dblpdaexegci": "304/4628",
+  "Dblpdixbafbj": "38/10519",
+  "Dblpegxcjddyb": "46/2933-1",
+  "Dblpehxeicgyb": "47/4826-1",
+  "Dblpfaxbcdf": "50/1235",
+  "Dblpfbxhedfyb": "51/7435-1",
+  "Dblpghxbagh": "67/1067",
+  "Dblphbxdagj": "71/3069",
+  "Dblphhxggefyb": "77/6645-1",
+  "Dblphixhbdyb": "78/713-1",
+  "Dblpijxgbaf": "89/6105",
+  "Dblpijxjadcyb": "89/9032-1",
+  "Dblpmxtrevornmudge": "m/TrevorNMudge",
+  "Dblppxdhabaleswarkpanda": "p/DhabaleswarKPanda",
+  "Dblpsxkevinskadron": "s/KevinSkadron"
+ }
+}

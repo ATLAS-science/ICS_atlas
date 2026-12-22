@@ -1,0 +1,68 @@
+# ICS 1987
+# source: https://dblp.org/ (conf/ics/1987)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A Supercomputing Performance Evaluation Plan | David J. Kuck {David J. Kuck Dblpfjxbigh}; Ahmed H. Sameh {Ahmed H. Sameh Dblpegxcehd}
+A Perspective on Parallel Processing | Tilak Agerwala {Tilak Agerwala Dblpaxtilakagerwala}; Stephen L. Harvey {Stephen L. Harvey Dblpgfxdijh}
+Parallel Multigrid Methods: Implementation on SUPRENUM-like Architectures and Applications | Karl Solchenbach {Karl Solchenbach Dblpegxeefe}; Clemens-August Thole {Clemens-August Thole Dblpecxbdg}; Ulrich Trottenberg {Ulrich Trottenberg Dblptxulrichtrottenberg}
+Using Memory in the Cedar System | Robert E. McGrath {Robert E. McGrath Dblpddxfagc}; Perry A. Emrath {Perry A. Emrath Dblpecxdhci}
+Another Combining Scheme to Reduce Hot Spot Contention in Large Scale Shared Memory Parallel Computers | Gyungho Lee {Gyungho Lee Dblpgdxgadg}
+Applications Environment for the IBM Research Parallel Processor Prototype (RP3) | Frederica Darema {Frederica Darema Dblpgfxfcbd}
+High Speed Interconnection Using the Clos Network | William A. Payne III {William A. Payne III Dblpabxghhe}; Fillia Makedon {Fillia Makedon Dblpmxfilliamakedon}; W. Robert Daasch {W. Robert Daasch Dblpghxece}
+Multipath Hierarchies in Interconnection Networks | Peter A. Franaszek {Peter A. Franaszek Dblpcixgagb}; Christos J. Georgiou {Christos J. Georgiou Dblpcaxdbhf}
+Performance Analysis of Multi-Buffered Packet-Switching Networks in Multiprocessor Systems | Hyunsoo Yoon {Hyunsoo Yoon Dblpiixcdba}; Kyungsook Y. Lee {Kyungsook Y. Lee Dblpgcxddac}; Ming T. Liu {Ming T. Liu Dblplxmingtliu}
+Analysis of Interprocedural Side Effects in a Parallel Programming Environment | David Callahan {David Callahan Dblpeaxcife}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+Design and Rationale for MUPPET: A Programming Environment for Message Based Multiprocessors | Heinz Mühlenbein {Heinz Mühlenbein Dblphixdifb}; Ottmar Krämer {Ottmar Krämer Dblpfjxfgab}; F. Limburger {F. Limburger Dblpbhxfieg}; Monika Mevenkamp {Monika Mevenkamp Dblpahxggbf}; Siegfried Streitz {Siegfried Streitz Dblpcdxice}
+An Overview of the PTRAN Analysis System for Multiprocessing | Frances E. Allen {Frances E. Allen Dblpaxfeallen}; Michael G. Burke {Michael G. Burke Dblpdhxbgai}; Philippe Charles {Philippe Charles Dblphgxbeha}; Ron Cytron {Ron Cytron Dblpcxrcytron}; Jeanne Ferrante {Jeanne Ferrante Dblpfxjeanneferrante}
+Tools for Performance Evaluation of Parallel Machines | A. P. Wim Böhm {A. P. Wim Böhm Dblpbxapwbohm}; John R. Gurd {John R. Gurd Dblpecxdgdc}
+Strategies for Cache and Local Memory Management by Global Program Transformation | Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}; William Jalby {William Jalby Dblpadxgcee}; Kyle A. Gallivan {Kyle A. Gallivan Dblpgxkyleagallivan}
+Advanced Loop Optimizations for Parallel Computers | Constantine D. Polychronopoulos {Constantine D. Polychronopoulos Dblpgcxcgce}
+MIMD-Parallelization for SUPENUM | Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}; Hans P. Zima {Hans P. Zima Dblpghxfcff}
+Loop Quantization or Unwinding Done Right | Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}
+Vector Optimization vs. Vectorization | Michael Wolfe {Michael Wolfe Dblpacxbce}
+The Performance of Software-managed Multiprocessor Caches on Parallel Numerical Programs | Hoichi Cheong {Hoichi Cheong Dblpfaxfhe}; Alexander V. Veidenbaum {Alexander V. Veidenbaum Dblpvxalexandervveidenbaum}
+Realization of a Knowledge-Based Parallelization Tool in a Programming Environment | Thomas Brandes {Thomas Brandes Dblpjjxbhfg}; Manfred Sommer {Manfred Sommer Dblpsxmanfredsommer}
+Incremental Performance Contributions of Hardware Concurrency Extraction Techniques | Augustus K. Uht {Augustus K. Uht Dblpbdxdjgi}
+Access Patterns: A Useful Concept in Vector Programming | Yvon Jégou {Yvon Jégou Dblphgxbfdj}
+Scheduling Sequential Loops on Parallel Processors | Ashfaq A. Munshi {Ashfaq A. Munshi Dblphhxbhjf}; Barbara Simons {Barbara Simons Dblpsxbarbarabsimons}
+Management of PDE Software for Supercomputing | Jürgen-Friedrich Hake {Jürgen-Friedrich Hake Dblpdixcaih}; Willi Homberg {Willi Homberg Dblpaexdfde}
+Implementing Codes on a SIMD / SPMD Architecture: Application to a Subset of EISPACK | Bernard Philippe {Bernard Philippe Dblpdixgfhe}; Michèle Raphalen {Michèle Raphalen Dblphdxbdib}
+Supercomputing about Physical Objects | John R. Rice {John R. Rice Dblprxjohnrrice}
+The LINPACK Benchmark: An Explanation | Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Cluster-Partitioning Approaches to Mapping Parallel Programs onto a Hypercube | P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}; Fikret Erçal {Fikret Erçal Dblpeaxcich}
+A Parallel Graph Partitioning Algorithm for a Message-Passing Multiprocessor | John R. Gilbert {John R. Gilbert Dblpgxjohnrgilbert}; Earl Zmijewski {Earl Zmijewski Dblpbfxddfc}
+The Mapping of Applications to Multiple Bus and Banyan Interconnected Multiprocessor Systems: A Case Study | Catherine E. Houstis {Catherine E. Houstis Dblpaixeehj}; Mokhtar Aboelaze {Mokhtar Aboelaze Dblpggxcgjg}
+Communication and Control Costs of Domain Decomposition on Loosely Coupled Multiprocessors | Luigi Brochard {Luigi Brochard Dblpeexhadb}
+Half-Dynamic Scheduling with Data-flow Control | Hideki Sunahara {Hideki Sunahara Dblpjaxgfad}; Mario Tokoro {Mario Tokoro Dblptxmariotokoro}
+A Parallel Block Cyclic Reduction Algorithm for the Fast Solution of Elliptic Equations | Efstratios Gallopoulos {Efstratios Gallopoulos Dblpgxefstratiosgallopoulos}; Yousef Saad {Yousef Saad Dblpsxyousefsaad}
+A Group Explicit Solution Scheme for Non-Linear Parabolic PDEs on MIMD Parallel Systems | Michael P. Bekakos {Michael P. Bekakos Dblpceaxjahi}; David J. Evans {David J. Evans Dblpacxiacyb}
+Gaussian Elimination on Message Passing Architecture | Michel Cosnard {Michel Cosnard Dblpcxmichelcosnard}; Bernard Tourancheau {Bernard Tourancheau Dblpdixbjch}; Gilles Villard {Gilles Villard Dblpvxgillesvillard}
+Basic Linear Algebra Computations on the Sperry ISP | J. J. Du Croz {J. J. Du Croz Dblpehxbhhh}; Jerzy Wasniewski {Jerzy Wasniewski Dblpbexbfdh}
+Future Scientific Programming on Parallel Machines | Arvind {Arvind Dblpaxarvind}; Kattamuri Ekanadham {Kattamuri Ekanadham Dblpjhxgdf}
+Design and Scheduling of Mesh Array of Hardware Unifiers for Large-Scale Unification | Yifong Shih {Yifong Shih Dblpbhxbjdi}; Keki B. Irani {Keki B. Irani Dblpixkekibirani}
+A Systolic Array Structure for Matrix Multiplication in the Residue Number System | Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}; Suntae Hwang {Suntae Hwang Dblpfbxeieg}
+VLSI Arrays with Reconfigurable Buses | Dionisios I. Reisis {Dionisios I. Reisis Dblpejxcccj}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
+A Wavefront Array Processor Using Dataflow Processing Elements | John A. Vlontzos {John A. Vlontzos Dblpfbxedge}; Sun-Yuan Kung {Sun-Yuan Kung Dblpcfxegea}
+Finite Element Methods on Parallel and Vector Computers: Application in Fluid Dynamics | Jocelyne Erhel {Jocelyne Erhel Dblpbfxcheg}
+LU Factorization with Maximum Performances on FPS Architectures 38/64 BIT | Angelo Corana {Angelo Corana Dblpbcxejig}; Claudio Martini {Claudio Martini Dblpfixhif}; Sandro Ridella {Sandro Ridella Dblpedxfjbj}; Claudia Rolando {Claudia Rolando Dblpebxffj}
+MSC / NASTRAN on AMDAHL Vector Processors; Adaptation and Performance | C. Y. Chen {C. Y. Chen Dblpdcxeda}
+Parallel Systolic LU Factorization for Simplex Updates | Konstantinos G. Margaritis {Konstantinos G. Margaritis Dblpdixeeeg}; David J. Evans {David J. Evans Dblpacxiacyb}
+Solving Elliptic Problems by the Domain Decomposition Method Using Proconditioning Matrices Derived by Multilevel Splitting of the Finite Element Matrix | Raytcho D. Lazarov {Raytcho D. Lazarov Dblpidxceff}; Panayot S. Vassilevski {Panayot S. Vassilevski Dblpvxpanayotvassilevski}; Svetozar Margenov {Svetozar Margenov Dblpgbxbbeh}
+Major Research Activities in Parallel Processing in Japan | Yoichi Muraoka {Yoichi Muraoka Dblpajxec}; Toshikazu Marushima {Toshikazu Marushima Dblpgexbijj}
+A High Resolution Parallel Legendre Transform Algorithm | David F. Snelling {David F. Snelling Dblpegxehha}
+Parallelization of a Reservoir Simulator | Terje Kårstad {Terje Kårstad Dblpjdxcgcj}; Adolfo Henriquez {Adolfo Henriquez Dblpghxfiab}; Knut Korsell {Knut Korsell Dblpaixfidg}
+A Computer Graphics Rendering Algorithm for Use on a SIMD Machine | Scott Whitman {Scott Whitman Dblpbdxhgb}; Scott Dyer {Scott Dyer Dblpefxdaii}
+Benchmark of the Extended Basic Linear Algebra Subprograms on the NEC SX-2 Supercomputer | Rumi M. Dubash {Rumi M. Dubash Dblpfhxfeid}; J. L. Fredin {J. L. Fredin Dblpcfxdiei}; Olin G. Johnson {Olin G. Johnson Dblpfexeghc}
+Least-Squares Iterative Solution on a Fixed-Size VLSI Architecture | Evanthia Papadopoulou {Evanthia Papadopoulou Dblpjdxeigi}; Theodore S. Papatheodorou {Theodore S. Papatheodorou Dblpgfxdjad}
+Parallel Matrix Factorizations on a Shared Memory MIMD Computer | Nikolaos M. Missirlis {Nikolaos M. Missirlis Dblphgxfced}; F. I. Tjaferis {F. I. Tjaferis Dblpafxge}
+Fast Parallel Algorithms for Processing of Joins | Dennis E. Shasha {Dennis E. Shasha Dblpsxdennisshasha}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}
+Performance Analysis for a Join Processor | Guang-Sheen Liu {Guang-Sheen Liu Dblpacxeibc}; Huei-Huang Chen {Huei-Huang Chen Dblpeexbaeg}
+Parallel Algorithms for Parenthesis Matching and Generation of Random Balanced Sequences of Parentheses | Dilip Sarkar {Dilip Sarkar Dblpsxdilipsarkar}; Narsingh Deo {Narsingh Deo Dblpjdxehae}
+Superlinear Speedup for Parallel Backtracking | Ewald Speckenmeyer {Ewald Speckenmeyer Dblpsxewaldspeckenmeyer}; Burkhard Monien {Burkhard Monien Dblpmxburkhardmonien}; Oliver Vornberger {Oliver Vornberger Dblpvxolivervornberger}
+On the Processing Time of a Parallel Linear System Solver | Andreas Stafylopatis {Andreas Stafylopatis Dblpcjxjeh}; Athanasios Drigas {Athanasios Drigas Dblpchxbgad}
+A Risc-Type Structural Design of the Hermes Multiprocessor Kernel | Dimitris K. Fotakis {Dimitris K. Fotakis Dblpbdjxhiei}; Nikolaos G. Bourbakis {Nikolaos G. Bourbakis Dblpbxnikolaosgbourbakis}
+Supercomputing in Europe -1987 | Iain S. Duff {Iain S. Duff Dblphfxicb}
+Domain Decomposition in Distributed and Shared Memory Environments. I: A Uniform Decomposition and Performance Analysis for the NCUBE and JPL Mark IIIfp Hypercubes | Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}
+A Technique for Compiling Execution Graph Expressions for Restricted and Parallelism in Logic Programs | Doug DeGroot {Doug DeGroot Dblpdxdougdegroot}

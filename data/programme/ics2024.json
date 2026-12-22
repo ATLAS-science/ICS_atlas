@@ -1,0 +1,386 @@
+{
+ "year": 2024,
+ "source": "https://ics2024.github.io/program.html",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited talk",
+   "chairs": [
+    "Hironori Nakajo {Hironori Nakajo Dblpjhxgicg}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "European Supercomputers: Buy versus Build",
+     "authors": [
+      "Mateo Valero {Mateo Valero Dblpvxmateovalero}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Best Paper Nominees",
+   "chairs": [
+    "Murali Annavaram {Murali Annavaram Dblpacxfibc}",
+    "Ana Lucia Varbanescu {Ana Lucia Varbanescu Dblpgcxddba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DAWN: Matrix Operation-Optimized Algorithm for Shortest Paths Problem on Unweighted Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Arkade: k-Nearest Neighbor Search With Non-Euclidean Distances using GPU Ray Tracing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shared Virtual Memory: Its Design and Performance Implications for Diverse Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FuseIM: Fusing Probabilistic Traversals for Influence Maximization on Exascale Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Autonomous Parallelization of Transformer Model Inference on Heterogeneous Edge Devices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory and Storage Systems",
+   "chairs": [
+    "Y. C. Tay {Y. C. Tay Dblptxyctay}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LCM: LLM-focused Hybrid SPM-cache Architecture with Cache Management for Multi-Core AI Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HMComp: Extending Near-Memory Capacity using Compression in Hybrid Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NUCAlloc: Fine-Grained Block Placement in Hashed Last-Level NUCA Caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Vector Code Semantics for Efficient Data Cache Prefetching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Emerging supercomputing applications",
+   "chairs": [
+    "Mehmet Belviranli {Mehmet E. Belviranli Dblpjixjecd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Real-time High-resolution X-Ray Computed Tomography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RayJoin: Fast and Precise Spatial Join",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differentiating Set Intersections in Maximal Clique Enumeration by Function and Subproblem Size",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Attention by Exploiting Data Reuse on ARM Multi-core CPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Kenji Kise {Kenji Kise Dblpaaxdhih}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "From Past to Future: The Legacy and Hypothesis of Supercomputing",
+     "authors": [
+      "Naoki Shinjo {Naoki Shinjo Dblpfexbbbhg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reliability, dependability and availability",
+   "chairs": [
+    "Marco Minutoli {Marco Minutoli Dblpbgfxeegh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Minimizing Coherence Errors via Dynamic Decoupling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Soft Error Resilience at Near-Zero Cost",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding GPU Memory Corruption at Extreme Scale: The Summit Case Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Input Range Generation for Compiler-Induced Numerical Inconsistencies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Heterogeneous software: GPUs and domain specific accelerators",
+   "chairs": [
+    "Jun Yang {Jun Yang Dblpyxjunyangc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Accurate Computation of the Logarithm of Modified Bessel Functions on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RDMA-Based Algorithms for Sparse Matrix Multiplication on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Ranges: A Model for Distributed Data Structures, Algorithms, and Views",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stencil Computation with Vector Outer Product",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cloud and ML Systems Efficiency",
+   "chairs": [
+    "Ryohei Kobayashi"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Ymir: A Scheduler for Foundation Model Fine-tuning Workloads in Datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DeepHYDRA: A Hybrid Deep Learning and DBSCAN-Based Approach to Time-Series Anomaly Detection in Dynamically-Configured Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient and Scalable Approach to Build Co-occurrence Matrix for DNN's Embedding Layer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling for Cyber-Physical Systems with Heterogeneous Processing Units under Real-World Constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Accelerator Designs",
+   "chairs": [
+    "Saday Sadayappan {Saday Sadayappan Dblpcibxchdi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SLIDEX: A Novel Architecture for Sliding Window Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quasar-ViT: Hardware-Oriented Quantization-Aware Architecture Search for Vision Transformers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CLAY: CXL-based Scalable NDP Architecture Accelerating Embedding Layers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NEOCNN: NTT-Enabled Optical Convolution Neural Network Accelerator",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk",
+   "chairs": [
+    "Kiyofumi Tanaka {Kiyofumi Tanaka Dblpidxebdg}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "LLMs Everywhere: Acceleration from Servers to Mobile Devices in the Age of Generative AI",
+     "authors": [
+      "Michael Gschwind {Michael Gschwind Dblpgxmichaelgschwind}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Supercomputing Software and Security",
+   "chairs": [
+    "Jens Domke {Jens Domke Dblpbbxbaaid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "sys-sage: A Unified Representation of Dynamic Topologies & Attributes on HPC Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RTT-UAF: Reuse Time Tracking for Use-After-Free Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tile Size and Loop Order Selection using Machine Learning for Multi-/Many-Core Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Matrix-free SBP-SAT finite difference methods and the multigrid preconditioner on GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Interconnects and Networks",
+   "chairs": [
+    "Satoshi Ohshima {Satoshi Ohshima Dblpbixfigg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SmartFuse: Reconfigurable Smart Switches to Accelerate Fused Collectives in HPC Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CommBench: Micro-Benchmarking Hierarchical Networks with Multi-GPU, Multi-NIC Nodes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "gZCCL: Compression-Accelerated Collective Communication Framework for GPU Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhanced UGAL Routing Schemes for Dragonfly Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine learning systems",
+   "chairs": [
+    "Youtao Zhang {Youtao Zhang Dblpzxyoutaozhang}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Coordinated Strategy for GNN Combining Computational Graph and Operator Optimizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AutoSched: An Adaptive Self-configured Framework for Scheduling Deep Learning Training Workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sylva: Sparse Embedded Adapters via Hierarchical Approximate Second-Order Information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fasor: A Fast Tensor Program Optimization Framework for Efficient DNN Deployment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Software Design for Accelerators",
+   "chairs": [
+    "Miquel Pericàs {Miquel Pericàs Dblpcjxfddf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Snoopie: A Multi-GPU Communication Profiler and Visualizer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RadiK: Scalable and Optimized GPU-Parallel Radix Top-K Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerated Auto-Tuning of GPU Kernels for Tensor Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FASTEN: Fast GPU-accelerated Segmented Matrix Multiplication for Heterogenous Graph Neural Networks",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxdhih": "00/3787",
+  "Dblpacxfibc": "02/5812",
+  "Dblpbbxbaaid": "11/10083",
+  "Dblpbgfxeegh": "165/4467",
+  "Dblpbixfigg": "18/5866",
+  "Dblpcibxchdi": "281/2738",
+  "Dblpcjxfddf": "29/5335",
+  "Dblpfexbbbhg": "54/11176",
+  "Dblpgcxddba": "62/3310",
+  "Dblpgxmichaelgschwind": "g/MichaelGschwind",
+  "Dblpidxebdg": "83/4136",
+  "Dblpjhxgicg": "97/6826",
+  "Dblpjixjecd": "98/9423",
+  "Dblptxyctay": "t/YCTay",
+  "Dblpvxmateovalero": "v/MateoValero",
+  "Dblpyxjunyangc": "y/JunYang2",
+  "Dblpzxyoutaozhang": "z/YoutaoZhang"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "year": 2020,
+ "source": "https://lists.mcs.anl.gov/pipermail/hpc-announce/2020-May/006987.html",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote: Algorithms and applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Computing, Data and COVID-19",
+     "authors": [
+      "Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpyxkayelick": "y/KAYelick"
+ }
+}

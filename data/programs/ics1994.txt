@@ -1,0 +1,51 @@
+# ICS 1994
+# source: https://dblp.org/ (conf/ics/1994)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Distributed storage control unit for the Hitachi S-3800 multivector supercomputer | Katsuyoshi Kitai {Katsuyoshi Kitai Dblpecxbjdd}; Tadaaki Isobe {Tadaaki Isobe Dblpigxgjbg}; Tadayuki Sakakibara {Tadayuki Sakakibara Dblpfjxgefg}; Shigeko Yazawa {Shigeko Yazawa Dblpbcxgge}; Yoshiko Tamaki {Yoshiko Tamaki Dblpiixeiih}; Teruo Tanaka {Teruo Tanaka Dblpajxbbgg}; Kouichi Ishii {Kouichi Ishii Dblpcgxdegf}
+A model for dataflow based vector execution | William Marcus Miller {William Marcus Miller Dblpgaxfadh}; Walid A. Najjar {Walid A. Najjar Dblpnxwalidanajjar}; A. P. Wim Böhm {A. P. Wim Böhm Dblpbxapwbohm}
+Synchronized access to streams in SIMD vector multiprocessors | Montse Peiron {Montse Peiron Dblpffxebgd}; Mateo Valero {Mateo Valero Dblpvxmateovalero}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}
+The privatizing DOALL test: a run-time technique for DOALL loop identification and array privatization | Lawrence Rauchwerger {Lawrence Rauchwerger Dblprxlawrencerauchwerger}; David A. Padua {David A. Padua Dblppxdavidapadua}
+Reducing data communication overhead for DOACROSS loop nests | Peiyi Tang {Peiyi Tang Dblpdjxggcc}; John N. Zigman {John N. Zigman Dblpbihxhceh}
+Evaluating automatic parallelization for efficient execution on shared-memory multiprocessors | Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+An evaluation of directory protocols for medium-scale shared-memory multiprocessors | Shubhendu S. Mukherjee {Shubhendu S. Mukherjee Dblpgfxbaej}; Mark D. Hill {Mark D. Hill Dblphxmarkdhill}
+An evaluation of a compiler optimization for improving the performance of a coherence directory | Farnaz Mounes-Toussi {Farnaz Mounes-Toussi Dblpbbixijia}; David J. Lilja {David J. Lilja Dblpdixfgjc}; Zhiyuan Li {Zhiyuan Li Dblplxzhiyuanliyb}
+Parallelisation of the SDEM distinct element stress analysis code on the KSR-1 | Gregory K. Egan {Gregory K. Egan Dblpacxehbf}; Graham D. Riley {Graham D. Riley Dblpbdxfgjh}; J. Mark Bull {J. Mark Bull Dblpdaxeifa}
+Ultrasonic wave propagation on parallel machines | Christophe Domain {Christophe Domain Dblpccfxgdjd}; J.-P. Grégoire {J.-P. Grégoire Dblpbbxegha}; Bernadette Thomas {Bernadette Thomas Dblpafxhfh}
+An efficient approach to computing fixpoints for complex program analysis | Li-Ling Chen {Li-Ling Chen Dblpigxcaij}; Williams Ludwell Harrison III {Williams Ludwell Harrison III Dblphgxbfa}
+Optimal local register allocation for a multiple-issue machine | Waleed Meleis {Waleed Meleis Dblpmxwaleedmeleis}; Edward S. Davidson {Edward S. Davidson Dblpdxesdavidson}
+Scheduling reductions | Xavier Redon {Xavier Redon Dblpjjxfaai}; Paul Feautrier {Paul Feautrier Dblpfcxffdh}
+A dominating set model for broadcast in all-port wormhole-routed 2D mesh networks | Yih-jia Tsai {Yih-jia Tsai Dblphaxdda}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}
+The interaction between virtual channel flow control and adaptive routing in wormhole networks | Swaminathan Ramany {Swaminathan Ramany Dblpgbxdejf}; Derek L. Eager {Derek L. Eager Dblpfaxfdbe}
+Fault-tolerant wormhole routing in tori | Suresh Chalasani {Suresh Chalasani Dblpbjxfcbi}; Rajendra V. Boppana {Rajendra V. Boppana Dblpaexchbi}
+Performance of the CM-5 scalable file system | Thomas T. Kwan {Thomas T. Kwan Dblpbexgjcf}; Daniel A. Reed {Daniel A. Reed Dblpihxcbab}
+Communication in the KSR1 MPP: performance evaluation using synthetic workload experiments | Eric L. Boyd {Eric L. Boyd Dblpacxdegg}; Edward S. Davidson {Edward S. Davidson Dblpdxesdavidson}
+Architecture implications of high-speed I/O for distributed-memory computers | Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}; Peter Steenkiste {Peter Steenkiste Dblpsxpetersteenkiste}
+Combining static and dynamic scheduling on distributed-memory multiprocessors | Oscar G. Plata {Oscar G. Plata Dblphhxfidb}; Francisco F. Rivera {Francisco F. Rivera Dblpgixfdcf}
+An optimal upper bound on the minimal completion time in distributed supercomputing | Lars Lundberg {Lars Lundberg Dblpfixdfg}; Håkan Lennerstad {Håkan Lennerstad Dblpcdxcfah}
+Compiler techniques for maximizing fine-grain and coarse-grain parallelism in loops with uniform dependences | Yeong-Sheng Chen {Yeong-Sheng Chen Dblpadxgehg}; Sheng-De Wang {Sheng-De Wang Dblphgxgdib}; Chien-Min Wang {Chien-Min Wang Dblpajxdjcb}
+Data and program restructuring of irregular applications for cache-coherent multiprocessor | Karen A. Tomko {Karen A. Tomko Dblptxkarenatomko}; Santosh G. Abraham {Santosh G. Abraham Dblpabxgaeg}
+Nonzero structure analysis | Aart J. C. Bik {Aart J. C. Bik Dblphgxffci}; Harry A. G. Wijshoff {Harry A. G. Wijshoff Dblpwxharryagwijshoff}
+Techniques to overlap computation and communication in irregular iterative applications | Antonio Lain {Antonio Lain Dblphhxbbhf}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
+Performance analysis of a synchronous, circuit-switched interconnection cached network | Vipul Gupta {Vipul Gupta Dblphhxbidb}; Eugen Schenfeld {Eugen Schenfeld Dblpdgxchhh}
+An analysis model on nonblocking multirate broadcast networks | Yuanyuan Yang {Yuanyuan Yang Dblpbaxcadbyb}
+Exploiting cache affinity in software cache coherence | Hui Li {Hui Li Dblpggxddih}; Kenneth C. Sevcik {Kenneth C. Sevcik Dblpsxkennethcsevcik}
+Performance evaluation of hybrid hardware and software distributed shared memory protocols | Rohit Chandra {Rohit Chandra Dblpaexeege}; Kourosh Gharachorloo {Kourosh Gharachorloo Dblphjxdghe}; Vijayaraghavan Soundararajan {Vijayaraghavan Soundararajan Dblpcexfd}; Anoop Gupta {Anoop Gupta Dblpgxanoopgupta}
+Limited area numerical weather forecasting on a massively parallel computer | Lex Wolters {Lex Wolters Dblpeixdcae}; Gerard Cats {Gerard Cats Dblpgdxfadb}; Nils Gustafsson {Nils Gustafsson Dblpejxggca}
+Fast phylogenetic analysis on a massively parallel machine | Hideo Matsuda {Hideo Matsuda Dblphjxgjcb}; Gary J. Olsen {Gary J. Olsen Dblpcdxfabi}; Ross A. Overbeek {Ross A. Overbeek Dblpoxrossaoverbeek}; Yukio Kaneda {Yukio Kaneda Dblpgexfjgf}
+Compiling performance models from parallel programs | Arjan J. C. van Gemund {Arjan J. C. van Gemund Dblpibxdeag}
+Queueing performance analysis of co-scheduling in a pool of processors environment | Margaret A. Schaar {Margaret A. Schaar Dblphgxgifi}; Kemal Efe {Kemal Efe Dblpahxjff}; Weijia Shang {Weijia Shang Dblpcjxgdfa}
+Normalized performance indices for message passing parallel programs | Sekhar R. Sarukkai {Sekhar R. Sarukkai Dblpagxeeej}; Jerry C. Yan {Jerry C. Yan Dblpjbxccfd}; Jacob Gotwals {Jacob Gotwals Dblpddxciae}
+The effectiveness of caches for vector processors | Jeffrey D. Gee {Jeffrey D. Gee Dblpghxehhg}; Alan Jay Smith {Alan Jay Smith Dblpsxalanjaysmith}
+Using virtual lines to enhance locality exploitation | Olivier Temam {Olivier Temam Dblpdfxbbdj}; Yvon Jégou {Yvon Jégou Dblphgxbfdj}
+MOB forms: a class of multilevel block algorithms for dense linear algebra operations | Juan J. Navarro {Juan J. Navarro Dblpgaxeec}; Toni Juan {Toni Juan Dblpeixdhae}; Tomás Lang {Tomás Lang Dblpffxghge}
+An approach to communication-efficient data redistribution | S. D. Kaushik {S. D. Kaushik Dblpdfxfac}; Chua-Huang Huang {Chua-Huang Huang Dblpgfxbjbd}; Rodney W. Johnson {Rodney W. Johnson Dblphaxgdgi}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+Twisted data layout | Tatsuya Shindo {Tatsuya Shindo Dblpahxddab}; Hidetoshi Iwashita {Hidetoshi Iwashita Dblpajxbjja}; Shaun Kaneshiro {Shaun Kaneshiro Dblpbbxdhgj}; Tsunehisa Doi {Tsunehisa Doi Dblpecxefea}; Junichi Hagiwara {Junichi Hagiwara Dblpiaxdcjg}
+Compiler and runtime support for out-of-core HPF programs | Rajeev Thakur {Rajeev Thakur Dblpbjxfdfb}; Rajesh Bordawekar {Rajesh Bordawekar Dblpcixgifb}; Alok N. Choudhary {Alok N. Choudhary Dblpcxaloknchoudhary}
+Compilation techniques for block-cyclic distributions | Seema Hiranandani {Seema Hiranandani Dblpdjxbdcg}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}; John M. Mellor-Crummey {John M. Mellor-Crummey Dblpmxjmmellorcrummey}; Ajay Sethi {Ajay Sethi Dblpedxefc}
+A generalized vision of some parallel bidiagonal systems solvers | Josep Lluís Larriba-Pey {Josep Lluís Larriba-Pey Dblpadxfhgh}; Juan J. Navarro {Juan J. Navarro Dblpgaxeec}; Oriol Roig {Oriol Roig Dblpejxbjb}; Angel Jorba {Angel Jorba Dblpbaxgeca}
+Analysis of non-strict functional implementations of the Dongarra-Sorensen eigensolver | Sumit Sur {Sumit Sur Dblpjdxfgdi}; A. P. Wim Böhm {A. P. Wim Böhm Dblpbxapwbohm}
+The parallel solution of nonsymmetric sparse linear systems using the H* reordering and an associated factorization | Kyle A. Gallivan {Kyle A. Gallivan Dblpgxkyleagallivan}; Bret A. Marsolf {Bret A. Marsolf Dblphbxgeda}; Harry A. G. Wijshoff {Harry A. G. Wijshoff Dblpwxharryagwijshoff}
+On sparse matrix reordering for parallel factorization | Bharat Kumar {Bharat Kumar Dblpjjxfggj}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}; Chua-Huang Huang {Chua-Huang Huang Dblpgfxbjbd}

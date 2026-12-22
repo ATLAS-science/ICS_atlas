@@ -1,0 +1,24 @@
+# Settings of the PhysQ atlas. The workshop was held only together with ICS, so it has no
+# repository of its own: it lives in the folder physq/ of the ICS atlas, and its page is docs/physq/
+# (build: ATLAS_SUB=physq). Made by tools/import_workshops.py.
+id: physq
+short: "PhysQ"
+name: "Workshop on Physics-Driven Approaches to Quantum Computing"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/ICS_atlas
+site: https://zebozebo702.github.io/ICS_atlas/physq/
+intro: >-
+  Every circle is a person who gave a paper or a talk at PhysQ, the Workshop on Physics-Driven Approaches to Quantum Computing:
+  a workshop on quantum computers seen from the side of physics: how real devices behave and how to model them.
+  It was held together with ICS, the ACM International Conference on Supercomputing, in 2026,
+  and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programme of the workshop (invited talks, session chairs).
+talks_note: >-
+  Keynotes and invited talks are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

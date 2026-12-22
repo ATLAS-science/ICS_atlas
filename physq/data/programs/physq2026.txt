@@ -1,0 +1,5 @@
+# PhysQ 2026 (workshop no. 1), held with ICS 2026
+# source: https://dblp.org/ (conf/ics/2026w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Quantum Optimization for Electromagnetics: Physics-Informed QAOA for Reconfigurable Intelligent Surfaces | Marco Pasquale {Marco Pasquale Dblpecdxeidf}; Erik M. Åsgrim {Erik M. Åsgrim Dblpecfxadbh}; Stefano Markidis {Stefano Markidis Dblpcfxcaga}; Oscar Quevedo-Teruel {Oscar Quevedo-Teruel Dblpecxbaiag}
+Which Superconducting Qubit Model is Good Enough?: From Effective Two-Level to Circuit-Based Hamiltonians for Pulse-Level Simulation | Frej Larssen {Frej Larssen Dblpedhxjabj}; Ivy Peng {Ivy Peng Dblpbgfxaaid}; Stefano Markidis {Stefano Markidis Dblpcfxcaga}
+When Noisy Quantum Order Finding Remains Recoverable for Shor's Algorithm | Qingxin Yang {Qingxin Yang Dblpbfxfgbc}; Stefano Markidis {Stefano Markidis Dblpcfxcaga}

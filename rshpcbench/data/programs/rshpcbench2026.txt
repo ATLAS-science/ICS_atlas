@@ -1,0 +1,9 @@
+# RS-HPCBench 2026, held with ICS 2026
+# source: https://dblp.org/ (conf/ics/2026w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (the workshop's programme, read 2026-12-21)
+@talk A First Step Towards Unifying Benchmark Descriptions | Jayesh Badwaik {Jayesh Badwaik Dblpcedxdgbe}; Andreas Herten {Andreas Herten Dblpbehxgibj}
+@talk Continuous Benchmarking for Production HPC Centers | Parikshit Ardhapurkar {Parikshit Ardhapurkar Dblpdjgxbbhg}; Sanjay Wandhekar {Sanjay Wandhekar Dblpcagxaabb}
+@talk Phoeni6: A Container-Based Framework for Reproducible and Fair Energy Comparison of AI Workloads | Antônio Oliveira-Filho; Wellington Silva-de-Souza {Wellington Silva-de-Souza Dblpcfexjeja}; Carlos A. Valderrama Sakuyama {Carlos A. Valderrama Sakuyama Dblpajxhhjcyb}; Samuel Xavier-de-Souza {Samuel Xavier-de-Souza Dblpjgxdad}
+@talk Reflections on Building Portable Benchmark Frameworks | Tuomas Koskela {Tuomas Koskela Dblpbhgxhdaa}
+@panel Speaker Panel and Open Discussion | Olga Pearce {Olga Pearce Dblpdaxicba}
+On Similarity of Computational Kernels in our Codes and Proxies | Michael McKinsey {Michael McKinsey Dblpdfexfbcj}; Stephanie Brink {Stephanie Brink Dblpcfcxegaf}; Olga Pearce {Olga Pearce Dblpdaxicba}
