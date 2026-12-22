@@ -1,0 +1,275 @@
+{
+ "year": 2000,
+ "source": "https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/2000/program.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Lies, Damn Lies, and Supercomputing",
+     "authors": [
+      "Steve Oberlin {Steve Oberlin Dblpcjxba}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Java Compilation and Performance",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic loop transformations and parallelization for Java",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiling object-oriented data intensive applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using complete system simulation to characterize SPECjvm98 benchmarks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Interconnection Networks/Network Processors",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance evaluation of a new routing strategy for irregular networks with source routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving parallel system performance by changing the arrangement of the network links",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing processor architectures for programmable network interfaces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sparse Compilation Techniques",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive reduction parallelization techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A compiler method for the parallel execution of irregular reductions in scalable shared memory multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Next-generation generic programming and its application to sparse matrix computations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "MP Scheduling, Load Balancing, Page Migration",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A simulation-based study of scheduling mechanisms for a dynamic cluster environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of dynamic load-balancing tools for parallel applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A case for use-level dynamic page migration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilation I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast greedy weighted fusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing transformations for locality enhancement of imperfectly-nested loop nests",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimized unrolling of nested loops",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Hierarchy",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardware-only stream prefetching and dynamic access ordering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Push vs. pull: data movement for linked data structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosting superpage utilization with the shadow memory and the partial-subblock TLB",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Micro-Architecture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Table size reduction for data value predictors by exploiting narrow width values",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using profiling to reduce branch misprediction costs on a dynamically scheduled processor",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Clusters and the Future of Populist Parallelism",
+     "authors": [
+      "Gregory F. Pfister {Gregory F. Pfister Dblpfjxebai}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An adaptive software library for fast Fourier transforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using accurate arithmetics to improve numerical reproducibility and stability in parallel applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Evaluation and Modeling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance evaluation of the IBM SP and the Compaq AlphaServer SC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance analysis of distributed applications using automatic classification of communication inefficiencies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A general performance model for parallel sweeps on orthogonal grids for particle transport calculations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "MP Potpourri",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardware spatial forwarding for widely shared data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A novel application development environment for large-scale scientific computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparative study of page-based and segment-based software DSM through compiler optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilation II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Unroll-based register coalescing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic compiler techniques for thread coarsening for multithreaded architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated cache optimizations using CME driven diagnosis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Instruction-Level Parallelism",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A low-complexity issue logic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Binary translation and architecture convergence issues for IBM system/390",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcjxba": "29/10",
+  "Dblpfjxebai": "59/4108"
+ }
+}

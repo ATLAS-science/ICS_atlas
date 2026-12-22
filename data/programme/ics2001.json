@@ -1,0 +1,401 @@
+{
+ "year": 2001,
+ "source": "https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/2001/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorial",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "IA-64 Architecture and Compiler Technology",
+     "authors": [
+      "Mauricio J. Serrano {Mauricio J. Serrano Dblpcbxbgae}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Memory Models",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Analytical cache models with applications to cache partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A synthesis of memory mechanisms for distributed architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The trade-off between implicit and explicit data distribution in shared-memory programming paradigms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilation I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fractal symbolic analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data locality enhancement by memory reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Eliminating redundancies in sum-of-product array computations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel: Systems Software for Complex Computing Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Systems Software for Complex Computing Systems",
+     "authors": [
+      "Frederica Darema {Frederica Darema Dblpgfxfcbd}",
+      "Constantine D. Polychronopoulos {Constantine D. Polychronopoulos Dblpgcxcgce}",
+      "Rudolf Eigenmann {Rudolf Eigenmann Dblpexrudolfeigenmann}",
+      "Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "What Happened to Supercomputing",
+     "authors": [
+      "Burton J. Smith {Burton J. Smith Dblpdgxgbae}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Compilation II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Monotonic evolution: an alternative to induction variable substitution for dependence analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing strategies for telescoping languages: procedure strength reduction and procedure vectorization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Loop optimization for a class of memory-constrained computations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms & Sparse Computation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast parallel in-memory 64-bit sorting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing locality for ODE solvers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Array language support for parallel sparse computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A parallel algorithm for sparse symbolic LU factorization without pivoting on out-of-core matrices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Development Tools",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tools for application-oriented performance tuning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Global optimization techniques for automatic parallelization of hybrid applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tuning high-performance scientific codes: the use of performance models to control resource usage during data migration and I/O",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computer aided hand tuning (CAHT): \"applying case-based reasoning to performance tuning\"",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Embedded Systems & Special Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cache performance for multimedia applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the potential of tolerant region reuse for multimedia applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of processor code efficiency for embedded systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving 3D geometry transformations on a simultaneous multithreaded SIMD processor",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel: Dynamic Data Driven Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Dynamic Data Driven Applications",
+     "authors": [
+      "Gregory J. McRae {Gregory J. McRae Dblpegxfgje}",
+      "Abhijit Deshmukh {Abhijit Deshmukh Dblpadxgibb}",
+      "Robert Sharpley {Robert C. Sharpley Dblpddxcdad}",
+      "Omar Ghattas {Omar Ghattas Dblpdbxcfce}",
+      "Frederica Darema {Frederica Darema Dblpgfxfcbd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Computer Architecture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reducing the complexity of the issue logic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Slice-processors: an implementation of operation-based prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Building a high-performance communication layer over virtual interface architecture on Linux clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integrating superscalar processor components to implement register caching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "New Directions for Data Assimilation",
+     "authors": [
+      "Gregory J. McRae {Gregory J. McRae Dblpegxfgje}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "High Performance Architecture & Multithreading",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "alpha-coral: a multigrain, multithreaded processor architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiplex: unifying conventional and speculative thread-level parallelism on a chip multiprocessor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing threaded MPI execution on SMP clusters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computational Challenges",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Demonstrating the scalability of a molecular dynamics application on a Petaflop computer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computational challenges in large-scale air pollution modelling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A network of cellular automata for a landslide simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Application Tools",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bringing together automatic differentiation and OpenMP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic code generation for a turbulence scheme",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards the effective parallel computation of matrix pseudospectra",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A graphical tool for driving the parallel computation of pseudosprectra",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilation & Hw-Sw Interface",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Register-sensitive selection, duplication, and sequencing of instructions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load and store reuse using register file contents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Gang Scheduling through job performance analysis and malleability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "High Performance Java",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving Java performance using hardware translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A framework for efficient reuse of binary code in Java",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Load Balancing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Algorithmic modifications to the Jacobi-Davidson parallel eigensolver to dynamically balance external CPU and memory load",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Workload decomposition for particle simulation applications on hierarchical distributed-shared memory parallel systems with integration of HPF and OpenMP",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Prefetching",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ARIMA time series modeling and forecasting for adaptive I/O prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating the impact of memory system performance on software prefetching and locality optimizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A novel renaming mechanism that boosts software prefetching",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpadxgibb": "03/6811",
+  "Dblpcbxbgae": "21/1604",
+  "Dblpdbxcfce": "31/2524",
+  "Dblpddxcdad": "33/2303",
+  "Dblpdgxgbae": "36/6104",
+  "Dblpegxfgje": "46/5694",
+  "Dblpexrudolfeigenmann": "e/RudolfEigenmann",
+  "Dblpgcxcgce": "62/2624",
+  "Dblpgfxfcbd": "65/5213",
+  "Dblpsxevgeniasmirni": "s/EvgeniaSmirni"
+ }
+}

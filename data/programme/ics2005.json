@@ -1,0 +1,314 @@
+{
+ "year": 2005,
+ "source": "https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/2005/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Opening talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Improving the State of Parallel Programming",
+     "authors": [
+      "Burton J. Smith {Burton J. Smith Dblpdgxgbae}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cache",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reducing latencies of pipelined cache accesses through set prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterization of L3 cache behavior of SPECjAppServer2002 and TPC-C",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A hybrid hardware/software approach to efficiently determine cache coherence Bottlenecks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A NUCA substrate for flexible CMP cache sharing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Value",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast branch misprediction recovery in out-of-order superscalar processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tornado warning: the perils of selective replay in multithreaded processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An asymmetric clustered processor based on value content",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A heterogeneously segmented cache architecture for a packet forwarding engine",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sampling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Low-overhead call path profiling of unmodified, optimized code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of a next generation sampling service for large scale data analysis applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online performance analysis by statistical sampling of microprocessor performance counters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved automatic testcase synthesis for performance model validation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilers I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic thread distribution for nested parallelism in OpenMP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight reference affinity analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Think globally, search locally",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Facilitating the search for compositions of program transformations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilers II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generating new general compiler optimization settings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An integrated simdization framework using virtual vectors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tasking with out-of-order spawn in TLS chip multiprocessors: microarchitecture and compilation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards automatic translation of OpenMP to MPI",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Threads",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TAPE: a transactional application profiling environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-power, low-complexity instruction issue using compiler assistance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Thread-Level Speculation on a CMP can be energy efficient",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power-aware resource allocation in high-end systems via online simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machines",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The architecture of the HP Superdome shared-memory multiprocessor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scaling physics and material science applications on a massively parallel Blue Gene/L system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization of MPI collective communication on BlueGene/L systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "New Architectures for a New Biology",
+     "authors": [
+      "David E. Shaw {David E. Shaw Dblphaxggc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Distributed Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Transparent caching with strong consistency in dynamic content web sites",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Disk layout optimization for reducing energy consumption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuous Replica Placement schemes in distributed systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A performance-conserving approach for reducing peak power consumption in server systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Operating Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "System noise, OS clock ticks, and fine-grained parallel applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Another approach to backfilled jobs: applying virtual malleability to expired windows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High performance support of parallel virtual file system (PVFS2) over Quadrics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The implications of working set analysis on supercomputing memory hierarchy design",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving the computational intensity of unstructured mesh applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel sparse LU factorization on second-class message passing platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache oblivious stencil computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multigrain parallel Delaunay Mesh generation: challenges and opportunities for multithreaded architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "System-Wide Issues",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "What is worth learning from parallel workloads?: a user and session based analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "affinity-on-next-touch: increasing the performance of an industrial PDE solver on a cc-NUMA system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic generation and tuning of MPI collective communication routines",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdgxgbae": "36/6104",
+  "Dblphaxggc": "70/662"
+ }
+}

@@ -1,0 +1,411 @@
+{
+ "year": 2016,
+ "source": "https://web.archive.org/web/2021/http://ics16.bilkent.edu.tr/programf.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Simulation and Analysis Engine: A Framework for Full-System Simulation and Analysis of Large-Scale Workloads",
+     "authors": [
+      "Nadav Chachmon {Nadav Chachmon Dblpecxiaah}",
+      "Magnus Christensson {Magnus Christensson Dblpcaxeihc}",
+      "Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "PGAS and Hybrid MPI+PGAS Programming Models on Modern HPC Clusters with Accelerators",
+     "authors": [
+      "Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}",
+      "Khaled Hamidouche {Khaled Hamidouche Dblpjjxbaffa}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Performance = Bandwidth divided by Latency",
+     "authors": [
+      "Yale N. Patt {Yale N. Patt Dblppxyalenpatt}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Heterogeneous Systems",
+   "chairs": [
+    "Mark Silberstein {Mark Silberstein Dblpjexcjjg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Polly-ACC Transparent compilation to heterogeneous hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hybrid CPU-GPU scheduling and execution of tree traversals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Dynamic Reuse Probability to Manage Shared Last-level Caches in CPU-GPU Heterogeneous Processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power, Energy, Variation",
+   "chairs": [
+    "Ulya Karpuzcu {Ulya R. Karpuzcu Dblpijxfjdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AEQUITAS: Coordinated Energy Management Across Parallel Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Runtime-Guided Mitigation of Manufacturing Variability in Power-Constrained Multi-Socket NUMA Nodes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Variation Among Processors Under Turbo Boost in HPC Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "NVMs & Persistent Memory",
+   "chairs": [
+    "Heon Yeom {Heon Young Yeom Dblpfixecbb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mini-Ckpts: Surviving OS Failures in Persistent Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High Performance Design for HDFS with Byte-Addressability of NVM and RDMA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Write-Aware Management of NVM-based Memory Extensions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Centers",
+   "chairs": [
+    "Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HOPE: Enabling Efficient Service Orchestration in Software-Defined Data Centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards an Adaptive Multi-Power-Source Datacenter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GreenGear: Leveraging and Managing Server Heterogeneity for Improving Energy Efficiency in Green Data Centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Noise Aware Scheduling in Data Centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Multiplication in Binary Fields on GPUs via Register Cache",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Innovative Applications and Technology Pivots: A Perfect Storm in Computing",
+     "authors": [
+      "Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "GPUs and SIMD",
+   "chairs": [
+    "Milind Kulkarni {Milind Kulkarni Dblpehxbaad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coherence-Free Multiview: Enabling Reference-Discerning Data Placement on GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SFU-Driven Transparent Approximation Acceleration on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reusing Data Reorganization for Efficient SIMD Parallelization of Adaptive Irregular Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Communication and Coherence",
+   "chairs": [
+    "Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SReplay: Deterministic Sub-Group Replay for One-Sided Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lynx: Using OS and Hardware Support for Fast Fine-Grained Inter-Core Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Timestamp-Based Cache Coherence Protocol for Many-Core Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tools and Libraries",
+   "chairs": [
+    "Sanyam Mehta {Sanyam Mehta Dblpbebxabgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "BLASX: A High Performance Level-3 BLAS Library for Heterogeneous Multi-GPU Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Peruse and Profit: Estimating the Accelerability of Loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulation and Analysis Engine for Scale-Out Workloads",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Potpourri",
+   "chairs": [
+    "Hao Wang {Hao Wang Dblpwxhaowangyc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Proteus: Exploiting Numerical Precision Variability in Deep Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Galaxyfly: A Novel Family of Flexible-Radix Low-Diameter Topologies for Large-Scales Interconnection Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Replichard: Towards Tradeoff between Consistency and Performance for Metadata",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory",
+   "chairs": [
+    "Daniel Wong {Daniel Wong Dblpdaxejfeyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TokenTLB: A Token-Based Page Classification Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Private Local Memories to Reduce the Opportunity Cost of Accelerator Integration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GCaR: Garbage Collection aware Cache Management with Improved Performance for Flash-based SSDs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [
+    "Frank Mueller {Frank Mueller Dblpegxcjddyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fairness-oriented OS Scheduling Support for Multicore Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling Tasks with Mixed Timing Constraints in GPU-Powered Real-Time Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CuMAS: Data Transfer Aware Multi-Application Scheduling for Shared GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelism Issues",
+   "chairs": [
+    "Didem Unat {Didem Unat Dblpjgxcjjh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DSMR: A Parallel Algorithm for Single-Source Shortest Path Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Transposition of Sparse Data Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SARVAVID: A Domain Specific Language for Developing Scalable Computational Genomics Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multiplication",
+   "chairs": [
+    "Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Balanced Hashing and Efficient GPU Sparse General Matrix-Matrix Multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Sparse Matrix-Vector Multiplication for Large-Scale Data Analytics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Prefetching",
+   "chairs": [
+    "Tobias Grosser {Tobias Grosser Dblpjbxjcdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TurboTiling: Leveraging Prefetching to Boost Performance of Tiled Codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph Prefetching Using Data Structure Knowledge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prefetching Techniques for Near-memory Throughput Processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GPU Architecture",
+   "chairs": [
+    "Ozcan Ozturk {Ozcan Ozturk Dblpijxbhjfyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Origami: Folding Warps for Energy Efficient GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Barrier-Aware Warp Scheduling for Throughput Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tag-Split Cache for Efficient GPGPU Cache Utilization",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpadxegda": "03/4630",
+  "Dblpaxgagrawal": "a/GAgrawal",
+  "Dblpbebxabgg": "141/0166",
+  "Dblpcaxeihc": "20/4872",
+  "Dblpdaxejfeyb": "30/4954-1",
+  "Dblpecxiaah": "42/8007",
+  "Dblpegxcjddyb": "46/2933-1",
+  "Dblpehxbaad": "47/1003",
+  "Dblpfixecbb": "58/4211",
+  "Dblpiixcgba": "88/2610",
+  "Dblpijxbhjfyb": "89/1795-1",
+  "Dblpijxfjdc": "89/5932",
+  "Dblpjbxjcdb": "91/9231",
+  "Dblpjexcjjg": "94/2996",
+  "Dblpjgxcjjh": "96/2997",
+  "Dblpjjxbaffa": "99/10550",
+  "Dblpmxandreasmoshovos": "m/AndreasMoshovos",
+  "Dblpmxonurmutlu": "m/OnurMutlu",
+  "Dblppxdhabaleswarkpanda": "p/DhabaleswarKPanda",
+  "Dblppxyalenpatt": "p/YaleNPatt",
+  "Dblpwxhaowangyc": "w/HaoWang-2"
+ }
+}

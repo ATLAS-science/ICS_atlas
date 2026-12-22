@@ -3,34 +3,48 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
 # checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/2007/program.php (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 31 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Tutorials | 
+@talk How to think algorithmically in parallel? | Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+@session Keynote 1 | 
 @keynote Current trends in computer architectures: multi-cores, many-cores and special-cores | Avi Mendelson {Avi Mendelson Dblpabxbdjh}
-@keynote Harnessing massive parallelism in the era of parallelism for the masses | Craig B. Stunkel {Craig B. Stunkel Dblpsxcraigbstunkel}
+@session Algorithms and applications I | 
 Scalability of the Nutch search engine | José E. Moreira {José E. Moreira Dblpbcxbfjd}; Maged M. Michael {Maged M. Michael Dblpmxmmmichael}; Dilma Da Silva {Dilma Da Silva Dblpadxgegd}; Doron Shiloach {Doron Shiloach Dblpdgxgfdc}; Parijat Dube {Parijat Dube Dblphhxchh}; Li Zhang {Li Zhang Dblpijxfjjcyc}
 Scalability analysis of SPMD codes using expectations | Cristian Coarfa {Cristian Coarfa Dblpfcxeeag}; John M. Mellor-Crummey {John M. Mellor-Crummey Dblpmxjmmellorcrummey}; Nathan Froyd {Nathan Froyd Dblpcaxeebe}; Yuri Dotsenko {Yuri Dotsenko Dblpijxdici}
+@session Runtime systems | 
 Proactive fault tolerance for HPC with Xen virtualization | Arun Babu Nagarajan {Arun Babu Nagarajan Dblpcaxfegd}; Frank Mueller {Frank Mueller Dblpegxcjddyb}; Christian Engelmann {Christian Engelmann Dblphbxefbe}; Stephen L. Scott {Stephen L. Scott Dblpifxfffc}
 Optimization and bottleneck analysis of network block I/O in commodity storage systems | Manolis Marazakis {Manolis Marazakis Dblpjaxdhae}; Vassilis Papaefstathiou {Vassilis Papaefstathiou Dblpjbxebcb}; Angelos Bilas {Angelos Bilas Dblpjgxefhi}
 GridRod: a dynamic runtime scheduler for grid workflows | Shahaan Ayyub {Shahaan Ayyub Dblpahxdbdg}; David Abramson {David Abramson Dblpajxgcad}
+@session Workload characterization | 
 Locality of sampling and diversity in parallel system workloads | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}
 Modeling correlated workloads by combining model based clustering and a localized sampling algorithm | Hui Li {Hui Li Dblpggxddihycf}; Michael Muskulus {Michael Muskulus Dblpfbxfafa}; Lex Wolters {Lex Wolters Dblpeixdcae}
 Characteristics of workloads used in high performance and technical computing | Razvan Cheveresan {Razvan Cheveresan Dblpdgxceib}; Matthew Ramsay {Matthew Ramsay Dblpahxcech}; Chris Feucht {Chris Feucht Dblphdxcihb}; Ilya Sharapov {Ilya Sharapov Dblphaxbida}
+@session Algorithms and applications II | 
 An operation stacking framework for large ensemble computations | Mehmet Belgin {Mehmet Belgin Dblpefxdagi}; Calvin J. Ribbens {Calvin J. Ribbens Dblpdaxefig}; Godmar Back {Godmar Back Dblpehxcgde}
 Executing irregular scientific applications on stream architectures | Mattan Erez {Mattan Erez Dblpjfxcaei}; Jung Ho Ahn {Jung Ho Ahn Dblpaxjunghoahn}; Jayanth Gummaraju {Jayanth Gummaraju Dblpfexgjj}; Mendel Rosenblum {Mendel Rosenblum Dblprxmendelrosenblum}; William J. Dally {William J. Dally Dblpdxwjdally}
 A symmetric transformation for 3-body potential molecular dynamics using force-decomposition in a heterogeneous distributed environment | J. V. Sumanth {J. V. Sumanth Dblpfaxefeg}; David R. Swanson {David R. Swanson Dblpigxbggg}; Hong Jiang {Hong Jiang Dblpbgxdgdbyb}
 Representation-transparent matrix algorithms with scalable performance | Peter Gottschling {Peter Gottschling Dblpfexbiaa}; David S. Wise {David S. Wise Dblpfgxefef}; Michael D. Adams {Michael D. Adams Dblpdhxddbgyb}
+@session Keynote 2 | 
+@keynote Harnessing massive parallelism in the era of parallelism for the masses | Craig B. Stunkel {Craig B. Stunkel Dblpsxcraigbstunkel}
+@session Architecture - Processor | 
 Tradeoff between data-, instruction-, and thread-level parallelism in stream processors | Jung Ho Ahn {Jung Ho Ahn Dblpaxjunghoahn}; Mattan Erez {Mattan Erez Dblpjfxcaei}; William J. Dally {William J. Dally Dblpdxwjdally}
 An L2-miss-driven early register deallocation for SMT processors | Joseph J. Sharkey {Joseph J. Sharkey Dblpehxdebg}; Dmitry V. Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}
 Sequencer virtualization | Perry H. Wang {Perry H. Wang Dblpejxegid}; Jamison D. Collins {Jamison D. Collins Dblpicxehei}; Gautham N. Chinya {Gautham N. Chinya Dblpjexdjdj}; Bernard Lint {Bernard Lint Dblpiexeeif}; Asit Mallick {Asit Mallick Dblpcfxcfih}; Koichi Yamada {Koichi Yamada Dblphjxfbjc}; Hong Wang {Hong Wang Dblpwxhongwangd}
+@session Message passing systems | 
 Automatic nonblocking communication for partitioned global address space programs | Wei-Yu Chen {Wei-Yu Chen Dblpabxeei}; Dan Bonachea {Dan Bonachea Dblpaixfafd}; Costin Iancu {Costin Iancu Dblpjhxggc}; Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
 A study of process arrival patterns for MPI collective operations | Ahmad Faraj {Ahmad Faraj Dblpgfxbhha}; Pitch Patarasuk {Pitch Patarasuk Dblpgjxdije}; Xin Yuan {Xin Yuan Dblphixhbdyb}
 High performance MPI design using unreliable datagram for ultra-scale InfiniBand clusters | Matthew J. Koop {Matthew J. Koop Dblpdexeidb}; Sayantan Sur {Sayantan Sur Dblpebxfjb}; Qi Gao {Qi Gao Dblphcxfifbye}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
+@session Architecture - Memory hierarchy | 
 Compression in cache design | Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai}; Anwar M. Ghuloum {Anwar M. Ghuloum Dblpfgxeafj}; Shobhit O. Kanaujia {Shobhit O. Kanaujia Dblphaxefih}
 Performance driven data cache prefetching in a dynamic software optimization system | Jean Christophe Beyler {Jean Christophe Beyler Dblpbexghgf}; Philippe Clauss {Philippe Clauss Dblpgfxbgic}
 Optimization of data prefetch helper threads with path-expression based statistical modeling | Tor M. Aamodt {Tor M. Aamodt Dblpaxtormaamodt}; Paul Chow {Paul Chow Dblpcxpaulchow}
 Increasing cache capacity through word filtering | Prateek Pujara {Prateek Pujara Dblpefxgfjc}; Aneesh Aggarwal {Aneesh Aggarwal Dblphcxebic}
+@session Architecture - Multiprocessor systems | 
 Active memory operations | Zhen Fang {Zhen Fang Dblpgcxdfhbyc}; Lixin Zhang {Lixin Zhang Dblpfcxfgbfyc}; John B. Carter {John B. Carter Dblpcxjohnbcarter}; Ali Ibrahim {Ali Ibrahim Dblpacxbjcj}; Michael A. Parker {Michael A. Parker Dblpdexjgab}
 Cooperative cache partitioning for chip multiprocessors | Jichuan Chang {Jichuan Chang Dblpicxgicf}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
 A low-cost mixed-mode parallel processor architecture for embedded systems | Shorin Kyo {Sholin Kyo Dblpkxshorinkyo}; Takuya Koga {Takuya Koga Dblpgdxfccf}; Hanno Lieske {Hanno Lieske Dblphfxffda}; Shouhei Nomoto {Shouhei Nomoto Dblpfhxbgg}; Shin'ichiro Okazaki {Shin'ichiro Okazaki Dblpbgxdhdd}
+@session Application optimization | 
 Sensitivity analysis for automatic parallelization on multi-cores | Silvius Vasile Rus {Silvius Vasile Rus Dblpbjixcdhg}; Maikel Pennings {Maikel Pennings Dblpgfxfaig}; Lawrence Rauchwerger {Lawrence Rauchwerger Dblprxlawrencerauchwerger}
 Adaptive performance control for distributed scientific coupled models | Mohamed Khamiss Hussein {Mohamed Khamiss Hussein Dblpbifxacih}; Kenneth R. Mayes {Kenneth R. Mayes Dblpmxkennethrmayes}; Mikel Luján {Mikel Luján Dblpdcxdbac}; John R. Gurd {John R. Gurd Dblpecxdgdc}
 Adaptive Strassen's matrix multiplication | Paolo D'Alberto {Paolo D'Alberto Dblpccxdbca}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}

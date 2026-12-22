@@ -1,0 +1,404 @@
+{
+ "year": 2011,
+ "source": "https://web.archive.org/web/2011/http://ics11.cs.arizona.edu/schedule.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "High Performance Computing Using POET",
+     "authors": [
+      "Qing Yi {Qing Yi Dblpgexdeei}",
+      "M. Faizur Rahman",
+      "Jichi Guo {Jichi Guo Dblpggxiedh}",
+      "Akshatha Bhat {Akshatha Bhat Dblpghxbbebb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "GPUs and General-Purpose Multicores: Programming Models, Compiler Optimization and Tuning",
+     "authors": [
+      "J. Ramanujam {J. Ramanujam Dblprxjramanujam}",
+      "P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Designing High-End Computing Systems and Programming Models with InfiniBand and High-Speed Ethernet",
+     "authors": [
+      "Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}",
+      "Pavan Balaji {Pavan Balaji Dblphaxcejb}",
+      "Sayantan Sur {Sayantan Sur Dblpebxfjb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Parallel Programming with MPI/SMPSs",
+     "authors": [
+      "Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}",
+      "Jesus Labarta {Jesús Labarta Dblpihxejde}",
+      "Bernd Mohr {Bernd Mohr Dblpmxberndmohr}",
+      "Jose Gracia {Jose Gracia Dblpbhxbagha}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "David K. Lowenthal {David K. Lowenthal Dblplxdavidklowenthal}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Rethinking Shared-Memory Languages and Hardware",
+     "authors": [
+      "Sarita V. Adve {Sarita V. Adve Dblpjhxebib}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Best Paper Candidates",
+   "chairs": [
+    "Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An execution strategy and optimized runtime support for parallelizing irregular reductions on modern GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic generation of executable communication specifications from parallel applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hystor: making the best use of solid state drives in high performance storage systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Transactional Memory",
+   "chairs": [
+    "Yang Ni"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Transactional conflict decoupling and value prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiset signatures for transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ZEBRA: a data-centric, hybrid-policy hardware transactional memory design",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Software Tools",
+   "chairs": [
+    "Todd Gamblin {Todd Gamblin Dblpbjxgfaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalable fine-grained call path tracing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generic topology mapping strategies for large-scale parallel architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Non-volatile Memory Systems",
+   "chairs": [
+    "Barry Rountree {Barry Rountree Dblpjcxcgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Page placement in hybrid memory systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance impact and interplay of SSD parallelism through advanced commands, allocation strategy and data granularity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Novel Hardware/Software Approaches",
+   "chairs": [
+    "Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SecureME: a hardware-software approach to full system security",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Processing data streams with hard real-time constraints on heterogeneous systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power",
+   "chairs": [
+    "Mohamed Zahran"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coordinating processor and main memory for efficientserver power control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing throughput/power trade-offs in hardware transactional memory using DVFS and intelligent scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Challenges and Opportunities in Renewable Energy and Energy Efficiency",
+     "authors": [
+      "Steven W. Hammond {Steven W. Hammond Dblpeixbgdi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Performance and Resilience for Solver Algorithms",
+   "chairs": [
+    "Jim Dehnert {James C. Dehnert Dblpicxigg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Characterizing the impact of soft errors on iterative methods in scientific computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High performance linpack benchmark: a fault tolerant implementation without checkpointing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling the performance of an algebraic multigrid cycle on HPC platforms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Model-Based Techniques",
+   "chairs": [
+    "Benjamin C. Lee {Benjamin C. Lee Dblplxbenjaminclee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimizing the datacenter for data-centric workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predictive coordination of multiple on-chip resources for chip multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An idiom-finding tool for increasing productivity of accelerators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 3",
+   "chairs": [
+    "Sally A. McKee {Sally A. McKee Dblpmxsallyamckee}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Performance Modeling as the Key to Extreme Scale Computing",
+     "authors": [
+      "William D. Gropp {William Gropp Dblpgxwilliamgropp}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Programming Models",
+   "chairs": [
+    "Qing Yi {Qing Yi Dblpgexdeei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mint: realizing CUDA performance in 3D stencil methods with annotated C",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MDR: performance model driven runtime for heterogeneous parallel platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active pebbles: parallel programming for data-driven applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Accelerator-Based Mathematics",
+   "chairs": [
+    "Jacqueline Chame {Jacqueline Chame Dblpeexeebi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automating GPU computing in MATLAB",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using GPUs to compute large out-of-card FFTs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic SIMD vectorization of fast fourier transforms for the larrabee and AVX instruction sets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Caching",
+   "chairs": [
+    "Martin Schulz {Martin Schulz Dblpahxgffj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cost-effectively offering private buffers in SoCs and CMPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A composite and scalable cache coherence protocol for large scale CMPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Controlling cache utilization of HPC applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Jeffrey K. Hollingsworth {Jeffrey K. Hollingsworth Dblphxjeffreykhollingsworth}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cosmic microwave background map-making at the petascale and beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A QHD-capable parallel H.264 decoder",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MP-PIPE: a massively parallel protein-protein interaction prediction engine",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Innovative Architecture Solutions",
+   "chairs": [
+    "Daniele Scarpazza {Daniele Paolo Scarpazza Dblpdjxfbag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The elephant and the mice: the role of non-strict fine-grain synchronization for modern many-core architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "F2BFLY: an on-chip free-space optical network with wavelength-switching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Karma: scalable deterministic record-replay",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpahxgffj": "07/6559",
+  "Dblpbgxdigj": "16/3869",
+  "Dblpbhxbagha": "17/10670",
+  "Dblpbjxgfaf": "19/6505",
+  "Dblpdjxfbag": "39/5106",
+  "Dblpebxfjb": "41/591",
+  "Dblpeexeebi": "44/4418",
+  "Dblpeixbgdi": "48/1638",
+  "Dblpfaxbcdf": "50/1235",
+  "Dblpgexdeei": "64/3448",
+  "Dblpggxiedh": "66/8437",
+  "Dblpghxbbebb": "67/11411",
+  "Dblpgxwilliamgropp": "g/WilliamGropp",
+  "Dblphaxcejb": "70/2491",
+  "Dblphxjeffreykhollingsworth": "h/JeffreyKHollingsworth",
+  "Dblpicxigg": "82/866",
+  "Dblpifxfiea": "85/5840",
+  "Dblpihxejde": "87/4934",
+  "Dblpjcxcgg": "92/266",
+  "Dblpjhxebib": "97/4181",
+  "Dblplxbenjaminclee": "l/BenjaminCLee",
+  "Dblplxdavidklowenthal": "l/DavidKLowenthal",
+  "Dblpmxberndmohr": "m/BerndMohr",
+  "Dblpmxsallyamckee": "m/SallyAMcKee",
+  "Dblppxdhabaleswarkpanda": "p/DhabaleswarKPanda",
+  "Dblprxjramanujam": "r/JRamanujam",
+  "Dblpsxpsadayappan": "s/PSadayappan"
+ }
+}

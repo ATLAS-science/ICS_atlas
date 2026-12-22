@@ -3,37 +3,63 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
 # checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/2002/ics02/program.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 33 papers of the proceedings placed in their sessions, 9 talks only in the programme, 1 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@keynote Clustered approaches to HPC via commodity HW + highly evolved SW | David J. Kuck {David J. Kuck Dblpfjxbigh}
+@session Tutorials | 
+@talk InfiniBand Architecture: Where is it Headed and What will be the Impact on High Performance Computing? | Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
+@talk Performance Analysis and Prediction for Large-Scale Scientific Applications | Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}; Harvey J. Wasserman {Harvey J. Wasserman Dblpebxedbc}
+@talk Embedded wireless networking using Bluetooth and 802.11: state-of-the-art and research challenges | Pravin Bhagwat {Pravin Bhagwat Dblpgjxbfci}
+@talk Minimally clocked microprocessor design | Diana Marculescu {Diana Marculescu Dblpfjxchbf}; David H. Albonesi {David H. Albonesi Dblpeexbgej}; Pradip Bose {Pradip Bose Dblpcbxegbc}
+@talk Energy Management for Server Clusters | Ram Rajamony {Ram Rajamony Dblpicxedi}; Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}
+@session Keynote 1 | 
 @keynote Can the earth simulator change the way humans think? | Tetsuya Sato {Tetsuya Sato Dblpedxfceg}
+@session Architecture I | John R. Gurd {John R. Gurd Dblpecxdgdc}
 Leveraging cache coherence in active memory systems | Daehyun Kim {Daehyun Kim Dblpifxfbej}; Mainak Chaudhuri {Mainak Chaudhuri Dblpdexdahb}; Mark A. Heinrich {Mark A. Heinrich Dblpagxdbgd}
 The architecture of the DIVA processing-in-memory chip | Jeffrey T. Draper {Jeffrey T. Draper Dblpihxdide}; Jacqueline Chame {Jacqueline Chame Dblpeexeebi}; Mary W. Hall {Mary W. Hall Dblphxmarywhall}; Craig S. Steele {Craig S. Steele Dblpdexgfa}; Tim Barrett {Tim Barrett Dblpjhxehca}; Jeff LaCoss {Jeff LaCoss Dblpdaxeeeb}; John J. Granacki {John J. Granacki Dblpgaxgbfj}; Jaewook Shin {Jaewook Shin Dblpdixejhj}; Chun Chen {Chun Chen Dblpahxebicyc}; Chang Woo Kang {Chang Woo Kang Dblpabxefac}; Ihn Kim Gokhan {Ihn Kim Gokhan Dblphaxgigd}
 Heterogeneous multi-computer system: a new platform for multi-paradigm scientific simulation | Taisuke Boku {Taisuke Boku Dblpcgxbdcd}; Masayuki Umemura {Masayuki Umemura Dblpejxbjjj}; Junichiro Makino {Junichiro Makino Dblpbdxedb}; Toshiyuki Fukushige {Toshiyuki Fukushige Dblpbaxbdag}; Hajime Susa {Hajime Susa Dblpdbxfhic}; Akira Ukawa {Akira Ukawa Dblphixebej}
+@session Low Power | Siddhartha Chatterjee {Siddhartha Chatterjee Dblpcxsiddharthachatterjee}
 Critical power slope: understanding the runtime effects of frequency scaling | Akihiko Miyoshi {Akihiko Miyoshi Dblphfxgcdi}; Charles Lefurgy {Charles Lefurgy Dblpdhxgiad}; Eric Van Hensbergen {Eric Van Hensbergen Dblpjbxhch}; Ramakrishnan Rajamony {Ramakrishnan Rajamony Dblpicxedi}; Raj Rajkumar {Raj Rajkumar Dblpbgxdg}
 Latency and energy aware value prediction for high-frequency processors | Ravi Bhargava {Ravi Bhargava Dblpedxdaaa}; Lizy Kurian John {Lizy Kurian John Dblpjxlizykurianjohn}
 Low-complexity reorder buffer architecture | Gurhan Kucuk {Gurhan Kucuk Dblpkxgurhankucuk}; Dmitry Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}; Kanad Ghose {Kanad Ghose Dblpjdxegbg}
+@session Networks | Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
 A deterministic fault-tolerant and deadlock-free routing protocol in 2-D meshes based on odd-even turn model | Jie Wu {Jie Wu Dblpwxjiewub}
 A network-failure-tolerant message-passing system for terascale clusters | Richard L. Graham {Richard L. Graham Dblpigxffbe}; Sung-Eun Choi {Sung-Eun Choi Dblpffxecif}; David J. Daniel {David J. Daniel Dblpbexcbba}; Nehal N. Desai {Nehal N. Desai Dblpbfxfbjd}; Ronald G. Minnich {Ronald G. Minnich Dblpmxronaldminnich}; Craig Edward Rasmussen {Craig Edward Rasmussen Dblpibxeeji}; L. Dean Risinger {L. Dean Risinger Dblpbgxhgg}; Mitchel W. Sukalski {Mitchel W. Sukalski Dblpjjxgece}
 Search and replication in unstructured peer-to-peer networks | Qin Lv {Qin Lv Dblpbbxiai}; Pei Cao {Pei Cao Dblpihxdghe}; Edith Cohen {Edith Cohen Dblpeaxbadj}; Kai Li {Kai Li Dblplxkailib}; Scott Shenker {Scott Shenker Dblpdexffjd}
+@session Panel: Programming Models for Future High Performance Computing Systems | Hans P. Zima {Hans P. Zima Dblpghxfcff}
+@panel Programming Models for Future High Performance Computing Systems | William D. Gropp {William Gropp Dblpgxwilliamgropp}; John R. Gurd {John R. Gurd Dblpecxdgdc}; Mary W. Hall {Mary W. Hall Dblphxmarywhall}; Thomas L. Sterling {Thomas L. Sterling Dblpdexcgdf}
+@session Keynote 2 | 
 @keynote Challenges and opportunities in autonomic computing | Alfred Z. Spector {Alfred Z. Spector Dblpsxalfredzspector}
+@session Compilers I | Robert Schreiber {Robert Schreiber Dblpgjxcchh}
 A comparative study of modulo scheduling techniques | Josep M. Codina {Josep M. Codina Dblpdixcbie}; Josep Llosa {Josep Llosa Dblpjcxbgbb}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
 Affinity-based cluster assignment for unrolled loops | Gayathri Krishnamurthy {Gayathri Krishnamurthy Dblpfgxdgae}; Elana D. Granston {Elana D. Granston Dblpcixeiii}; Eric Stotzer {Eric Stotzer Dblpfgxbaeh}
 Optimal software pipelining of loops with control flows | Han-Saem Yun {Han-Saem Yun Dblpjexfajj}; Jihong Kim {Jihong Kim Dblphexcgid}; Soo-Mook Moon {Soo-Mook Moon Dblpdhxehge}
+@session Operating Systems | Jason Nieh {Jason Nieh Dblpnxjasonnieh}
 BProc: the Beowulf distributed process space | Erik A. Hendriks {Erik A. Hendriks Dblpcdxdibb}
 DualFS: a new journaling file system without meta-data duplication | Juan Piernas {Juan Piernas Dblpicxbac}; Toni Cortes {Toni Cortes Dblpcxtonicortes}; José M. García {José M. García Dblpjjxbhheyb}
 Markov model prediction of I/O requests for scientific applications | James Oly {James Oly Dblphfxdeeh}; Daniel A. Reed {Daniel A. Reed Dblpihxcbab}
 Active buffering plus compressed migration: an integrated solution to parallel simulations' data transport needs | Jonghyun Lee {Jonghyun Lee Dblpbaxhadayb}; Xiaosong Ma {Xiaosong Ma Dblpmxxiaosongma}; Marianne Winslett {Marianne Winslett Dblpwxmariannewinslett}; Shengke Yu {Shengke Yu Dblpfaxcjge}
+@session Memory Wall | David A. Padua {David A. Padua Dblppxdavidapadua}
 Profile-guided post-link stride prefetching | Chi-Keung Luk {Chi-Keung Luk Dblpjaxhhi}; Robert Muth {Robert Muth Dblpjdxddda}; Harish Patil {Harish Patil Dblppxharishpatil}; Richard Weiss {Richard Weiss Dblpeexfeji}; P. Geoffrey Lowney {P. Geoffrey Lowney Dblpahxdabb}; Robert S. Cohn {Robert S. Cohn Dblpcxrobertscohn}
 Boosting trace cache performance with nonhead miss speculation | Stevan A. Vlaovic {Stevan A. Vlaovic Dblpiexedac}; Edward S. Davidson {Edward S. Davidson Dblpdxesdavidson}
 Bloom filtering cache misses for accurate data speculation and prefetching | Jih-Kwon Peir {Jih-Kwon Peir Dblpdgxegi}; Shih-Chang Lai {Shih-Chang Lai Dblpfhxdae}; Shih-Lien Lu {Shih-Lien Lu Dblpdfxfcjc}; Jared Stark {Jared Stark Dblpaixbgbc}; Konrad Lai {Konrad Lai Dblplxkonradlai}
 Execution history guided instruction prefetching | Yi Zhang {Yi Zhang Dblpgexgfee}; Steve Haga {Steve Haga Dblpdixdgcc}; Rajeev Barua {Rajeev Barua Dblpbxrajeevbarua}
-@keynote Clustered approaches to HPC via commodity HW + highly evolved SW | David J. Kuck {David J. Kuck Dblpfjxbigh}
+@session Panel: Autonomous Space Systems and Supercomputing | Richard J. Doyle {Richard J. Doyle Dblpbaxbbjh}
+@panel Autonomous Space Systems and Supercomputing | James M. Crawford {James M. Crawford Dblpjhxgjib}; David Curkendall; Alan G. Ganek {Alan G. Ganek Dblpgaxdhaf}; Brian C. Williams {Brian C. Williams Dblpddxcbfdyb}; Paul Zetocha {Paul Zetocha Dblpeaxgaae}
+@session Keynote 3 | 
+@keynote Clustered Approaches to HPC via Commodity HW and SW | David J. Kuck {David J. Kuck Dblpfjxbigh}
+@session Architecture II | Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}
 An interleaved cache clustered VLIW processor | Enric Gibert {Enric Gibert Dblpabxdaa}; F. Jesús Sánchez {F. Jesús Sánchez Dblpedxggdf}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
 Dual path instruction processing | Juan L. Aragón {Juan L. Aragón Dblphfxffjb}; José González {José González Dblpbcxbfaiyc}; Antonio González {Antonio González Dblpgxantoniogonzalezb}; James E. Smith {James E. Smith Dblpbhxbjihyb}
 Using predicate path information in hardware to determine true dependences | Lori Carter {Lori Carter Dblpjfxdfca}; Brad Calder {Brad Calder Dblpcxbradcalder}
+@session Panel: Dynamic Data Driven Application Systems | Frederica Darema {Frederica Darema Dblpgfxfcbd}
+@panel Dynamic Data Driven Application Systems | Craig C. Douglas {Craig C. Douglas Dblpghxefha}; Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}; Nicholas M. Patrikalakis {Nicholas M. Patrikalakis Dblpegxcgej}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
+@session Compilers II | Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}
 Compiler supported high-level abstractions for sparse disk-resident datasets | Renato Ferreira {Renato Ferreira Dblpfxracferreira}; Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
 Computation regrouping: restructuring programs for temporal data cache locality | Venkata K. Pingali {Venkata K. Pingali Dblpjexfgcg}; Sally A. McKee {Sally A. McKee Dblpmxsallyamckee}; Wilson C. Hsieh {Wilson C. Hsieh Dblpdbxbhge}; John B. Carter {John B. Carter Dblpcxjohnbcarter}
 Instance-wise points-to analysis for loop-based dependence testing | Peng Wu {Peng Wu Dblpwxpengwub}; Paul Feautrier {Paul Feautrier Dblpfcxffdh}; David A. Padua {David A. Padua Dblppxdavidapadua}; Zehra Sura {Zehra Sura Dblphdxdfbe}
 Hybrid analysis: static & dynamic memory reference analysis | Silvius Vasile Rus {Silvius Vasile Rus Dblpbjixcdhg}; Lawrence Rauchwerger {Lawrence Rauchwerger Dblprxlawrencerauchwerger}; Jay P. Hoeflinger {Jay P. Hoeflinger Dblpajxfhd}
+@session Applications | Keshav Pingali {Keshav Pingali Dblphbxfhdf}
 A voxel-based parallel collision detection algorithm | Orion Sky Lawlor {Orion Sky Lawlor Dblpcfxcjgh}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
 Parallelization and performance of 3D ultrasound imaging beamforming algorithms on modern clusters | F. Zhang {F. Zhang Dblpjjxdee}; Angelos Bilas {Angelos Bilas Dblpjgxefhi}; A. Dhanantwari {A. Dhanantwari Dblpbaxcbib}; Kostas N. Plataniotis {Kostas N. Plataniotis Dblppxkonstantinosnplataniotis}; R. Abiprojo {R. Abiprojo Dblpbexdcae}; Stergios Stergiopoulos {Stergios Stergiopoulos Dblpgbxegai}
 Experiences tuning SMG98: a semicoarsening multigrid benchmark based on the hypre library | Guohua Jin {Guohua Jin Dblpcaxhed}; John M. Mellor-Crummey {John M. Mellor-Crummey Dblpmxjmmellorcrummey}

@@ -1,0 +1,395 @@
+{
+ "year": 2018,
+ "source": "https://web.archive.org/web/2021/http://ics2018.ict.ac.cn/",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Avi Mendelson {Avi Mendelson Dblpabxbdjh}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Automatic Multigrain Parallelization, Memory Optimization and Power Reduction Compiler",
+     "authors": [
+      "Hironori Kasahara {Hironori Kasahara Dblphbxicf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "File system, I/O and Storage System",
+   "chairs": [
+    "Chen Ding {Chen Ding Dblpidxciccyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PFault: A General Framework for Analyzing the Reliability of High-Performance Parallel File Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rethinking Node Allocation Strategy for Data-intensive Applications in Consideration of Spatially Bursty I/O",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PA-SSD: A Page-Type Aware TLC SSD for Improved Write/Read Performance and Storage Efficiency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IRIS: I/O Redirection via Integrated Storage",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk 1",
+   "chairs": [
+    "Cong Liu {Cong Liu Dblpjfxgeaeyf}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "XPU: A Programmable AI Processor Architecture",
+     "authors": [
+      "Jian Ouyang {Jian Ouyang Dblpebxjiga}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "GPUs-I: Execution Model",
+   "chairs": [
+    "Jee W. Choi {Jee W. Choi Dblpcabxbdgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GRU: Exploring Computation and Data Redundancy via Partial GPU Computing Result Reuse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Warp-Consolidation: A Novel Execution Model for GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Classification-Driven Search for Effective SM Partitioning in Multitasking GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GPUs-II: GPU and Algorithm",
+   "chairs": [
+    "Lu Peng {Lu Peng Dblpbgxgbjjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Broker Queue: A Fast, Linearizable FIFO Queue for Fine-Granular Work Distribution on the GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis-driven Engineering of Comparison-based Sorting Algorithms on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Tensor Contractions in CCSD(T) for Efficient Execution on GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture",
+   "chairs": [
+    "Jose Joao {José A. Joao Dblpejxfbee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A two-phase recovery mechanism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HALO: A Hierarchical Memory Access Locality Modeling Technique For Memory System Explorations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Performance, Low-Complexity Deadlock Avoidance for Arbitrary Topologies/Routings",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Accelerator",
+   "chairs": [
+    "Andrew Putnam {Andrew Putnam Dblpifxficc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ComPEND: Computation Pruning through Early Negative Detection for ReLU in a Deep Neural Network Accelerator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CELIA: A Device and Architecture Co-Design Framework for STT-MRAM-Based Deep Learning Acceleration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Directive-Based, High-Level Programming and Optimizations for High-Performance Computing with FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "ACM-W Event",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "ACM-W Event",
+     "authors": [
+      "Catherine Lang {Catherine Lang Dblpffxcfea}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Lei Liu"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "From Classical to Runtime Aware Architectures",
+     "authors": [
+      "Mateo Valero {Mateo Valero Dblpvxmateovalero}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Application and Programming Framework",
+   "chairs": [
+    "Yaoqing Gao {Yaoqing Gao Dblpihxhee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ReGraph: A Graph Processing Framework that Alternately Shrinks and Repartitions the Graph",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "cuMBIR: An Efficient Framework for Low-dose X-ray CT Image Reconstruction on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zwift: A Programming Framework for High Performance Text Analytics on Compressed Data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Runtime System and Library",
+   "chairs": [
+    "Zhibin Yu {Zhibin Yu Dblphaxibhayb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reducing Data Movement on Large Shared Memory Systems by Exploiting Computation Dependencies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Runtime-Guided Management of Stacked DRAM Memories in Task Parallel Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Data Aggregation by Leveraging the Deep Memory Hierarchy on Large-scale Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Analysis",
+   "chairs": [
+    "Kiyoung Choi {Kiyoung Choi Dblpfdxcefj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automated Analysis of Time Series Data to Understand Parallel Program Behaviors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ChplBlamer: A Data-centric and Code-centric Combined Profiler for Multi-locale Chapel Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ProfDP: A Lightweight Profiler to Guide Data Placement in Heterogeneous Memory Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "System Design",
+   "chairs": [
+    "Yun Liang {Yun Liang Dblpidxccgf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Phase-Aware Web Browser Power Management on HMP Platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Demystifying Cache Policies for Photo Stores at Scale: A Tencent Case Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Isometry: A Path-Based Distributed Data Transfer System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk 2",
+   "chairs": [
+    "Keni Qiu {Keni Qiu Dblpbdcxibgd}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Network Architecture Practices for Large Scale Systems",
+     "authors": [
+      "Wei Wan"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parallel Algorithm",
+   "chairs": [
+    "Ang Li {Ang Li Dblpddxciafyg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Accurate, Fast and Scalable Kernel Ridge Regression on Parallel and Distributed Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Load Balancing for Compressible Multiphase Turbulence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compiler and OS",
+   "chairs": [
+    "Lide Duan {Lide Duan Dblpcixchd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Revisiting Loop Tiling for Datacenters: Live and Let Live",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sculptor: Flexible Approximation with Selective Dynamic Loop Perforation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Case for Granularity Aware Page Migration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Round Table discussion",
+   "chairs": [
+    "Avi Mendelson {Avi Mendelson Dblpabxbdjh}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Future of HPC and Smart Machines",
+     "authors": [
+      "Guang R. Gao {Guang R. Gao Dblpgxguangrgao}",
+      "Mateo Valero {Mateo Valero Dblpvxmateovalero}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Optimization and Performance Tuning",
+   "chairs": [
+    "Weifeng Liu {Weifeng Liu Dblpcdxbbbcyc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Efficient SpMV on Sunway Manycore Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Optimizing Distributed Tucker Decomposition for Sparse Tensors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bootstrapping Parameter Space Exploration for Fast Tuning",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxbdjh": "01/1397",
+  "Dblpbdcxibgd": "132/8163",
+  "Dblpbgxgbjjyb": "16/6199-1",
+  "Dblpcabxbdgh": "201/1367",
+  "Dblpcdxbbbcyc": "23/1112-2",
+  "Dblpcixchd": "28/273",
+  "Dblpddxciafyg": "33/2805-6",
+  "Dblpebxjiga": "41/9860",
+  "Dblpejxfbee": "49/5144",
+  "Dblpfdxcefj": "53/2459",
+  "Dblpffxcfea": "55/2540",
+  "Dblpgxguangrgao": "g/GuangRGao",
+  "Dblphaxibhayb": "70/8170-1",
+  "Dblphbxicf": "71/825",
+  "Dblpidxccgf": "83/2265",
+  "Dblpidxciccyb": "83/2822-1",
+  "Dblpifxficc": "85/5822",
+  "Dblpihxhee": "87/744",
+  "Dblpjfxgeaeyf": "95/6404-5",
+  "Dblpvxmateovalero": "v/MateoValero"
+ }
+}

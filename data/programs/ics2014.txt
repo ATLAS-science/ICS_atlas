@@ -3,41 +3,57 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
 # checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://web.archive.org/web/201407/http://www.lrr.in.tum.de/~gerndt/ICS2014/program/program.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 37 papers of the proceedings placed in their sessions, 2 talks only in the programme, 8 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Tutorials | 
+@talk PGAS and Hybrid MPI+PGAS Programming Models on Modern HPC Clusters | Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}; Jithin Jose {Jithin Jose Dblpecxbadde}
+@session Keynote 1 | 
 @keynote HPC for the human brain project | Thomas Lippert {Thomas Lippert Dblpbdxfbfj}
+@session Programming Models | 
 LAWS: locality-aware work-stealing for multi-socket multi-core architectures | Quan Chen {Quan Chen Dblpeaxdifiyc}; Minyi Guo {Minyi Guo Dblpjjxghjh}; Haibing Guan {Haibing Guan Dblpjgxfgia}
 Effective automatic computation placement and dataallocation for parallelization of regular programs | Chandan Reddy {Chandan Reddy Dblpibxgcfcyb}; Uday Bondhugula {Uday Bondhugula Dblpfjxdgce}
 On the conditions for efficient interoperability with threads: an experience with PGAS languages using cray communication domains | Khaled Z. Ibrahim {Khaled Z. Ibrahim Dblpgcxdghg}; Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
 HOMR: a hybrid approach to exploit maximum overlapping in MapReduce over high performance interconnects | Md. Wasi-ur-Rahman {Md. Wasi-ur-Rahman Dblpbfxbaddc}; Xiaoyi Lu {Xiaoyi Lu Dblpchxfggayb}; Nusrat Sharmin Islam {Nusrat Sharmin Islam Dblpcdxbaddd}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
+@session Memory Systems | 
 DTail: a flexible approach to DRAM refresh management | Zehan Cui {Zehan Cui Dblpcbxbbchj}; Sally A. McKee {Sally A. McKee Dblpmxsallyamckee}; Zhongbin Zha {Zhongbin Zha Dblpbegxdfih}; Yungang Bao {Yungang Bao Dblpaixgjdh}; Mingyu Chen {Mingyu Chen Dblpgcxfffi}
 Last-level cache deduplication | Yingying Tian {Yingying Tian Dblpidxjade}; Samira Manabi Khan {Samira Manabi Khan Dblpabxjadc}; Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}; Gabriel H. Loh {Gabriel H. Loh Dblpadxchic}
 Block value based insertion policy for high performance last-level caches | Lingda Li {Lingda Li Dblpbbixijff}; Junlin Lu {Junlin Lu Dblpfhxhigd}; Xu Cheng {Xu Cheng Dblpdaxiciyb}
 Multi-stage coordinated prefetching for present-day processors | Sanyam Mehta {Sanyam Mehta Dblpbebxabgg}; Zhenman Fang {Zhenman Fang Dblpeexbaadc}; Antonia Zhai {Antonia Zhai Dblpgixbfef}; Pen-Chung Yew {Pen-Chung Yew Dblpyxpenchungyew}
+@session Applications and Algorithms | 
 Evaluation of methods to integrate analysis into a large-scale shock shock physics code | Ron A. Oldfield {Ron A. Oldfield Dblpbeexcehg}; Kenneth Moreland {Kenneth Moreland Dblpbcxchhc}; Nathan Fabian {Nathan Fabian Dblpghxbajff}; David H. Rogers {David H. Rogers Dblpjexcdie}
 Input-adaptive parallel sparse fast fourier transform for stream processing | Shuo Chen {Shuo Chen Dblpaaxgehc}; Xiaoming Li {Xiaoming Li Dblpdgxdahbyba}
 Thread-cooperative, bit-parallel computation of levenshtein distance on GPU | Alejandro Chacón {Alejandro Chacón Dblpbdaxfifb}; Santiago Marco-Sola {Santiago Marco-Sola Dblpbegxdedj}; Antonio Espinosa {Antonio Espinosa Dblpcbxdjgf}; Paolo Ribeca {Paolo Ribeca Dblpjdxhaha}; Juan Carlos Moure {Juan C. Moure Dblpfjxfebd}
 Load balancing n-body simulations with highly non-uniform density | Olga Pearce {Olga Pearce Dblpdaxicba}; Todd Gamblin {Todd Gamblin Dblpbjxgfaf}; Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}; Tom Arsenlis {Tom Arsenlis Dblpddxbfcg}; Nancy M. Amato {Nancy M. Amato Dblpaxnmamato}
+@session Keynote 2 | 
 @keynote 21st century computer architecture keynote at 2014 international conference on supercomputing (ICS) | Mark D. Hill {Mark D. Hill Dblphxmarkdhill}
+@talk High-Performance Computing in Horizon 2020 | Panagiotis Tsarchopoulos
+@session MPI | 
 MT-MPI: multithreaded MPI for many-core environments | Min Si {Min Si Dblpbbixffdb}; Antonio J. Peña {Antonio J. Peña Dblpjbxicdj}; Pavan Balaji {Pavan Balaji Dblphaxcejb}; Masamichi Takagi {Masamichi Takagi Dblpajxcefa}; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}
 Implementing a classic: zero-copy all-to-all communication with mpi datatypes | Jesper Larsson Träff {Jesper Larsson Träff Dblptxjltraff}; Antoine Rougier {Antoine Rougier Dblpbegxddjf}; Sascha Hunold {Sascha Hunold Dblphxsaschahunold}
 Value influence analysis for message passing applications | Philip C. Roth {Philip C. Roth Dblpfhxgibe}; Jeremy S. Meredith {Jeremy S. Meredith Dblpbjxedcj}
 Scalable performance analysis of exascale MPI programs through signature-based clustering algorithms | Amir Bahmani {Amir Bahmani Dblpbbhxhfbd}; Frank Mueller {Frank Mueller Dblpegxcjddyb}
+@session I/O and NVRAM | 
 Revealing applications' access pattern in collective I/O for cache management | Yin Lu {Yin Lu Dblpebxfdia}; Yong Chen {Yong Chen Dblpghxgdfbyb}; Robert Latham {Robert Latham Dblpejxcdif}; Yu Zhuang {Yu Zhuang Dblpegxdagc}
 Supporting storage configuration for I/O intensive workflows | Lauro Beltrão Costa {Lauro Beltrão Costa Dblpidxhgac}; Samer Al-Kiswany {Samer Al-Kiswany Dblpghxefga}; Hao Yang {Hao Yang Dblpfexeaijydj}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}
 Understanding the impact of threshold voltage on MLC flash memory performance and reliability | Wei Wang {Wei Wang Dblpdfxhajcyhj}; Tao Xie {Tao Xie Dblpxxtaoxiee}; Deng Zhou {Deng Zhou Dblpagxbaiaf}
 DWC: dynamic write consolidation for phase change memory systems | Fei Xia {Fei Xia Dblphjxbaib}; Dejun Jiang {Dejun Jiang Dblpfaxejaiyb}; Jin Xiong {Jin Xiong Dblpehxgedd}; Mingyu Chen {Mingyu Chen Dblpgcxfffi}; Lixin Zhang {Lixin Zhang Dblpfcxfgbfyc}; Ninghui Sun {Ninghui Sun Dblpcdxgdce}
+@session Modeling and Optimization | 
 Palm: easing the burden of analytical performance modeling | Nathan R. Tallent {Nathan R. Tallent Dblpfexfadj}; Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}
 An end-to-end analysis of file system features on sparse virtual disks | Ruijin Zhou {Ruijin Zhou Dblpbcjxcigi}; Sankaran Sivathanu {Sankaran Sivathanu Dblpgexjiea}; Jinpyo Kim {Jinpyo Kim Dblpcgxdge}; Bing Tsai {Bing Tsai Dblpbegxdeai}; Tao Li {Tao Li Dblphfxegabyg}
 Improving performance by matching imbalanced workloads with heterogeneous platforms | Jie Shen {Jie Shen Dblpdcxbcadyd}; Ana Lucia Varbanescu {Ana Lucia Varbanescu Dblpgcxddba}; Peng Zou {Peng Zou Dblpafxiig}; Yutong Lu {Yutong Lu Dblpedxfgic}; Henk J. Sips {Henk J. Sips Dblpsxhjsips}
 Long-term resource fairness: towards economic fairness on pay-as-you-use computing systems | Shanjiang Tang {Shanjiang Tang Dblpghxhhec}; Bu-Sung Lee {Bu-Sung Lee Dblplxbusunglee}; Bingsheng He {Bingsheng He Dblphxbingshenghe}; Haikun Liu {Haikun Liu Dblpedxiej}
+@session Keynote 3 | 
 @keynote The future of supercomputing | Marc Snir {Marc Snir Dblpeaxdaeh}
+@session Accelerators | 
 Acceleration of derivative calculations with application to radial basis function: finite-differences on the intel mic architecture | Gordon Erlebacher {Gordon Erlebacher Dblpcbxgebd}; Erik Saule {Erik Saule Dblpiexfiej}; Natasha Flyer {Natasha Flyer Dblpfbxcjgh}; Evan F. Bollig {Evan F. Bollig Dblpiixghgg}
 An efficient two-dimensional blocking strategy for sparse matrix-vector multiplication on GPUs | Arash Ashari {Arash Ashari Dblpbegxdffj}; Naser Sedaghati {Naser Sedaghati Dblpfdxbhaf}; John Eisenlohr {John Eisenlohr Dblpbcbxcedb}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
 A programming system for xeon phis with runtime SIMD parallelization | Xin Huo {Xin Huo Dblpgfxjhaf}; Bin Ren {Bin Ren Dblpacxgifeyc}; Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}
 Unified on-chip memory allocation for SIMT architecture | Ari B. Hayes {Ari B. Hayes Dblpbegxdehc}; Eddy Z. Zhang {Eddy Z. Zhang Dblpjdxbaea}
+@session Interconnect and Microarchitecture | 
 Galaxy: a high-performance energy-efficient multi-chip architecture using photonic interconnects | Yigit Demir {Yigit Demir Dblpbegxdecg}; Yan Pan {Yan Pan Dblpiixddchyd}; Seokwoo Song {Seokwoo Song Dblpahxgbec}; Nikos Hardavellas {Nikos Hardavellas Dblphxnikolaoshardavellas}; John Kim {John Kim Dblpdjxgjefyb}; Gokhan Memik {Gokhan Memik Dblpbaxcdig}
 A performance perspective on energy efficient HPC links | Karthikeyan P. Saravanan {Karthikeyan P. Saravanan Dblpbcxjaid}; Paul M. Carpenter {Paul M. Carpenter Dblpfbxhbic}; Alex Ramírez {Alex Ramírez Dblpdjxcjci}
 Verifying micro-architecture simulators using event traces | Hui Meen Nyew {Hui Meen Nyew Dblpbddxbhae}; Nilufer Onder {Nilufer Onder Dblpeaxghde}; Soner Önder {Soner Önder Dblphjxgddd}; Zhenlin Wang {Zhenlin Wang Dblpiixfcjeyd}
+@session Multi- and Many-core Systems | 
 Scaling up matrix computations on shared-memory manycore systems with 1000 CPU cores | Fengguang Song {Fengguang Song Dblpjfxgjei}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
 Collective memory transfers for multi-core chips | George Michelogiannakis {George Michelogiannakis Dblpchxcad}; Alexander Williams {Alexander Williams Dblpbegxdegg}; Samuel Williams {Samuel Williams Dblpfhxec}; John Shalf {John Shalf Dblpeaxcbjh}
 Scalable analysis of multicore data reuse and sharing | Miquel Pericàs {Miquel Pericàs Dblpcjxfddf}; Kenjiro Taura {Kenjiro Taura Dblpecxbhig}; Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}

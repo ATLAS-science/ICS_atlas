@@ -3,43 +3,58 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
 # checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/2006/ICS_%20program_final.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 39 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote 1 | 
 @keynote A modern high-performance processor pipeline | Marc Tremblay {Marc Tremblay Dblpahxgjic}
+@session Checkpointing & Speculation | 
 Experimental evaluation of application-level checkpointing for OpenMP programs | Greg Bronevetsky {Greg Bronevetsky Dblpibxhif}; Keshav Pingali {Keshav Pingali Dblphbxfhdf}; Paul Stodghill {Paul Stodghill Dblpghxefje}
 Cooperative checkpointing: a robust approach to large-scale systems reliability | Adam J. Oliner {Adam J. Oliner Dblpcjxfcdb}; Larry Rudolph {Larry Rudolph Dblpfgxdhei}; Ramendra K. Sahoo {Ramendra K. Sahoo Dblpjjxehgh}
 On the performance potential of different types of speculative thread-level parallelism: The DL version of this paper includes corrections that were not made available in the printed proceedings | Arun Kejariwal {Arun Kejariwal Dblpahxbbcb}; Xinmin Tian {Xinmin Tian Dblphjxfheb}; Wei Li {Wei Li Dblpgexgacfybf}; Milind Girkar {Milind Girkar Dblpaaxcdad}; Sergey Kozhukhov {Sergey Kozhukhov Dblpbcxceee}; Hideki Saito {Hideki Saito Dblpicxefgf}; Utpal Banerjee {Utpal Banerjee Dblphixehcd}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}; Alexander V. Veidenbaum {Alexander V. Veidenbaum Dblpvxalexandervveidenbaum}; Constantine D. Polychronopoulos {Constantine D. Polychronopoulos Dblpgcxcgce}
+@session Prediction | 
 BranchTap: improving performance with very few checkpoints through adaptive speculation control | Patrick Akl {Patrick Akl Dblpedxgedh}; Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}
 Selective predicate prediction for out-of-order processors | Eduardo Quiñones {Eduardo Quiñones Dblpcbxfjf}; Joan-Manuel Parcerisa {Joan-Manuel Parcerisa Dblpgixgffa}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
 Wide and efficient trace prediction using the local trace predictor | Juan C. Moure {Juan C. Moure Dblpfjxfebd}; Domingo Benitez {Domingo Benitez Dblpaexchci}; Dolores Rexachs {Dolores Rexachs Dblpjdxbiej}; Emilio Luque {Emilio Luque Dblpjcxejec}
+@session Benchmarking & Modeling | 
 Scientific applications vs. SPEC-FP: a comparison of program behavior | Kyle Rupnow {Kyle Rupnow Dblpchxfbcc}; Arun Rodrigues {Arun Rodrigues Dblpicxbdaa}; Keith D. Underwood {Keith D. Underwood Dblpfcxfaec}; Katherine Compton {Katherine Compton Dblpagxcdib}
 The exigency of benchmark and compiler drift: designing tomorrow's processors with yesterday's tools | Joshua J. Yi {Joshua J. Yi Dblpcgxdeah}; Hans Vandierendonck {Hans Vandierendonck Dblpdexbdfa}; Lieven Eeckhout {Lieven Eeckhout Dblpexlieveneeckhout}; David J. Lilja {David J. Lilja Dblpdixfgjc}
 Accurate memory data flow modeling in statistical simulation | Davy Genbrugge {Davy Genbrugge Dblpdcxfjgi}; Lieven Eeckhout {Lieven Eeckhout Dblpexlieveneeckhout}; Koen De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}
+@session I/O - Communication | 
 Efficient remote block-level I/O over an RDMA-capable NIC | Manolis Marazakis {Manolis Marazakis Dblpjaxdhae}; Konstantinos Xinidis {Konstantinos Xinidis Dblpbbxbfj}; Vassilis Papaefstathiou {Vassilis Papaefstathiou Dblpjbxebcb}; Angelos Bilas {Angelos Bilas Dblpjgxefhi}
 A scalable communication layer for multi-dimensional hyper crossbar network using multiple gigabit ethernet | Shinji Sumimoto {Shinji Sumimoto Dblphixccca}; Kazuichi Ooe {Kazuichi Ooe Dblpbfjxeead}; Kouichi Kumon {Kouichi Kumon Dblpjixa}; Taisuke Boku {Taisuke Boku Dblpcgxbdcd}; Mitsuhisa Sato {Mitsuhisa Sato Dblpaexcfge}; Akira Ukawa {Akira Ukawa Dblphixebej}
 Large files, small writes, and pNFS | Dean Hildebrand {Dean Hildebrand Dblpfgxdaai}; Lee Ward {Lee Ward Dblpdaxeiji}; Peter Honeyman {Peter Honeyman Dblphxpeterhoneyman}
+@session High Performance Computing - Supercomputing | 
 A case for high performance computing with virtual machines | Wei Huang {Wei Huang Dblpibxggifyd}; Jiuxing Liu {Jiuxing Liu Dblphexcge}; Bülent Abali {Bülent Abali Dblpdcxdajc}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
 Implementing virtual memory in a vector processor with software restart markers | Mark Hampton {Mark Hampton Dblpbixedgd}; Krste Asanovic {Krste Asanovic Dblpaxkrsteasanovic}
 Multigrid and Gauss-Seidel smoothers revisited: parallelization on chip multiprocessors | Dan Wallin {Dan Wallin Dblpihxeehg}; Henrik Löf {Henrik Löf Dblpbhxfffd}; Erik Hagersten {Erik Hagersten Dblphxerikhagersten}; Sverker Holmgren {Sverker Holmgren Dblpfhxfjga}
+@session Keynote 2 | 
 @keynote Quantum mechanical approaches to information processing | Steven Prawer {Steven Prawer Dblpgbxddbg}
+@session Power-Performance | 
 Online power-performance adaptation of multithreaded programs using hardware event-based prediction | Matthew Curtis-Maury {Matthew Curtis-Maury Dblpeexbdeb}; James Dzierwa {James Dzierwa Dblphexbfgb}; Christos D. Antonopoulos {Christos D. Antonopoulos Dblpjbxbiaa}; Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}
 A scalable low power issue queue for large instruction window processors | Rajesh Vivekanandham {Rajesh Vivekanandham Dblpjfxccjc}; Bharadwaj S. Amrutur {Bharadwaj S. Amrutur Dblpggxegij}; R. Govindarajan {R. Govindarajan Dblpefxdfjc}
 Design space exploration for multicore architectures: a power/performance/thermal view | Matteo Monchiero {Matteo Monchiero Dblpmxmatteomonchiero}; Ramon Canal {Ramon Canal Dblpcbxeigg}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
+@session Multicore Interconnection/Communication | 
 Design tradeoffs for tiled CMP on-chip networks | James D. Balfour {James D. Balfour Dblpdhxgcii}; William J. Dally {William J. Dally Dblpdxwjdally}
 STAR-MPI: self tuned adaptive routines for MPI collective operations | Ahmad Faraj {Ahmad Faraj Dblpgfxbhha}; Xin Yuan {Xin Yuan Dblphixhbdyb}; David K. Lowenthal {David K. Lowenthal Dblplxdavidklowenthal}
 Scaling MPI to short-memory MPPs such as BG/L | Montse Farreras {Montse Farreras Dblpbjxdadh}; Toni Cortes {Toni Cortes Dblpcxtonicortes}; Jesús Labarta {Jesús Labarta Dblpihxejde}; George Almási {George Almási Dblpaxgeorgealmasi}
 Scalable, fault tolerant membership for MPI tasks on HPC systems | Jyothish Varma {Jyothish Varma Dblpajxejia}; Chao Wang {Chao Wang Dblpbiixhhfjyfg}; Frank Mueller {Frank Mueller Dblpegxcjddyb}; Christian Engelmann {Christian Engelmann Dblphbxefbe}; Stephen L. Scott {Stephen L. Scott Dblpifxfffc}
+@session Memory I | 
 Coupling prefix caching and collective downloads for remote dataset access | Xiaosong Ma {Xiaosong Ma Dblpmxxiaosongma}; Vincent W. Freeh {Vincent W. Freeh Dblpjaxicj}; Tao Yang {Tao Yang Dblpghxbbca}; Sudharshan Vazhkudai {Sudharshan S. Vazhkudai Dblpvxsudharshansvazhkudai}; Tyler A. Simon {Tyler A. Simon Dblpeaxcii}; Stephen L. Scott {Stephen L. Scott Dblpifxfffc}
 Heterogeneous way-size cache | Jaume Abella {Jaume Abella Dblpjhxffee}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
 Profitable loop fusion and tiling using model-driven empirical search | Apan Qasem {Apan Qasem Dblpbaxghhi}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+@session Memory II | 
 TMA: a trap-based memory architecture | Håkan Zeffer {Håkan Zeffer Dblpcixcehb}; Zoran Radovic {Zoran Radovic Dblprxzoranradovic}; Martin Karlsson {Martin Karlsson Dblpfixefba}; Erik Hagersten {Erik Hagersten Dblphxerikhagersten}
 Scalable algorithms for global snapshots in distributed systems | Rahul Garg {Rahul Garg Dblpffxbcei}; Vijay K. Garg {Vijay K. Garg Dblpgxvijaykgarg}; Yogish Sabharwal {Yogish Sabharwal Dblpfhxdgif}
 Feedback-directed memory disambiguation through store distance analysis | Changpeng Fang {Changpeng Fang Dblpcfxbbeb}; Steve Carr {Steve Carr Dblpgexeeai}; Soner Önder {Soner Önder Dblphjxgddd}; Zhenlin Wang {Zhenlin Wang Dblpiixfcjeyd}
+@session Applications | 
 Accelerator design for protein sequence HMM search | Rahul P. Maddimsetty {Rahul P. Maddimsetty Dblpehxcgbc}; Jeremy Buhler {Jeremy Buhler Dblpbxjeremybuhler}; Roger D. Chamberlain {Roger D. Chamberlain Dblpbcxcgjg}; Mark A. Franklin {Mark A. Franklin Dblpehxdbhh}; Brandon Harris {Brandon Harris Dblpagxefaa}
 A distributed system based on web services for computational science simulations | Keshav Pingali {Keshav Pingali Dblphbxfhdf}; Paul Stodghill {Paul Stodghill Dblpghxefje}
 Accelerating sparse matrix computations via data compression | Jeremiah Willcock {Jeremiah Willcock Dblpdexdgga}; Andrew Lumsdaine {Andrew Lumsdaine Dblpbdxfgg}
+@session Miscellaneous | 
 Sensitivity analysis of knapsack-based task scheduling on the grid | Daniel C. Vanderster {Daniel C. Vanderster Dblpaixcbbh}; Nikitas J. Dimopoulos {Nikitas J. Dimopoulos Dblpjdxcffi}
 Probabilistic accuracy bounds for fault-tolerant computations that discard tasks | Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
 Violated dependence analysis | Nicolas Vasilache {Nicolas Vasilache Dblpfcxfhca}; Cédric Bastoul {Cédric Bastoul Dblphaxdcgg}; Albert Cohen {Albert Cohen Dblpibxifiyb}; Sylvain Girbal {Sylvain Girbal Dblpefxdagh}
+@session Scheduling & Mapping | 
 User-guided symbiotic space-sharing of real workloads | Jonathan Weinberg {Jonathan Weinberg Dblpggxcgha}; Allan Snavely {Allan Snavely Dblpffxbbde}
 MPIPP: an automatic profile-guided parallel process placement toolset for SMP clusters and multiclusters | Hu Chen {Hu Chen Dblpaexbcig}; Wenguang Chen {Wenguang Chen Dblpgaxiba}; Jian Huang {Jian Huang Dblpfbxeje}; Bob Robert H. Kuhn {Bob Robert H. Kuhn Dblpdbcxfdgj}
 Lightweight lock-free synchronization methods for multithreading | Arun Kejariwal {Arun Kejariwal Dblpahxbbcb}; Hideki Saito {Hideki Saito Dblpicxefgf}; Xinmin Tian {Xinmin Tian Dblphjxfheb}; Milind Girkar {Milind Girkar Dblpaaxcdad}; Wei Li {Wei Li Dblpgexgacfybf}; Utpal Banerjee {Utpal Banerjee Dblphixehcd}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}; Constantine D. Polychronopoulos {Constantine D. Polychronopoulos Dblpgcxcgce}

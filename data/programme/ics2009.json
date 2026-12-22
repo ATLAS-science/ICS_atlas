@@ -1,0 +1,489 @@
+{
+ "year": 2009,
+ "source": "https://web.archive.org/web/2020/http://ics-conference.org/archive/ics09/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "A Practical Approach to Performance Analysis and Modeling of Large-scale Systems",
+     "authors": [
+      "Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}",
+      "Darren J. Kerbyson {Darren J. Kerbyson Dblpgbxehfa}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tools for Scalable Performance Analysis on Petascale Systems",
+     "authors": [
+      "I-Hsin Chung {I-Hsin Chung Dblphexbhcd}",
+      "Seetharami R. Seelam {Seetharami R. Seelam Dblpdbxghca}",
+      "Bernd Mohr {Bernd Mohr Dblpmxberndmohr}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Security and VO Management in Grids",
+     "authors": [
+      "Yvon Jégou {Yvon Jégou Dblphgxbfdj}",
+      "Christine Morin {Christine Morin Dblpdcxdchj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Embedded Streaming: Parallel Programming, Optimizations and Tools",
+     "authors": [
+      "Albert Cohen {Albert Cohen Dblpibxifiyb}",
+      "Xavier Martorell {Xavier Martorell Dblpaexdabg}",
+      "Harm Munk {Harm Munk Dblpedxjgaf}",
+      "Dorit Nuzman {Dorit Nuzman Dblpbbxgegg}",
+      "Andrea Ornstein"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Programming Models and Compiler Optimizations for GPUs and Multi-Core Processors",
+     "authors": [
+      "J. Ramanujam {J. Ramanujam Dblprxjramanujam}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Practical Formal Verification of MPI and Thread Programs",
+     "authors": [
+      "Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Valentina Salapura {Valentina Salapura Dblpafxdehi}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "A European Perspective on Supercomputing",
+     "authors": [
+      "Mateo Valero {Mateo Valero Dblpvxmateovalero}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Applications of the Cell processor",
+   "chairs": [
+    "Franz Franchetti {Franz Franchetti Dblpfdxgeff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Implementation of a wide-angle lens distortion correction algorithm on the cell broadband engine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-performance regular expression scanning on the Cell/B.E. processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computer generation of fast fourier transforms for the cell broadband engine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DBDB: optimizing DMATransfer for the cell be architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cache enhancement techniques",
+   "chairs": [
+    "Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Zero-content augmented caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic cache clustering for chip multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Less reused filter: improving l2 cache performance via filtering less reused lines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Divide-and-conquer: a bubble replacement for low level caches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimizing parallel applications",
+   "chairs": [
+    "Alex Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "OhHelp: a scalable domain-decomposing dynamic load balancing for particle-in-cell simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pattern-based sparse matrix representation for memory-efficient SMVM kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic topology aware load balancing algorithms for molecular dynamics applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Transactional memory I",
+   "chairs": [
+    "Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast memory snapshot for concurrent programmingwithout synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QuakeTM: parallelizing a complex sequential application using transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Refereeing conflicts in hardware transactional memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Michael Gschwind {Michael Gschwind Dblpgxmichaelgschwind}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Roadrunner Project and the Importance of Energy Efficiency on the Road to Exascale Computing",
+     "authors": [
+      "Don Grice {Don G. Grice Dblpiexcbfc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Compilers",
+   "chairs": [
+    "Lakshminarayanan Renganarayana {Lakshminarayanan Renganarayana Dblpbbgxbhgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parametric multi-level tiling of imperfectly nested loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic parallelization of single-threaded binary programs using speculative slicing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synchronization optimizations for efficient execution on multi-cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chunking parallel loops in the presence of synchronization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "High performance communications I",
+   "chairs": [
+    "Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient high performance collective communication for the cell blade",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practice of parallelizing network applications on multi-core architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards 100 gbit/s ethernet: multicore-based parallel communication protocol design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Virtualization polling engine (VPE): using dedicated CPU cores to accelerate I/O virtualization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Accelerating applications with GPUs I",
+   "chairs": [
+    "Maria Eleftheriou {Maria Eleftheriou Dblpegxddag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast and scalable list ranking on the GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tuned and wildly asynchronous stencil kernels for hybrid CPU/GPU systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance modeling and automatic ghost zone optimization for iterative stencil loops on GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architectures for high-performance computing",
+   "chairs": [
+    "Sally A. McKee {Sally A. McKee Dblpmxsallyamckee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Creating artificial global history to improve branch prediction accuracy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring pattern-aware routing in generalized fat tree networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding the interconnection network of SpiNNaker",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 3",
+   "chairs": [
+    "Jose Moreira {José E. Moreira Dblpbcxbfjd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Computing Outside the Box",
+     "authors": [
+      "Ian T. Foster {Ian T. Foster Dblpfxiantfoster}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "High-performance communications II",
+   "chairs": [
+    "Samuel P. Midkiff {Samuel P. Midkiff Dblpjfxcedi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A graph based approach for MPI deadlock detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maximizing MPI point-to-point communication performance on RDMA-enabled clusters with customized protocols",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MPI-aware compiler optimizations for improving communication-computation overlap",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating high performance communication: a power perspective",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Storage solutions for supercomputing",
+   "chairs": [
+    "I-Hsin Chung {I-Hsin Chung Dblphexbhcd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FTL design exploration in reconfigurable high-performance SSD for server applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "/scratch as a cache: rethinking HPC center scratch storage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "P-Code: a new RAID-6 code with optimal properties",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "R-ADMAD: high reliability provision for large-scale de-duplication archival storage systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Accelerating applications with GPUs II",
+   "chairs": [
+    "Moinuddin Qureshi {Moinuddin Qureshi Dblpgaxgjde}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Single-particle 3d reconstruction from cryo-electron microscopy images on GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How GPUs can outperform ASICs for fast LDPC decoding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A translation system for enabling data mining applications on GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Transactional memory II",
+   "chairs": [
+    "Marcelo Cintra {Marcelo Cintra Dblphdxfeha}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Combining thread level speculation helper threads and runahead execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Limited early value communication to improve performance of transactional memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Novel supercomputing applications",
+   "chairs": [
+    "Beverly Sanders {Beverly A. Sanders Dblphhxbij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "EpiFast: a fast algorithm for large scale realistic epidemic simulations on distributed memory systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using many-core hardware to correlate radio astronomy signals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A parallel levenberg-marquardt algorithm",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power management",
+   "chairs": [
+    "Vijay Naik {Vijay K. Naik Dblphbxdabi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adagio: making DVS practical for complex HPC applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A comprehensive power-performance model for NoCs with multi-flit channel buffers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rate-based QoS techniques for cache/memory in CMP platforms",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaexdabg": "04/3016",
+  "Dblpafxdehi": "05/3478",
+  "Dblpaxgagrawal": "a/GAgrawal",
+  "Dblpbbgxbhgd": "116/1763",
+  "Dblpbbxgegg": "11/6466",
+  "Dblpbcxbfjd": "12/1593",
+  "Dblpdbxghca": "31/6720",
+  "Dblpdcxdchj": "32/3279",
+  "Dblpedxjgaf": "43/9605",
+  "Dblpefxdbh": "45/317",
+  "Dblpegxddag": "46/3306",
+  "Dblpfdxgeff": "53/6455",
+  "Dblpfxiantfoster": "f/IanTFoster",
+  "Dblpgaxgjde": "60/6934",
+  "Dblpgbxehfa": "61/4750",
+  "Dblpgxggopalakrishnan": "g/GGopalakrishnan",
+  "Dblpgxmichaelgschwind": "g/MichaelGschwind",
+  "Dblphbxdabi": "71/3018",
+  "Dblphdxfeha": "73/5470",
+  "Dblphexbhcd": "74/1723",
+  "Dblphgxbfdj": "76/1539",
+  "Dblphhxbij": "77/189",
+  "Dblpibxifiyb": "81/858-1",
+  "Dblpiexcbfc": "84/2152",
+  "Dblpifxfiea": "85/5840",
+  "Dblpjfxcedi": "95/2438",
+  "Dblpmxberndmohr": "m/BerndMohr",
+  "Dblpmxsallyamckee": "m/SallyAMcKee",
+  "Dblpnxalexandrunicolau": "n/AlexandruNicolau",
+  "Dblprxjramanujam": "r/JRamanujam",
+  "Dblpvxmateovalero": "v/MateoValero"
+ }
+}

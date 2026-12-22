@@ -3,54 +3,79 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
 # checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://web.archive.org/web/2020/http://ics-conference.org/archive/ics09/program.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 50 papers of the proceedings placed in their sessions, 6 talks only in the programme, 18 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Tutorials | 
+@talk A Practical Approach to Performance Analysis and Modeling of Large-scale Systems | Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}; Darren J. Kerbyson {Darren J. Kerbyson Dblpgbxehfa}
+@talk Tools for Scalable Performance Analysis on Petascale Systems | I-Hsin Chung {I-Hsin Chung Dblphexbhcd}; Seetharami R. Seelam {Seetharami R. Seelam Dblpdbxghca}; Bernd Mohr {Bernd Mohr Dblpmxberndmohr}
+@talk Security and VO Management in Grids | Yvon Jégou {Yvon Jégou Dblphgxbfdj}; Christine Morin {Christine Morin Dblpdcxdchj}
+@talk Embedded Streaming: Parallel Programming, Optimizations and Tools | Albert Cohen {Albert Cohen Dblpibxifiyb}; Xavier Martorell {Xavier Martorell Dblpaexdabg}; Harm Munk {Harm Munk Dblpedxjgaf}; Dorit Nuzman {Dorit Nuzman Dblpbbxgegg}; Andrea Ornstein
+@talk Programming Models and Compiler Optimizations for GPUs and Multi-Core Processors | J. Ramanujam {J. Ramanujam Dblprxjramanujam}
+@talk Practical Formal Verification of MPI and Thread Programs | Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}
+@session Keynote 1 | Valentina Salapura {Valentina Salapura Dblpafxdehi}
 @keynote A european perspective on supercomputing | Mateo Valero {Mateo Valero Dblpvxmateovalero}
-@keynote The roadrunner project and the importance of energy efficiency on the road to exascale computing | Don G. Grice {Don G. Grice Dblpiexcbfc}
-@keynote Computing outside the box | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+@session Applications of the Cell processor | Franz Franchetti {Franz Franchetti Dblpfdxgeff}
 Implementation of a wide-angle lens distortion correction algorithm on the cell broadband engine | Konstantis Daloukas {Konstantis Daloukas Dblpbcxhagc}; Christos D. Antonopoulos {Christos D. Antonopoulos Dblpjbxbiaa}; Nikolaos Bellas {Nikolaos Bellas Dblpabxfidd}
 High-performance regular expression scanning on the Cell/B.E. processor | Daniele Paolo Scarpazza {Daniele Paolo Scarpazza Dblpdjxfbag}; Gregory F. Russell {Gregory F. Russell Dblpchxfaed}
 Computer generation of fast fourier transforms for the cell broadband engine | Srinivas Chellappa {Srinivas Chellappa Dblpiaxggdj}; Franz Franchetti {Franz Franchetti Dblpfdxgeff}; Markus Püschel {Markus Püschel Dblpdhxgdff}
 DBDB: optimizing DMATransfer for the cell be architecture | Tao Liu {Tao Liu Dblpedxgfg}; Haibo Lin {Haibo Lin Dblpjixbajb}; Tong Chen {Tong Chen Dblpccxbfbcyb}; Kevin O'Brien {Kevin O'Brien Dblpoxkevinobrien}; Ling Shao {Ling Shao Dblphfxbcibyc}
+@session Cache enhancement techniques | Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}
 Zero-content augmented caches | Julien Dusser {Julien Dusser Dblpgdxhagc}; Thomas Piquet {Thomas Piquet Dblpibxbhjb}; André Seznec {André Seznec Dblpaixgaee}
 Dynamic cache clustering for chip multiprocessors | Mohammad Hammoud {Mohammad Hammoud Dblpiexcdib}; Sangyeun Cho {Sangyeun Cho Dblpaexhaab}; Rami G. Melhem {Rami G. Melhem Dblpmxramigmelhem}
 Less reused filter: improving l2 cache performance via filtering less reused lines | Lingxiang Xiang {Lingxiang Xiang Dblpggxfcgg}; Tianzhou Chen {Tianzhou Chen Dblpefxdaed}; Qingsong Shi {Qingsong Shi Dblpggxceaj}; Wei Hu {Wei Hu Dblpfcxbhdyb}
 Divide-and-conquer: a bubble replacement for low level caches | Chuanjun Zhang {Chuanjun Zhang Dblpfcxdeeb}; Bing Xue {Bing Xue Dblpeaxgede}
+@session Optimizing parallel applications | Alex Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}
 OhHelp: a scalable domain-decomposing dynamic load balancing for particle-in-cell simulations | Hiroshi Nakashima {Hiroshi Nakashima Dblpjexgfdf}; Yohei Miyake {Yohei Miyake Dblpigxhagb}; Hideyuki Usui {Hideyuki Usui Dblpihxfejg}; Yoshiharu Omura {Yoshiharu Omura Dblphexgbfc}
 Pattern-based sparse matrix representation for memory-efficient SMVM kernels | Mehmet Belgin {Mehmet Belgin Dblpefxdagi}; Godmar Back {Godmar Back Dblpehxcgde}; Calvin J. Ribbens {Calvin J. Ribbens Dblpdaxefig}
 Dynamic topology aware load balancing algorithms for molecular dynamics applications | Abhinav Bhatele {Abhinav Bhatele Dblpicxgeeb}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}; Sameer Kumar {Sameer Kumar Dblphdxgacgyb}
+@session Transactional memory I | Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}
 Fast memory snapshot for concurrent programmingwithout synchronization | JaeWoong Chung {JaeWoong Chung Dblpiexfcif}; Woongki Baek {Woongki Baek Dblpdhxgibb}; Christos Kozyrakis {Christos Kozyrakis Dblpkxchristoforosekozyrakis}
 QuakeTM: parallelizing a complex sequential application using transactional memory | Vladimir Gajinov {Vladimir Gajinov Dblpacxeabb}; Ferad Zyulkyarov {Ferad Zyulkyarov Dblpbixdjfb}; Osman S. Unsal {Osman S. Unsal Dblphjxbiaj}; Adrián Cristal {Adrián Cristal Dblpebxbbci}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Tim Harris {Tim Harris Dblpgbxdide}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
 Refereeing conflicts in hardware transactional memory | Arrvindh Shriraman {Arrvindh Shriraman Dblphdxegjc}; Sandhya Dwarkadas {Sandhya Dwarkadas Dblpgcxbecb}
+@session Keynote 2 | Michael Gschwind {Michael Gschwind Dblpgxmichaelgschwind}
+@keynote The roadrunner project and the importance of energy efficiency on the road to exascale computing | Don G. Grice {Don G. Grice Dblpiexcbfc}
+@session Compilers | Lakshminarayanan Renganarayana {Lakshminarayanan Renganarayana Dblpbbgxbhgd}
 Parametric multi-level tiling of imperfectly nested loops | Albert Hartono {Albert Hartono Dblpcexcedb}; Muthu Manikandan Baskaran {Muthu Manikandan Baskaran Dblpjjxfdfj}; Cédric Bastoul {Cédric Bastoul Dblphaxdcgg}; Albert Cohen {Albert Cohen Dblpibxifiyb}; Sriram Krishnamoorthy {Sriram Krishnamoorthy Dblpkxsriramkrishnamoorthy}; Boyana Norris {Boyana Norris Dblpcgxcebi}; J. Ramanujam {J. Ramanujam Dblprxjramanujam}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
 Dynamic parallelization of single-threaded binary programs using speculative slicing | Cheng Wang {Cheng Wang Dblpfexcagcyaabd}; Youfeng Wu {Youfeng Wu Dblpbexdbi}; Edson Borin {Edson Borin Dblpffxgai}; Shiliang Hu {Shiliang Hu Dblpgcxebcg}; Wei Liu {Wei Liu Dblpejxdcidybe}; Dave Sager {Dave Sager Dblpfexhagc}; Tin-Fook Ngai {Tin-Fook Ngai Dblpjdxccgh}; Jesse Fang {Jesse Fang Dblphhxbcj}
 Synchronization optimizations for efficient execution on multi-cores | Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}; Guangqiang Li {Guangqiang Li Dblpdjxgehf}; Alexander V. Veidenbaum {Alexander V. Veidenbaum Dblpvxalexandervveidenbaum}; Arun Kejariwal {Arun Kejariwal Dblpahxbbcb}
 Chunking parallel loops in the presence of synchronization | Jun Shirako {Jun Shirako Dblpgbxfach}; Jisheng M. Zhao {Jisheng M. Zhao Dblpchxhagc}; V. Krishna Nandivada {V. Krishna Nandivada Dblpcaxddbf}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+@session High performance communications I | Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}
 Efficient high performance collective communication for the cell blade | Qasim Ali {Qasim Ali Dblpeaxbjag}; Samuel P. Midkiff {Samuel P. Midkiff Dblpjfxcedi}; Vijay S. Pai {Vijay S. Pai Dblpafxefba}
 Practice of parallelizing network applications on multi-core architectures | Junchang Wang {Junchang Wang Dblpfgxhagc}; Haipeng Cheng {Haipeng Cheng Dblpghxebjd}; Bei Hua {Bei Hua Dblphexbgac}; Xinan Tang {Xinan Tang Dblpegxchce}
 Towards 100 gbit/s ethernet: multicore-based parallel communication protocol design | Stavros Passas {Stavros Passas Dblpabxcbgg}; Kostas Magoutis {Kostas Magoutis Dblpjjxdgcb}; Angelos Bilas {Angelos Bilas Dblpjgxefhi}
 Virtualization polling engine (VPE): using dedicated CPU cores to accelerate I/O virtualization | Jiuxing Liu {Jiuxing Liu Dblphexcge}; Bülent Abali {Bülent Abali Dblpdcxdajc}
+@session Accelerating applications with GPUs I | Maria Eleftheriou {Maria Eleftheriou Dblpegxddag}
 Fast and scalable list ranking on the GPU | M. Suhail Rehman {M. Suhail Rehman Dblpafxhagd}; Kishore Kothapalli {Kishore Kothapalli Dblpiexcgii}; P. J. Narayanan {P. J. Narayanan Dblpnxpjnarayanan}
 Tuned and wildly asynchronous stencil kernels for hybrid CPU/GPU systems | Sundaresan Venkatasubramanian {Sundaresan Venkatasubramanian Dblpeaxcjej}; Richard W. Vuduc {Richard W. Vuduc Dblpvxrvuduc}
 Performance modeling and automatic ghost zone optimization for iterative stencil loops on GPUs | Jiayuan Meng {Jiayuan Meng Dblpdexcdjg}; Kevin Skadron {Kevin Skadron Dblpsxkevinskadron}
+@session Architectures for high-performance computing | Sally A. McKee {Sally A. McKee Dblpmxsallyamckee}
 Creating artificial global history to improve branch prediction accuracy | Leo Porter {Leo Porter Dblpgaxfacj}; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}
 Exploring pattern-aware routing in generalized fat tree networks | Germán Rodríguez {Germán Rodríguez Dblpegxdgia}; Ramón Beivide {Ramón Beivide Dblpcexfcha}; Cyriel Minkenberg {Cyriel Minkenberg Dblpajxgfj}; Jesús Labarta {Jesús Labarta Dblpihxejde}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
 Understanding the interconnection network of SpiNNaker | Javier Navaridas {Javier Navaridas Dblpggxfgga}; Mikel Luján {Mikel Luján Dblpdcxdbac}; José Miguel-Alonso {José Miguel-Alonso Dblpfdxgifh}; Luis A. Plana {Luis A. Plana Dblpiexfejj}; Steve B. Furber {Steve B. Furber Dblpfxstephenbfurber}
+@session Keynote 3 | Jose Moreira {José E. Moreira Dblpbcxbfjd}
+@keynote Computing outside the box | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+@session High-performance communications II | Samuel P. Midkiff {Samuel P. Midkiff Dblpjfxcedi}
 A graph based approach for MPI deadlock detection | Tobias Hilbrich {Tobias Hilbrich Dblpfixehhc}; Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}; Martin Schulz {Martin Schulz Dblpahxgffj}; Matthias S. Müller {Matthias S. Müller Dblpbdxbiai}
 Maximizing MPI point-to-point communication performance on RDMA-enabled clusters with customized protocols | Matthew Small {Matthew Small Dblpiixhagb}; Xin Yuan {Xin Yuan Dblphixhbdyb}
 MPI-aware compiler optimizations for improving communication-computation overlap | Anthony Danalis {Anthony Danalis Dblpbaxbfda}; Lori L. Pollock {Lori L. Pollock Dblppxllpollock}; D. Martin Swany {D. Martin Swany Dblpeexdibb}; John Cavazos {John Cavazos Dblphbxffdi}
 Evaluating high performance communication: a power perspective | Jiuxing Liu {Jiuxing Liu Dblphexcge}; Dan E. Poff {Dan E. Poff Dblpbixgabh}; Bülent Abali {Bülent Abali Dblpdcxdajc}
+@session Storage solutions for supercomputing | I-Hsin Chung {I-Hsin Chung Dblphexbhcd}
 FTL design exploration in reconfigurable high-performance SSD for server applications | Ji-Yong Shin {Ji-Yong Shin Dblpahxhagd}; Zenglin Xia {Zenglin Xia Dblpebxhaef}; Ning-Yi Xu {Ning-Yi Xu Dblpiixjadd}; Rui Gao {Rui Gao Dblpedxcgje}; Xiongfei Cai {Xiongfei Cai Dblpibxdejd}; Seungryoul Maeng {Seungryoul Maeng Dblpmxseungryoulmaeng}; Feng-Hsiung Hsu {Feng-Hsiung Hsu Dblphaxbcjb}
 /scratch as a cache: rethinking HPC center scratch storage | Henry M. Monti {Henry M. Monti Dblpeaxbgjg}; Ali Raza Butt {Ali Raza Butt Dblpbxalirazabutt}; Sudharshan S. Vazhkudai {Sudharshan S. Vazhkudai Dblpvxsudharshansvazhkudai}
 P-Code: a new RAID-6 code with optimal properties | Chao Jin {Chao Jin Dblpbjxehgeyc}; Hong Jiang {Hong Jiang Dblpbgxdgdbyb}; Dan Feng {Dan Feng Dblpeixfjdjyb}; Lei Tian {Lei Tian Dblpaexcacgyb}
 R-ADMAD: high reliability provision for large-scale de-duplication archival storage systems | Chuanyi Liu {Chuanyi Liu Dblpbixeabi}; Yu Gu {Yu Gu Dblpbfxecaiyf}; Linchun Sun {Linchun Sun Dblphcxhagc}; Bin Yan {Bin Yan Dblpjcxhig}; Dongsheng Wang {Dongsheng Wang Dblpcbxiebyc}
+@session Accelerating applications with GPUs II | Moinuddin Qureshi {Moinuddin Qureshi Dblpgaxgjde}
 Single-particle 3d reconstruction from cryo-electron microscopy images on GPU | Guangming Tan {Guangming Tan Dblpiaxcchc}; Ziyu Guo {Ziyu Guo Dblpagxhagc}; Mingyu Chen {Mingyu Chen Dblpgcxfffi}; Dan Meng {Dan Meng Dblpabxcfdiyc}
 How GPUs can outperform ASICs for fast LDPC decoding | Gabriel Falcão Paiva Fernandes {Gabriel Falcão Dblpadxbdff}; Vítor Manuel Mendes da Silva {Vítor Manuel Mendes da Silva Dblpfjxccdg}; Leonel Sousa {Leonel Sousa Dblpsxleonelsousa}
 A translation system for enabling data mining applications on GPUs | Wenjing Ma {Wenjing Ma Dblpchxfaci}; Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}
+@session Transactional memory II | Marcelo Cintra {Marcelo Cintra Dblphdxfeha}
 Combining thread level speculation helper threads and runahead execution | Polychronis Xekalakis {Polychronis Xekalakis Dblpdexecfd}; Nikolas Ioannou {Nikolas Ioannou Dblpagxhagd}; Marcelo Cintra {Marcelo Cintra Dblphdxfeha}
 Limited early value communication to improve performance of transactional memory | Salil Mohan Pant {Salil Mohan Pant Dblpabxdfha}; Gregory T. Byrd {Gregory T. Byrd Dblpgbxbafae}
+@session Novel supercomputing applications | Beverly Sanders {Beverly A. Sanders Dblphhxbij}
 EpiFast: a fast algorithm for large scale realistic epidemic simulations on distributed memory systems | Keith R. Bisset {Keith R. Bisset Dblpedxbhhj}; Jiangzhuo Chen {Jiangzhuo Chen Dblpegxdidi}; Xizhou Feng {Xizhou Feng Dblpihxdja}; V. S. Anil Kumar {Anil Vullikanti Dblpijxhjbc}; Madhav V. Marathe {Madhav V. Marathe Dblpfcxjjb}
 Using many-core hardware to correlate radio astronomy signals | Rob van Nieuwpoort {Rob van Nieuwpoort Dblpnxrvnieuwpoort}; John W. Romein {John W. Romein Dblpcixceid}
 A parallel levenberg-marquardt algorithm | Jun Cao {Jun Cao Dblpagxddbd}; Krista A. Novstrup {Krista A. Novstrup Dblpabxhagd}; Ayush Goyal {Ayush Goyal Dblphcxdbjg}; Samuel P. Midkiff {Samuel P. Midkiff Dblpjfxcedi}; James M. Caruthers {James M. Caruthers Dblpehxbhjh}
+@session Power management | Vijay Naik {Vijay K. Naik Dblphbxdabi}
 Adagio: making DVS practical for complex HPC applications | Barry Rountree {Barry Rountree Dblpjcxcgg}; David K. Lowenthal {David K. Lowenthal Dblplxdavidklowenthal}; Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}; Martin Schulz {Martin Schulz Dblpahxgffj}; Vincent W. Freeh {Vincent W. Freeh Dblpjaxicj}; Tyler K. Bletsch {Tyler K. Bletsch Dblphjxfgah}
 A comprehensive power-performance model for NoCs with multi-flit channel buffers | Mohammad Arjomand {Mohammad Arjomand Dblpiaxhagb}; Hamid Sarbazi-Azad {Hamid Sarbazi-Azad Dblpdgxbdj}
 Rate-based QoS techniques for cache/memory in CMP platforms | Andrew Herdrich {Andrew Herdrich Dblpjcxhagb}; Ramesh Illikkal {Ramesh Illikkal Dblpjdxdjj}; Ravi R. Iyer {Ravi R. Iyer Dblpixraviriyer}; Donald Newell {Donald Newell Dblpfhxcibd}; Vineet Chadha {Vineet Chadha Dblpffxgjad}; Jaideep Moses {Jaideep Moses Dblpdixhaah}

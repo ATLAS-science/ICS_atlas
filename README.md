@@ -36,8 +36,8 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
   this into one text file per year in [`data/programs/`](data/programs/).
 - **Completeness check**: every year was compared once with OpenAlex (https://openalex.org/, all records whose DOI
   belongs to the proceedings of the year). dblp lists every paper.
-- **Programmes**: sessions, session chairs, keynotes, tutorials and panels from the programme pages of each year,
-  one file per year in [`data/programme/`](data/programme/), added to the year files by `tools/add_programme.py`.
+- **Programmes**: sessions, session chairs, keynotes, tutorials and panels from the programme pages of each year
+  (the conference sites, or their copies on https://web.archive.org/), one file per year in [`data/programme/`](data/programme/), added to the year files by `tools/add_programme.py`.
 - **Dates and places**: the dblp records of the proceedings. They are in [`data/workshops.yaml`](data/workshops.yaml).
 
 ## How a person is found
@@ -71,8 +71,8 @@ have atlases of their own in other repositories.
 
 ## Not in yet
 
-- Sessions and session chairs of the years before 2013 and of 2014, 2016, 2018 and 2020; the tutorials and panels
-  of most of these years.
+- Sessions, session chairs, invited talks and tutorials of 1987-1994, 1996 and 1997 (programmes not found). For 1998,
+  2000, 2001, 2004-2008 and 2014 the programme does not name the session chairs.
 - Workshops whose papers are in no bibliography (WHIST 2012, PAPAH 2012, AER 2013, the workshops of 2018 and others).
 - Affiliations.
 

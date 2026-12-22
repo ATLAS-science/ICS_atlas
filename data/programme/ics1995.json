@@ -1,0 +1,498 @@
+{
+ "year": 1995,
+ "source": "https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/1995/fullprogram.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorial",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Recent Advances in Compilers for Parallel Machines",
+     "authors": [
+      "Monica S. Lam {Monica S. Lam Dblplxmonicaslam}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "EUROPORT: Porting Industrial Applications onto Parallel Machines",
+     "authors": [
+      "Clemens-August Thole {Clemens-August Thole Dblpecxbdg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Synchronization",
+   "chairs": [
+    "Sartaj Sahni {Sartaj Sahni Dblpsxsartajsahni}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Decoupling Synchronization and Data Transfer in Message Passing Systems of Parallel Computers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Techniques for Reducing Overheads of Shared-Memory Multiprocessing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compiler Optimizations",
+   "chairs": [
+    "Guang R. Gao {Guang R. Gao Dblpgxguangrgao}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compiler Cache Optimizations for Banded Matrix Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimum Modulo Schedules for Minimum Register Requirements",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Programming Models",
+   "chairs": [
+    "Daniel A. Reed {Daniel A. Reed Dblpihxcbab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Upper Time Bounds for Executing PRAM-Programs on the LogP-Machine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Utility of Threads for Data Parallel Programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The DMBC: Architecture and Fundamental Operations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Memory Compilers",
+   "chairs": [
+    "Hironori Kasahara {Hironori Kasahara Dblphbxicf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Unified Compilation Techniques for Shared and Distributed Address Space Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Compiler-Directed Distributed Shared Memory System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing Communication by Honoring Multiple Alignments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Analysis",
+   "chairs": [
+    "Thomas Fahringer {Thomas Fahringer Dblpdbxfeee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multiprocessor Scalability Predictions Through Detailed Program Execution Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Petri Net Modeling of Interconnection Networks for Massively Parallel Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compiling Unstructured Code",
+   "chairs": [
+    "Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Resolution of Sparse Indirections in Data-Parallel Compilers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extending High Performance Fortran for the Support of Unstructured Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Run-Time Methods for Parallelizing Partially Parallel Loops",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "The Stanford SUIF Parallelizing Compiler",
+     "authors": [
+      "Monica S. Lam {Monica S. Lam Dblplxmonicaslam}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Interconnection Networks",
+   "chairs": [
+    "Tzi-cker Chiueh {Tzi-cker Chiueh Dblpcxtcchiueh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Near-Optimal Broadcasting Algorithm in All-Port Wormhole-Routed Hypercubes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Comparative Study of Single Hop WDM Interconnections for Multiprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dynamic Load Balancing",
+   "chairs": [
+    "Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic Load Balancing for the Simulation of Granular Materials",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Load Balancing of Data Parallel Applications on a Distributed Network",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compiling High Performance Fortran",
+   "chairs": [
+    "Emilio L. Zapata {Emilio L. Zapata Dblpzxemiliolzapata}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Address Generation for Block-Cyclic Distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Asynchronous and Bulk Communications to Construct an Optimizing Compiler for Distributed-Memory Machines with Consideration Given to Communications Costs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HPF Compiler for the AP1000",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Threaded Communication Library: Preliminary Experiences on a Multiprocessor with Dual-Processor Nodes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Applications",
+   "chairs": [
+    "Mitsuru Ikei {Mitsuru Ikei Dblpidxgja}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Amon: A Parallel Slice Algorithm for Wire Routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementation of Sparta, a Highly Parallel Circuit Simulator by the Preconditioned Jacobi Method, on a Distributed Memory Machine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integral Knapsack Problems: Parallel Algorithms and Their Implementations on Distributed Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization and Parallelization of a Commodity Trade Model for the IBM SP1/2, using Parallel Programming Tools",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "IBM Deep Blue Chess Machine Session",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Deep Blue: Computer Chess and Massively Parallel Systems",
+     "authors": [
+      "C. J. Tan {C. J. Tan Dblpbexcgif}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Blue System Overview",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Advantage of Vector Parallel Architecture",
+     "authors": [
+      "Yuji Oinaga {Yuji Oinaga Dblpeexbahdg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Data Caching",
+   "chairs": [
+    "James R. Goodman {James R. Goodman Dblpgxjamesrgoodman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardware Implementation Issues of Data Prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data Forwarding in Scalable Shared-Memory Multiprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelization I",
+   "chairs": [
+    "Peiyi Tang {Peiyi Tang Dblpdjxggcc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enhancing Array Dataflow Dependence Analysis with On-demand Global Value Propagation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Tile Size Adjustment in Compiling General DOACROSS Loop Nests",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Mapping",
+   "chairs": [
+    "Wim Böhm {Wim Böhm Dblpbbxbabac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Embeddings into the Hypercube Using Matrix Transformations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architecture-independent Locality-improving Transformations of Computational Graphs Embedded in k-Dimensions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-linear and Bi-base Storage Schemes Classes: General Overview and Case Study",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Advanced Compilers",
+   "chairs": [
+    "Kleanthis Psarris {Kleanthis Psarris Dblpebxjfj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Dataflow Language with Object-based Extension and its Implementation on a Commercially Available Parallel Machine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler Reduction of Synchronisation in Shared Virtual Memory Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Macrotask-level Unlimited Speculative Execution on Multiprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "HPCN: European Perspectives",
+     "authors": [
+      "Thierry van der Pyl {Thierry Van der Pyl Dblphixjag}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Processors",
+   "chairs": [
+    "William Auld"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Data Cache with Multiple Caching Strategies Tuned to Different Types of Locality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalar Processor of the VPP500 Parallel Supercomputer",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Using Higher Level Languages",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Comparison of Parallel Programming Paradigms and Data Distributions for a Limited Area Numerical Weather Forecast Routine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Portable Parallel Implementation of Two Novel Mathematical Biology Algorithms in ZPL",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Input/Output",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance Optimization for Parallel Tape Arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PPFS: a High Performance Portable Parallel File System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication Strategies for Out-of-Core Programs on Distributed Memory Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Evaluation of a Parallel I/O Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelization II",
+   "chairs": [
+    "Zhiyuan Li {Zhiyuan Li Dblplxzhiyuanliyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Gated SSA-based Demand-Driven Symbolic Analysis for Parallelizing Compilers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Advanced Compilation Techniques in the PARADIGM Compiler for Distributed-memory Multicomputers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vectorization beyond Data Dependences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Idiom Recognition in the Polaris Parallelizing Compiler",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbbxbabac": "11/10102",
+  "Dblpbexcgif": "14/2685",
+  "Dblpcxtcchiueh": "c/TcChiueh",
+  "Dblpdbxfeee": "31/5444",
+  "Dblpdjxggcc": "39/6622",
+  "Dblpebxjfj": "41/959",
+  "Dblpecxbdg": "42/136",
+  "Dblpeexbahdg": "44/10736",
+  "Dblpgxguangrgao": "g/GuangRGao",
+  "Dblpgxjamesrgoodman": "g/JamesRGoodman",
+  "Dblpgxthomasrgross": "g/ThomasRGross",
+  "Dblphbxicf": "71/825",
+  "Dblphixjag": "78/906",
+  "Dblpidxgja": "83/690",
+  "Dblpihxcbab": "87/2101",
+  "Dblplxmonicaslam": "l/MonicaSLam",
+  "Dblplxzhiyuanliyb": "l/ZhiyuanLi-1",
+  "Dblpsxsartajsahni": "s/SartajSahni",
+  "Dblptxjoseptorrellas": "t/JosepTorrellas",
+  "Dblpzxemiliolzapata": "z/EmilioLZapata"
+ }
+}

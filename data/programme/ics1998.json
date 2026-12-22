@@ -1,0 +1,435 @@
+{
+ "year": 1998,
+ "source": "https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/1998/body.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Value of Diversity: Meet the Need in CS&E",
+     "authors": [
+      "Friedel Hossfeld {Friedel Hossfeld Dblpccxjji}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "High Performance Numerical Libraries",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Algorithms for Block Bidiagonal Systems on Vector and Parallel Computers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Parallel Iterative Linear System Solver with Dynamic Load Balancing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Development of a Mathematical Subroutine Library for Fujitsu Vector Parallel Processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architectural Resource Management",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Potential of Data Value Speculation to Boost ILP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load Execution Latency Reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Performance Study of Out-of-order Vector Architectures and Short Registers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sparse Computation and Data Layout",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Support of Parallel Sparse Computation for Array Intrinsic Functions of Fortran 90",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparing Data Forwarding and Prefetching for Communication-induced Misses in Shared-memory MPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Uniform Run-time Scheme for Mixed Regular-irregular Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hyperplane Based Approach for Optimizing Spatial Locality in Loop Nests",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Speculative Execution",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Speculative Multithreaded Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware and Software Support for Speculative Execution of Sequential Binaries on a Chip-multiprocessor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coarse-grained Speculative Execution in Shared-memory Multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multipath Execution: Opportunities and Limits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilation Technology I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High-level Management of Communication Schedules in HPF-like Languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Problem and Machine Sensitive Communication Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Loop Fusion in High Performance Fortran",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A General Algorithm for Tiling the Register Level",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Metacomputing and Cluster-Based Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Application Level Scheduling of Gene Sequence Comparison on Metacomputers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local Area Metacomputing for Multidisciplinary Problems: A Case Study for Fluid/Structure Coupled Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Heterogeneous Parallelism in the Presence of Communication Delays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing and Load Balancing Metacomputing Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting Parallel Applications Performance on Non-Dedicated Cluster Platforms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilation Technology II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A User Level Program Transformation Tool",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Role of Associativity and Commutativity in the Detection and Transformation of Loop-level Parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Infinity Lambda Test",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicated Array Data-flow Analysis for Run-time Parallelization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Measuring the Effectiveness of Automatic Parallelization in SUIF",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Future Supercomputers: Supernodes for the Grid",
+     "authors": [
+      "Ian T. Foster {Ian T. Foster Dblpfxiantfoster}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Distributed Software Structures",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PARADISE: An Advanced Featured Parallel File System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Data Structure Design for Scientific Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bounding on the Gain of Optimizing Data Layout in Vector Processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Software Support for Memory Hierarchies",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Design and Implementation of Zero Copy MPI Using Commodity Hardware with a High Performance Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Monitoring Shared Virtual Memory Performance on a Myrinet-based PC Cluster",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MBCF: A Protected and Virtualized High-Speed User-Level Memory-Based Communication Facility",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Highly Efficient Implementation of MPI Point-to-Point Communication Using Remote Memory Operations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of Hardware Write Propagation Support for Next-generation Shared Virtual Memory Clusters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Applications and Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Techniques for Empirical Testing of Parallel Random Number Generators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of High Performance Multicache Parallel Texture Mapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Compiled Event Driven VHDL Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load Balanced Parallel Radix Sort",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integer Sorting on Shared-Memory Vector Parallel Computers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Speculative Execution Model with Duplication",
+     "authors": [
+      "Kei Hiraki {Kei Hiraki Dblpaexefcc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Multithreaded Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dependence Driven Execution for Multiprogrammed Multiprocessor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Kernel-level Scheduling for the Nano-threads Programming Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable On-the-fly Detection of the First Races in Parallel Programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Prefetching",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Prefetching on the Cray-T3E",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterization and Improvement of Load/Store Cache-based Prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware-driven Prefetching for Pointer Data References",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data Prefetching for Software DSMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Eliminating Conflict Misses for High Performance Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Interconnection Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Depth Contention-free Broadcasting on Torus Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OPTNET: A Cost-effective Optical Network for Multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applying Segment Routing to k-ary n-cube Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Load Balancing for Adaptive Meshes Using Symmetric Broadcast Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Vector Architectures: Past, Present and Future",
+     "authors": [
+      "Mateo Valero {Mateo Valero Dblpvxmateovalero}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Architecture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Kin: A High Performance Asynchronous Processor Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource Widening Versus Replication: Limits and Performance-cost Trade-off",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Utilizing Reuse Information in Data Cache Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Study of Three Dynamic Approaches to Handle Widely Shared Data in Shared-memory Multiprocessors",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaexefcc": "04/4522",
+  "Dblpccxjji": "22/998",
+  "Dblpfxiantfoster": "f/IanTFoster",
+  "Dblpvxmateovalero": "v/MateoValero"
+ }
+}

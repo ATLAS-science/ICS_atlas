@@ -3,40 +3,65 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
 # checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://web.archive.org/web/2021/http://ics2018.ict.ac.cn/ (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 36 papers of the proceedings placed in their sessions, 6 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote 1 | Avi Mendelson {Avi Mendelson Dblpabxbdjh}
+@keynote Automatic Multigrain Parallelization, Memory Optimization and Power Reduction Compiler | Hironori Kasahara {Hironori Kasahara Dblphbxicf}
+@session File system, I/O and Storage System | Chen Ding {Chen Ding Dblpidxciccyb}
 PFault: A General Framework for Analyzing the Reliability of High-Performance Parallel File Systems | Jinrui Cao {Jinrui Cao Dblpbiexjbhi}; Om Rameshwar Gatla {Om Rameshwar Gatla Dblpcadxbifi}; Mai Zheng {Mai Zheng Dblpehxdfdh}; Dong Dai {Dong Dai Dblpffxgcgayb}; Vidya Eswarappa {Vidya Eswarappa Dblpccgxeafc}; Yan Mu {Yan Mu Dblpjhxhiab}; Yong Chen {Yong Chen Dblpghxgdfbyb}
 Rethinking Node Allocation Strategy for Data-intensive Applications in Consideration of Spatially Bursty I/O | Jie Yu {Jie Yu Dblphexdedhyg}; Guangming Liu {Guangming Liu Dblpaexbigi}; Xin Liu {Xin Liu Dblphgxbicaybi}; Wenrui Dong {Wenrui Dong Dblpbehxbdfb}; Xiaoyong Li {Xiaoyong Li Dblpegxfeaeyc}; Yusheng Liu {Yusheng Liu Dblpaixfcic}
 PA-SSD: A Page-Type Aware TLC SSD for Improved Write/Read Performance and Storage Efficiency | Wenhui Zhang {Wenhui Zhang Dblpicxbdyf}; Qiang Cao {Qiang Cao Dblphhxgddgyb}; Hong Jiang {Hong Jiang Dblpbgxdgdbyb}; Jie Yao {Jie Yao Dblpddxdbjhyb}
 IRIS: I/O Redirection via Integrated Storage | Anthony Kougkas {Anthony Kougkas Dblpbgbxggha}; Hariharan Devarajan {Hariharan Devarajan Dblpccaxhfaf}; Xian-He Sun {Xian-He Sun Dblpsxxhsun}
+@session Invited talk 1 | Cong Liu {Cong Liu Dblpjfxgeaeyf}
+@invited XPU: A Programmable AI Processor Architecture | Jian Ouyang {Jian Ouyang Dblpebxjiga}
+@session GPUs-I: Execution Model | Jee W. Choi {Jee W. Choi Dblpcabxbdgh}
 GRU: Exploring Computation and Data Redundancy via Partial GPU Computing Result Reuse | Husheng Zhou {Husheng Zhou Dblpbgaxhehb}; Soroush Bateni {Soroush Bateni Dblpccexfgfc}; Cong Liu {Cong Liu Dblpjfxgeaeyf}
 Warp-Consolidation: A Novel Execution Model for GPUs | Ang Li {Ang Li Dblpddxciafyg}; Weifeng Liu {Weifeng Liu Dblpcdxbbbcyc}; Linnan Wang {Linnan Wang Dblpbgjxjhei}; Kevin J. Barker {Kevin J. Barker Dblpcdxgfdd}; Shuaiwen Leon Song {Shuaiwen Leon Song Dblpcdxhfbc}
 Classification-Driven Search for Effective SM Partitioning in Multitasking GPUs | Xia Zhao {Xia Zhao Dblpdhxgehdye}; Zhiying Wang {Zhiying Wang Dblpwxzhiyingwangyd}; Lieven Eeckhout {Lieven Eeckhout Dblpexlieveneeckhout}
+@session GPUs-II: GPU and Algorithm | Lu Peng {Lu Peng Dblpbgxgbjjyb}
 The Broker Queue: A Fast, Linearizable FIFO Queue for Fine-Granular Work Distribution on the GPU | Bernhard Kerbl {Bernhard Kerbl Dblpbccxeibc}; Michael Kenzel {Michael Kenzel Dblpbccxeida}; Joerg H. Mueller {Joerg H. Mueller Dblpbjfxbedj}; Dieter Schmalstieg {Dieter Schmalstieg Dblpsxdieterschmalstieg}; Markus Steinberger {Markus Steinberger Dblpijxjdjf}
 Analysis-driven Engineering of Comparison-based Sorting Algorithms on GPUs | Ben Karsin {Ben Karsin Dblpbhfxfhfi}; Volker Weichert {Volker Weichert Dblpjexjdfh}; Henri Casanova {Henri Casanova Dblpcfxggag}; John Iacono {John Iacono Dblpjgxcgag}; Nodari Sitchinava {Nodari Sitchinava Dblpfbxjeh}
 Optimizing Tensor Contractions in CCSD(T) for Efficient Execution on GPUs | Jinsung Kim {Jinsung Kim Dblphexdecd}; Aravind Sukumaran-Rajam {Aravind Sukumaran-Rajam Dblpbdcxgjgf}; Changwan Hong {Changwan Hong Dblpbhgxjbhh}; Ajay Panyala {Ajay Panyala Dblpbcbxbjaa}; Rohit Kumar Srivastava {Rohit Kumar Srivastava Dblpccexajhh}; Sriram Krishnamoorthy {Sriram Krishnamoorthy Dblpkxsriramkrishnamoorthy}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+@session Architecture | Jose Joao {José A. Joao Dblpejxfbee}
 A two-phase recovery mechanism | Zhaoxiang Jin {Zhaoxiang Jin Dblpbgcxjjha}; Soner Önder {Soner Önder Dblphjxgddd}
 HALO: A Hierarchical Memory Access Locality Modeling Technique For Memory System Explorations | Reena Panda {Reena Panda Dblpbccxihad}; Lizy K. John {Lizy Kurian John Dblpjxlizykurianjohn}
 High-Performance, Low-Complexity Deadlock Avoidance for Arbitrary Topologies/Routings | Jose Antonio Pascual {Jose Antonio Pascual Dblphhxghgh}; Javier Navaridas {Javier Navaridas Dblpggxfgga}
+@session Accelerator | Andrew Putnam {Andrew Putnam Dblpifxficc}
 ComPEND: Computation Pruning through Early Negative Detection for ReLU in a Deep Neural Network Accelerator | Dongwoo Lee {Dongwoo Lee Dblpgjxgdib}; Sungbum Kang {Sungbum Kang Dblpccgxebae}; Kiyoung Choi {Kiyoung Choi Dblpfdxcefj}
 CELIA: A Device and Architecture Co-Design Framework for STT-MRAM-Based Deep Learning Acceleration | Hao Yan {Hao Yan Dblphhxgdba}; Hebin R. Cherian {Hebin R. Cherian Dblpccgxecij}; Ethan C. Ahn {Ethan C. Ahn Dblpcadxbjch}; Lide Duan {Lide Duan Dblpcixchd}
 Directive-Based, High-Level Programming and Optimizations for High-Performance Computing with FPGAs | Jacob Lambert {Jacob Lambert Dblpbgfxgaiiyc}; Seyong Lee {Seyong Lee Dblpedxbeii}; Jungwon Kim {Jungwon Kim Dblpgixgjhc}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}; Allen D. Malony {Allen D. Malony Dblpdfxehgb}
+@session ACM-W Event | 
+@talk ACM-W Event | Catherine Lang {Catherine Lang Dblpffxcfea}
+@session Keynote 2 | Lei Liu
+@keynote From Classical to Runtime Aware Architectures | Mateo Valero {Mateo Valero Dblpvxmateovalero}
+@session Application and Programming Framework | Yaoqing Gao {Yaoqing Gao Dblpihxhee}
 ReGraph: A Graph Processing Framework that Alternately Shrinks and Repartitions the Graph | Xue Li {Xue Li Dblpbibxchbayce}; Mingxing Zhang {Mingxing Zhang Dblpbfdxfdic}; Kang Chen {Kang Chen Dblpjbxgghayb}; Yongwei Wu {Yongwei Wu Dblpdixiia}
 cuMBIR: An Efficient Framework for Low-dose X-ray CT Image Reconstruction on GPUs | Xiuhong Li {Xiuhong Li Dblpbegxcdda}; Yun Liang {Yun Liang Dblpidxccgf}; Wentai Zhang {Wentai Zhang Dblpbfixibfhyb}; Taide Liu {Taide Liu Dblpccgxefdj}; Haochen Li {Haochen Li Dblpejxbbfdbyb}; Guojie Luo {Guojie Luo Dblpdaxgbce}; Ming Jiang {Ming Jiang Dblpjxmingjiangb}
 Zwift: A Programming Framework for High Performance Text Analytics on Compressed Data | Feng Zhang {Feng Zhang Dblpeixbcjeyh}; Jidong Zhai {Jidong Zhai Dblphcxhebd}; Xipeng Shen {Xipeng Shen Dblpdgxebhc}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}; Wenguang Chen {Wenguang Chen Dblpgaxiba}
+@session Runtime System and Library | Zhibin Yu {Zhibin Yu Dblphaxibhayb}
 Reducing Data Movement on Large Shared Memory Systems by Exploiting Computation Dependencies | Isaac Sánchez Barrera {Isaac Sánchez Barrera Dblpcbexhbdg}; Miquel Moretó {Miquel Moretó Dblpiaxbjae}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Jesús Labarta {Jesús Labarta Dblpihxejde}; Mateo Valero {Mateo Valero Dblpvxmateovalero}; Marc Casas {Marc Casas Dblpgixgdfc}
 Runtime-Guided Management of Stacked DRAM Memories in Task Parallel Programs | Lluc Alvarez {Lluc Alvarez Dblpagxcjii}; Marc Casas {Marc Casas Dblpgixgdfc}; Jesús Labarta {Jesús Labarta Dblpihxejde}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Mateo Valero {Mateo Valero Dblpvxmateovalero}; Miquel Moretó {Miquel Moretó Dblpiaxbjae}
 Optimizing Data Aggregation by Leveraging the Deep Memory Hierarchy on Large-scale Systems | François Tessier {François Tessier Dblpbdjxfafg}; Paul Gressier {Paul Gressier Dblpccgxeeeh}; Venkatram Vishwanath {Venkatram Vishwanath Dblpdaxgdgj}
+@session Program Analysis | Kiyoung Choi {Kiyoung Choi Dblpfdxcefj}
 Automated Analysis of Time Series Data to Understand Parallel Program Behaviors | Lai Wei {Lai Wei Dblpdgxebgi}; John M. Mellor-Crummey {John M. Mellor-Crummey Dblpmxjmmellorcrummey}
 ChplBlamer: A Data-centric and Code-centric Combined Profiler for Multi-locale Chapel Programs | Hui Zhang {Hui Zhang Dblpzxhuizhangydd}; Jeffrey K. Hollingsworth {Jeffrey K. Hollingsworth Dblphxjeffreykhollingsworth}
 ProfDP: A Lightweight Profiler to Guide Data Placement in Heterogeneous Memory Systems | Shasha Wen {Shasha Wen Dblpbdexgaja}; Lucy Cherkasova {Lucy Cherkasova Dblpiixebda}; Felix Xiaozhu Lin {Felix Xiaozhu Lin Dblpacxjbha}; Xu Liu {Xu Liu Dblpjdxdbghyb}
+@session System Design | Yun Liang {Yun Liang Dblpidxccgf}
 Phase-Aware Web Browser Power Management on HMP Platforms | Nadja Peters {Nadja Peters Dblpbghxechf}; Sangyoung Park {Sangyoung Park Dblpchxdgg}; Daniel Clifford {Daniel Clifford Dblpbegxefhb}; S. Kyostila {S. Kyostila Dblpccdxdigd}; Ross McIlroy {Ross McIlroy Dblpdixgjhb}; Benedikt Meurer {Benedikt Meurer Dblpgexihhd}; Hannes Payer {Hannes Payer Dblpeexfijb}; Samarjit Chakraborty {Samarjit Chakraborty Dblpcxsamarjitchakraborty}
 Demystifying Cache Policies for Photo Stores at Scale: A Tencent Case Study | Ke Zhou {Ke Zhou Dblphixcjejyb}; Si Sun {Si Sun Dblpbbixcaec}; Hua Wang {Hua Wang Dblpddxdfdfyi}; Ping Huang {Ping Huang Dblpegxgibcyb}; Xubin He {Xubin He Dblpidxgedg}; Rui Lan {Rui Lan Dblpccgxefig}; Wenyan Li {Wenyan Li Dblpcbxghdb}; Wenjie Liu {Wenjie Liu Dblphhxebihyc}; Tianming Yang {Tianming Yang Dblpagxeica}
 Isometry: A Path-Based Distributed Data Transfer System | Zhihao Jia {Zhihao Jia Dblpbcjxdacgyb}; Sean Treichler {Sean Treichler Dblpcaxjjbi}; Galen M. Shipman {Galen M. Shipman Dblpcdxdbae}; Patrick S. McCormick {Patrick S. McCormick Dblpbehxebad}; Alex Aiken {Alex Aiken Dblpaxaaiken}
+@session Invited talk 2 | Keni Qiu {Keni Qiu Dblpbdcxibgd}
+@invited Network Architecture Practices for Large Scale Systems | Wei Wan
+@session Parallel Algorithm | Ang Li {Ang Li Dblpddxciafyg}
 Accurate, Fast and Scalable Kernel Ridge Regression on Parallel and Distributed Systems | Yang You {Yang You Dblpddxibghyb}; James Demmel {James Demmel Dblpdxjdemmel}; Cho-Jui Hsieh {Cho-Jui Hsieh Dblpbexchha}; Richard W. Vuduc {Richard W. Vuduc Dblpvxrvuduc}
 Dynamic Load Balancing for Compressible Multiphase Turbulence | Keke Zhai {Keke Zhai Dblpbedxadbb}; Tania Banerjee {Tania Banerjee Dblpgfxhdib}; David Zwick {David Zwick Dblpccdxeghe}; Jason Hackl {Jason Hackl Dblpbhaxcbje}; Sanjay Ranka {Sanjay Ranka Dblprxsanjayranka}
+@session Compiler and OS | Lide Duan {Lide Duan Dblpcixchd}
 Revisiting Loop Tiling for Datacenters: Live and Let Live | Jiacheng Zhao {Jiacheng Zhao Dblpbdfxffdb}; Huimin Cui {Huimin Cui Dblpjhxcbbc}; Yalin Zhang {Yalin Zhang Dblphaxijgi}; Jingling Xue {Jingling Xue Dblpxxjinglingxue}; Xiaobing Feng {Xiaobing Feng Dblpfxxiaobingfengc}
 Sculptor: Flexible Approximation with Selective Dynamic Loop Perforation | Shikai Li {Shikai Li Dblpbggxddgi}; Sunghyun Park {Sunghyun Park Dblpiexjagiye}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
 A Case for Granularity Aware Page Migration | Jee Ho Ryoo {Jee Ho Ryoo Dblpbcbxccib}; Lizy K. John {Lizy Kurian John Dblpjxlizykurianjohn}; Arkaprava Basu {Arkaprava Basu Dblpbcxgaeb}
+@session Round Table discussion | Avi Mendelson {Avi Mendelson Dblpabxbdjh}
+@panel Future of HPC and Smart Machines | Guang R. Gao {Guang R. Gao Dblpgxguangrgao}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
+@session Optimization and Performance Tuning | Weifeng Liu {Weifeng Liu Dblpcdxbbbcyc}
 Towards Efficient SpMV on Sunway Manycore Architectures | Changxi Liu {Changxi Liu Dblpcbixegjd}; Biwei Xie {Biwei Xie Dblpbhaxdcfc}; Xin Liu {Xin Liu Dblphgxbicayib}; Wei Xue {Wei Xue Dblphfxdiebyd}; Hailong Yang {Hailong Yang Dblpjexiahcyc}; Xu Liu {Xu Liu Dblpjdxdbghyb}
 On Optimizing Distributed Tucker Decomposition for Sparse Tensors | Venkatesan T. Chakaravarthy {Venkatesan T. Chakaravarthy Dblpcxvtchakaravarthy}; Jee W. Choi {Jee W. Choi Dblpcabxbdgh}; Douglas J. Joseph {Douglas J. Joseph Dblpeaxbifb}; Prakash Murali {Prakash Murali Dblpbgfxfbia}; Shivmaran S. Pandian {Shivmaran S. Pandian Dblpccexiieh}; Yogish Sabharwal {Yogish Sabharwal Dblpfhxdgif}; Dheeraj Sreedhar {Dheeraj Sreedhar Dblpegxdcbf}
 Bootstrapping Parameter Space Exploration for Fast Tuning | Jayaraman J. Thiagarajan {Jayaraman J. Thiagarajan Dblpbgxhiad}; Nikhil Jain {Nikhil Jain Dblpeexccid}; Rushil Anirudh {Rushil Anirudh Dblpbdgxfdjb}; Alfredo Giménez {Alfredo Giménez Dblpdexihdi}; Rahul Sridhar {Rahul Sridhar Dblpbgbxijch}; Aniruddha Marathe {Aniruddha Marathe Dblpfbxbabab}; Tao Wang {Tao Wang Dblpbcxfidiyhh}; Murali Emani {Murali Emani Dblpbchxjfje}; Abhinav Bhatele {Abhinav Bhatele Dblpicxgeeb}; Todd Gamblin {Todd Gamblin Dblpbjxgfaf}
