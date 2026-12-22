@@ -1,0 +1,66 @@
+# ICS 2015
+# source: https://dblp.org/ (conf/ics/2015)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://www.cs.ucr.edu/~ics15/program.htm (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 43 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+@keynote Streaming Task Parallelism | Albert Cohen {Albert Cohen Dblpibxifiyb}
+@session GPU Parallelism | Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+Automatic Parallelization of Kernels in Shared-Memory Multi-GPU Nodes | Javier Cabezas {Javier Cabezas Dblpjgxdjcg}; Lluís Vilanova {Lluís Vilanova Dblpeexbhfe}; Isaac Gelado {Isaac Gelado Dblpccxebfi}; Thomas B. Jablin {Thomas B. Jablin Dblpecxeebi}; Nacho Navarro {Nacho Navarro Dblpiixggca}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+A Stall-Aware Warp Scheduling for Dynamically Optimizing Thread-level Parallelism in GPGPUs | Yulong Yu {Yulong Yu Dblpabxbabgc}; Weijun Xiao {Weijun Xiao Dblpdaxecfc}; Xubin He {Xubin He Dblpidxgedg}; He Guo {He Guo Dblpiaxdgayb}; Yuxin Wang {Yuxin Wang Dblpgixbaebyb}; Xin Chen {Xin Chen Dblpcexbfbiydc}
+PeerWave: Exploiting Wavefront Parallelism on GPUs with Peer-SM Synchronization | Mehmet E. Belviranli {Mehmet E. Belviranli Dblpjixjecd}; Peng Deng {Peng Deng Dblpgbxgghd}; Laxmi N. Bhuyan {Laxmi N. Bhuyan Dblpbxlaxminbhuyan}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}; Qi Zhu {Qi Zhu Dblpggxfjcdyc}
+@session Communication and Computation Models | Hari Sundar {Hari Sundar Dblpabxjjf}
+PaCMap: Topology Mapping of Unstructured Communication Patterns onto Non-contiguous Allocations | Ozan Tuncer {Ozan Tuncer Dblpbffxedig}; Vitus J. Leung {Vitus J. Leung Dblphhxgfje}; Ayse K. Coskun {Ayse K. Coskun Dblphjxdjef}
+Unique Worker model for OpenMP | Raghesh Aloor {Raghesh Aloor Dblpbgdxdgji}; V. Krishna Nandivada {V. Krishna Nandivada Dblpcaxddbf}
+Exploiting Process Imbalance to Improve MPI Collective Operations in Hierarchical Systems | Benjamin S. Parsons {Benjamin S. Parsons Dblpfcxjaic}; Vijay S. Pai {Vijay S. Pai Dblpafxefba}
+@session GPU Cache Management and Datastructures | Mehmet Belviranli {Mehmet E. Belviranli Dblpjixjecd}
+Locality-Driven Dynamic GPU Cache Bypassing | Chao Li {Chao Li Dblpggxbjaye}; Shuaiwen Leon Song {Shuaiwen Leon Song Dblpcdxhfbc}; Hongwen Dai {Hongwen Dai Dblpbehxejgc}; Albert Sidelnik {Albert Sidelnik Dblpadxehje}; Siva Kumar Sastry Hari {Siva Kumar Sastry Hari Dblpifxfcf}; Huiyang Zhou {Huiyang Zhou Dblpjbxdbbb}
+SemCache++: Semantics-Aware Caching for Efficient Multi-GPU Offloading | Nabeel AlSaber {Nabeel AlSaber Dblpbdaxcdeg}; Milind Kulkarni {Milind Kulkarni Dblpehxbaad}
+DaCache: Memory Divergence-Aware GPU Cache Management | Bin Wang {Bin Wang Dblpbdxbijiybj}; Weikuan Yu {Weikuan Yu Dblpfaxbifj}; Xian-He Sun {Xian-He Sun Dblpsxxhsun}; Xinning Wang {Xinning Wang Dblpjaxchfd}
+@session GPU Datastructures and Scheduling | Arun Kejariwal {Arun Kejariwal Dblpahxbbcb}
+Automatic Selection of Sparse Matrix Representation on GPUs | Naser Sedaghati {Naser Sedaghati Dblpfdxbhaf}; Te Mu {Te Mu Dblpbgdxdfff}; Louis-Noël Pouchet {Louis-Noël Pouchet Dblpebxfbcj}; Srinivasan Parthasarathy {Srinivasan Parthasarathy Dblppxsparathasarathy}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+Fine-Grained Synchronizations and Dataflow Programming on GPUs | Ang Li {Ang Li Dblpddxciafyg}; Gert-Jan van den Braak {Gert-Jan van den Braak Dblpeaxihef}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}; Akash Kumar {Akash Kumar Dblpcjxebe}
+Enabling and Exploiting Flexible Task Assignment on GPU through SM-Centric Program Transformations | Bo Wu {Bo Wu Dblpehxgfdeyc}; Guoyang Chen {Guoyang Chen Dblpbfbxfegj}; Dong Li {Dong Li Dblpehxeicgyb}; Xipeng Shen {Xipeng Shen Dblpdgxebhc}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}
+@session Keynote | Fred Chong {Fred Chong Dblpcxftchong}
+@keynote Datacenter Efficiency: What's Next? | Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}
+@session Big Data | Evelyn Duesterwald {Evelyn Duesterwald Dblpbixfddf}
+Towards Lightweight and Swift Storage Resource Management in Big Data Cloud Era | Ruijin Zhou {Ruijin Zhou Dblpbcjxcigi}; Huixiang Chen {Huixiang Chen Dblpbbixffgjyb}; Tao Li {Tao Li Dblphfxegabyg}
+Hadoop+: Modeling and Evaluating the Heterogeneity for MapReduce Applications in Heterogeneous Clusters | Wenting He {Wenting He Dblpbbixibed}; Huimin Cui {Huimin Cui Dblpjhxcbbc}; Binbin Lu {Binbin Lu Dblpbecxbgcf}; Jiacheng Zhao {Jiacheng Zhao Dblpbdfxffdb}; Shengmei Li {Shengmei Li Dblpbgdxdgai}; Gong Ruan {Gong Ruan Dblpbegxjgff}; Jingling Xue {Jingling Xue Dblpxxjinglingxue}; Xiaobing Feng {Xiaobing Feng Dblpfxxiaobingfengc}; Wensen Yang {Wensen Yang Dblpbdfxfeif}; Youliang Yan {Youliang Yan Dblpbdfxfdbg}
+Active Access: A Mechanism for High-Performance Distributed Data-Centric Computations | Maciej Besta {Maciej Besta Dblpbdgxhjfd}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}
+Exascaling Your Library: Will Your Implementation Meet Your Expectations? | Sergei Shudler {Sergei Shudler Dblpeexidfh}; Alexandru Calotoiu {Alexandru Calotoiu Dblpbbhxgjic}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}; Alexandre Strube {Alexandre Strube Dblpfhxbajci}; Felix Wolf {Felix Wolf Dblpwxfelixwolf}
+@session Stencil Computation | Walid Najjar {Walid A. Najjar Dblpnxwalidanajjar}
+MODESTO: Data-centric Analytic Optimization of Complex Stencil Programs on Heterogeneous Architectures | Tobias Gysi {Tobias Gysi Dblpbfhxcigi}; Tobias Grosser {Tobias Grosser Dblpjbxjcdb}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}
+FAST: A Fast Stencil Autotuning Framework Based On An Optimal-solution Space Model | Yulong Luo {Yulong Luo Dblpcgxbaeea}; Guangming Tan {Guangming Tan Dblpiaxcchc}; Zeyao Mo {Zeyao Mo Dblpbexhae}; Ninghui Sun {Ninghui Sun Dblpcdxgdce}
+Parameterized Diamond Tiling for Stencil Computations with Chapel parallel iterators | Ian J. Bertolacci {Ian J. Bertolacci Dblpbgdxdggc}; Catherine Olschanowsky {Catherine Olschanowsky Dblpaexbdgi}; Ben Harshbarger {Ben Harshbarger Dblpbgdxdgfi}; Bradford L. Chamberlain {Bradford L. Chamberlain Dblpbfxcihd}; David G. Wonnacott {David G. Wonnacott Dblpjgxedih}; Michelle Mills Strout {Michelle Mills Strout Dblpagxcj}
+Quantifying Performance Bottlenecks of Stencil Computations Using the Execution-Cache-Memory Model | Holger Stengel {Holger Stengel Dblpgdxghea}; Jan Treibig {Jan Treibig Dblpbgdxcbij}; Georg Hager {Georg Hager Dblpidxgcac}; Gerhard Wellein {Gerhard Wellein Dblpaaxdhba}
+@session Green Computing | Iman Saleh
+GreenPar: Scheduling Parallel High Performance Applications in Green Datacenters | Md. Enamul Haque {Md. Enamul Haque Dblpijxhdjg}; Iñigo Goiri {Iñigo Goiri Dblpehxdhch}; Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}; Thu D. Nguyen {Thu D. Nguyen Dblpnxthudnguyen}
+Underprovisioning the Grid Power Infrastructure for Green Datacenters | Xu Zhou {Xu Zhou Dblpggxfgig}; Qiang Cao {Qiang Cao Dblphhxgddgyb}; Hong Jiang {Hong Jiang Dblpbgxdgdbyb}; Changsheng Xie {Changsheng Xie Dblpfexcacayb}
+Building Fuel Powered Supercomputing Data Center at Low Cost | Yiqing Hua {Yiqing Hua Dblpbgdxdgad}; Chao Li {Chao Li Dblpggxbjayj}; Weichao Tang {Weichao Tang Dblpbgdxdhcd}; Li Jiang {Li Jiang Dblpefxejfeyc}; Xiaoyao Liang {Xiaoyao Liang Dblpiixgedg}
+@session Emerging Technologies | James Goodman {James Goodman Dblpabxffbbyb}
+History-Assisted Adaptive-Granularity Caches (HAAG) for High Performance 3D DRAM Architectures | Ke Chen {Ke Chen Dblpehxgfcjyca}; Sheng Li {Sheng Li Dblpcdxdedjyh}; Jung Ho Ahn {Jung Ho Ahn Dblpaxjunghoahn}; Naveen Muralimanohar {Naveen Muralimanohar Dblphexchig}; Jishen Zhao {Jishen Zhao Dblpggxidbe}; Cong Xu {Cong Xu Dblpehxeiaeyc}; Seongil O {Seongil O Dblpbeixjici}; Yuan Xie {Yuan Xie Dblpxxyuanxie}; Jay B. Brockman {Jay B. Brockman Dblpfbxbeic}; Norman P. Jouppi {Norman P. Jouppi Dblpjxnormanpjouppi}
+Real-Time In-Memory Checkpointing for Future Hybrid Memory Systems | Shen Gao {Shen Gao Dblpifxhjgh}; Bingsheng He {Bingsheng He Dblphxbingshenghe}; Jianliang Xu {Jianliang Xu Dblpxxjianliangxu}
+Leveraging Silicon-Photonic NoC for Designing Scalable GPUs | Amir Kavyan Ziabari {Amir Kavyan Ziabari Dblpbddxjihf}; José L. Abellán {José L. Abellán Dblpafxfebg}; Rafael Ubal {Rafael Ubal Dblpdjxehea}; Chao Chen {Chao Chen Dblpggxdabjyd}; Ajay Joshi {Ajay Joshi Dblpcdxdcja}; David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}
+@session Keynote | Fred Chong {Fred Chong Dblpcxftchong}
+@keynote Automatically Scalable Computation | Margo I. Seltzer {Margo I. Seltzer Dblpsxmargoiseltzer}
+@session Microarchitecture | Arrvindh Shriraman {Arrvindh Shriraman Dblphdxegjc}
+Mower: A New Design for Non-blocking Misprediction Recovery | Zhaoxiang Jin {Zhaoxiang Jin Dblpbgcxjjha}; Görkem Asilioglu {Görkem Asilioglu Dblpdhxhjhh}; Soner Önder {Soner Önder Dblphjxgddd}
+zFENCE: Data-less Coherence for Efficient Fences | Shaizeen Aga {Shaizeen Aga Dblpbgdxdfba}; Abhayendra Singh {Abhayendra Singh Dblpfbxibgg}; Satish Narayanasamy {Satish Narayanasamy Dblpchxdica}
+@session Heterogeneous Systems | Brian Demsky {Brian Demsky Dblpehxddib}
+PALMOS: A Transparent, Multi-tasking Acceleration Layer for Parallel Heterogeneous Systems | Christos Margiolas {Christos Margiolas Dblpbebxeebd}; Michael F. P. O'Boyle {Michael F. P. O'Boyle Dblpahxfcb}
+Criticality-Aware Dynamic Task Scheduling for Heterogeneous Architectures | Kallia Chronaki {Kallia Chronaki Dblpbdgxhjdb}; Alejandro Rico {Alejandro Rico Dblpdexhcca}; Rosa M. Badia {Rosa M. Badia Dblpiixjcj}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Jesús Labarta {Jesús Labarta Dblpihxejde}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
+A Nested Partitioning Algorithm for Adaptive Meshes on Heterogeneous Clusters | Hari Sundar {Hari Sundar Dblpabxjjf}; Omar Ghattas {Omar Ghattas Dblpdbxcfce}
+@session Data Structures | Murali Annavaram {Murali Annavaram Dblpacxfibc}
+CSR5: An Efficient Storage Format for Cross-Platform Sparse Matrix-Vector Multiplication | Weifeng Liu {Weifeng Liu Dblpcdxbbbcyc}; Brian Vinter {Brian Vinter Dblpdaxcfcb}
+Optimistic Delinearization of Parametrically Sized Arrays | Tobias Grosser {Tobias Grosser Dblpjbxjcdb}; Jagannathan Ramanujam {J. Ramanujam Dblprxjramanujam}; Louis-Noël Pouchet {Louis-Noël Pouchet Dblpebxfbcj}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}; Sebastian Pop {Sebastian Pop Dblpgbxghgi}
+DASX: Hardware Accelerator for Software Data Structures | Snehasish Kumar {Snehasish Kumar Dblpbfxjfaj}; Naveen Vedula {Naveen Vedula Dblpbgcxjjjh}; Arrvindh Shriraman {Arrvindh Shriraman Dblphdxegjc}; Vijayalakshmi Srinivasan {Vijayalakshmi Srinivasan Dblpafxgcae}
+@session Parallelization and Algorithms | Lawrence Rauchwerger {Lawrence Rauchwerger Dblprxlawrencerauchwerger}
+Automatic Energy Efficient Parallelization of Uniform Dependence Computations | Yun Zou {Yun Zou Dblpaixfgeh}; Sanjay V. Rajopadhye {Sanjay V. Rajopadhye Dblprxsanjayvrajopadhye}
+ASPaS: A Framework for Automatic SIMDization of Parallel Sorting on x86-based Many-core Processors | Kaixi Hou {Kaixi Hou Dblpbbxbadba}; Hao Wang {Hao Wang Dblpwxhaowangyc}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}
+Optimizing Overlapped Memory Accesses in User-directed Vectorization | Diego Caballero {Diego Caballero Dblpiixbbebf}; Sara Royuela {Sara Royuela Dblpffxbbebi}; Roger Ferrer {Roger Ferrer Dblpiexefee}; Alejandro Duran {Alejandro Duran Dblpeexccjb}; Xavier Martorell {Xavier Martorell Dblpaexdabg}
+@session Applications and Modeling | Rosario Cammarota {Rosario Cammarota Dblpbexjjch}
+COMPASS: A Framework for Automated Performance Modeling and Prediction | Seyong Lee {Seyong Lee Dblpedxbeii}; Jeremy S. Meredith {Jeremy S. Meredith Dblpbjxedcj}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}
+Composing Algorithmic Skeletons to Express High-Performance Scientific Applications | Mani Zandifar {Mani Zandifar Dblpbgcxaeeb}; Mustafa Abdul Jabbar {Mustafa Abdul Jabbar Dblpdhxggij}; Alireza Majidi {Alireza Majidi Dblpbfexchjd}; David E. Keyes {David E. Keyes Dblpchxife}; Nancy M. Amato {Nancy M. Amato Dblpaxnmamato}; Lawrence Rauchwerger {Lawrence Rauchwerger Dblprxlawrencerauchwerger}
+STAPL-RTS: An Application Driven Runtime System | Ioannis Papadopoulos {Ioannis Papadopoulos Dblpcjxhdhhyb}; Nathan L. Thomas {Nathan L. Thomas Dblpijxgaig}; Adam Fidel {Adam Fidel Dblpafxjbbh}; Nancy M. Amato {Nancy M. Amato Dblpaxnmamato}; Lawrence Rauchwerger {Lawrence Rauchwerger Dblprxlawrencerauchwerger}

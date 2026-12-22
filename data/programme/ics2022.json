@@ -1,0 +1,389 @@
+{
+ "year": 2022,
+ "source": "https://ics2022.github.io/program.html",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Programming extremely heterogeneous system with the Minos Computing Library (MCL)",
+     "authors": [
+      "Roberto Gioiosa {Roberto Gioiosa Dblpdjxccid}",
+      "Ryan Friese {Ryan D. Friese Dblpcacxggfd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Programming of Parallel Distributed Systems Made Easy with the SHAD C++ Library",
+     "authors": [
+      "Vito Giovanni Castellana {Vito Giovanni Castellana Dblpbbfxhdea}",
+      "Marco Minutoli {Marco Minutoli Dblpbgfxeegh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "MAERI-FPGA: Enabling HW Design Space Exploration on Real FPGA Hardware Platform",
+     "authors": [
+      "Tushar Krishna {Tushar Krishna Dblpfaxcecb}",
+      "Jianming Tong {Jianming Tong Dblpchexafcb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote Talk",
+   "chairs": [
+    "Lawrence Rauchwerger {Lawrence Rauchwerger Dblprxlawrencerauchwerger}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Rise of Matrix Processing",
+     "authors": [
+      "José Moreira {José E. Moreira Dblpbcxbfjd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tools and Modeling (I)",
+   "chairs": [
+    "Dimitrios Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Low overhead and context sensitive profiling of CPU-accelerated applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Calipers: a criticality-aware framework for modeling processor performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance-detective: automatic deduction of cheap and accurate performance models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "New Hardware Technologies",
+   "chairs": [
+    "Cristina Silvano {Cristina Silvano Dblpigxjad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ASAP: automatic synthesis of area-efficient and precision-aware CGRAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficiently emulating high-bitwidth computation with low-bitwidth hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SnuQS: scaling quantum circuit simulation using storage devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LITE: a low-cost practical inter-operable GPU TEE",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Processing",
+   "chairs": [
+    "Osman Unsal {Osman S. Unsal Dblphjxbiaj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Software-defined floating-point number formats and their application to graph processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MASTIFF: structure-aware minimum spanning tree/forest",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient exact K-nearest neighbor graph construction for billion-scale datasets using GPUs with tensor cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bring orders into uncertainty: enabling efficient uncertain graph processing via novel path sampling on multi-accelerator systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "I/O and Communication",
+   "chairs": [
+    "Xiaoning Ding {Xiaoning Ding Dblpdgxghj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CEAZ: accelerating parallel I/O via hardware-algorithm co-designed adaptive lossy compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards low-latency I/O services for mixed workloads using ultra-low latency SSDs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimized MPI collective algorithms for dragonfly topology",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote Talk",
+   "chairs": [
+    "Kirk Cameron {Kirk W. Cameron Dblpfgxdabj}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Computing and Information Science and Engineering Landscape: A Look Forward",
+     "authors": [
+      "Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Compilers",
+   "chairs": [
+    "Chen Ding {Chen Ding Dblpidxciccyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SparseLNR: accelerating sparse tensor computations using loop nest restructuring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VICO: demand-driven verification for improving compiler optimizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lifting C semantics for dataflow optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms on Accelerators",
+   "chairs": [
+    "Ana Lucia Varbanescu {Ana Lucia Varbanescu Dblpgcxddba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SnuHPL: high performance LINPACK for heterogeneous GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High throughput multidimensional tridiagonal system solvers on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AnySeq/GPU: a novel approach for faster sequence alignment on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel K-clique counting on GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Systems and Memory Management",
+   "chairs": [
+    "Dionisios Pnevmatikatos {Dionisios N. Pnevmatikatos Dblpaexdgjg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cloak: tolerating non-volatile cache read latency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast-track cache: a huge racetrack memory L1 data cache",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic memory management in massively parallel systems: a case on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MegTaiChi: dynamic tensor-based memory management optimization for DNN training",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dense and Sparse Linear Algebra",
+   "chairs": [
+    "Rong Ge {Rong Ge Dblpijxgigjyc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient, out-of-memory sparse MTTKRP on massively parallel architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dense dynamic blocks: optimizing SpMM for processors with vector and matrix units using machine learning techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward accelerated stencil computation by adapting tensor core unit on GPU",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote Talk",
+   "chairs": [
+    "Dimitrios Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Large-Scale Visual Analysis in the Age of Data",
+     "authors": [
+      "Chris R. Johnson {Chris R. Johnson Dblpiaxcjja}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Dionisios Pnevmatikatos {Dionisios N. Pnevmatikatos Dblpaexdgjg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "KrakenOnMem: a memristor-augmented HW/SW framework for taxonomic profiling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GAPS: GPU-acceleration of PDE solvers for wave simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Seamless optimization of the GEMM kernel for task-based programming models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tools and Modeling (II)",
+   "chairs": [
+    "Dingwen Tao {Dingwen Tao Dblpbgcxaiac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Beyond time complexity: data movement complexity analysis for matrix multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "uiCA: accurate throughput prediction of basic blocks on recent intel microarchitectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Preparing for performance analysis at exascale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clairvoyant: a log-based transformer-decoder for failure prediction in large-scale systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning",
+   "chairs": [
+    "Dong Li {Dong Li Dblpehxeicgyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A data-centric optimization framework for machine learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PAME: precision-aware multi-exit DNN serving for reducing latencies of batched inferences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Handling heavy-tailed input of transformer inference on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rethinking graph data placement for graph neural network training on multiple GPUs",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaexdgjg": "04/3696",
+  "Dblpbbfxhdea": "115/7340",
+  "Dblpbcxbfjd": "12/1593",
+  "Dblpbgcxaiac": "162/0802",
+  "Dblpbgfxeegh": "165/4467",
+  "Dblpcacxggfd": "202/6653",
+  "Dblpchexafcb": "274/0521",
+  "Dblpdgxghj": "36/679",
+  "Dblpdjxccid": "39/2283",
+  "Dblpehxeicgyb": "47/4826-1",
+  "Dblpfaxbcdf": "50/1235",
+  "Dblpfaxcecb": "50/2421",
+  "Dblpfgxdabj": "56/3019",
+  "Dblpgcxddba": "62/3310",
+  "Dblphjxbiaj": "79/1809",
+  "Dblpiaxcjja": "80/2990",
+  "Dblpidxciccyb": "83/2822-1",
+  "Dblpigxjad": "86/903",
+  "Dblpijxgigjyc": "89/6869-2",
+  "Dblpmxmargaretmartonosi": "m/MargaretMartonosi",
+  "Dblprxlawrencerauchwerger": "r/LawrenceRauchwerger"
+ }
+}

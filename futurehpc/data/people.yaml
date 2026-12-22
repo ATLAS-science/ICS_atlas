@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alfonso-tarancon-dblpdjxegeg, dblp: "39/4646"}
+  - {id: name:andrea-maiorano-dblpagxeaec, dblp: "06/4042"}
+  - {id: name:andres-cruz-flor-dblpddxcjjh, dblp: "33/2997"}
+  - {id: name:antonio-gordillo-guerrero-dblpjexchdc, dblp: "94/2732"}
+  - {id: name:antonio-munoz-sudupe-dblpgbxfahb, dblp: "61/5071"}
+  - {id: name:beatriz-seoane-dblpicxbbcgg, dblp: "82/11266"}
+  - {id: name:carlo-cavazzoni-dblphhxgjf, dblp: "77/695"}
+  - {id: name:damian-alvarez-mallon-dblpbexbdig, dblp: "14/1386"}
+  - {id: name:david-iniguez-dblpiexdfaj, dblp: "84/3509"}
+  - {id: name:david-yllanes-dblphixdjie, dblp: "78/3984"}
+  - {id: name:denis-navarro-dblpgbxbejd, dblp: "61/1493"}
+  - {id: name:enzo-marinari-dblpdcxdfad, dblp: "32/3503"}
+  - {id: name:estela-suarez-dblpbdjxdjjb, dblp: "139/3991"}
+  - {id: name:federico-ricci-tersenghi-dblphjxgcca, dblp: "79/6220"}
+  - {id: name:filippo-mantovani-dblpiixfjfc, dblp: "88/5952"}
+  - {id: name:giorgio-parisi-dblpdjxcbjj, dblp: "39/2199"}
+  - {id: name:giovanni-lapenta-dblpfaxcdci, dblp: "50/2328"}
+  - {id: name:jorge-monforte-garcia-dblpbfexhdji, dblp: "154/7398"}
+  - {id: name:jose-miguel-gil-narvion-dblpehxbbcgj, dblp: "47/11269"}
+  - {id: name:juan-jesus-ruiz-lorenzo-dblpbhxcjgc, dblp: "17/2962"}
+  - {id: name:luis-antonio-fernandez-dblpjjxjbd, dblp: "99/913"}
+  - {id: name:marcello-pivanti-dblpbcxihhb, dblp: "12/8771"}
+  - {id: name:marco-baity-jesi-dblpfcxbbcgf, dblp: "52/11265"}
+  - {id: name:marco-guidetti-dblpibxhfif, dblp: "81/7585"}
+  - {id: name:maria-elena-innocenti-dblpbcfxhgdc, dblp: "125/7632"}
+  - {id: name:norbert-eicker-dblphcxejbi, dblp: "72/4918"}
+  - {id: name:rachel-a-banos-dblpbdjxacib, dblp: "139/0281"}
+  - {id: name:raffaele-tripiccione-dblphbxefeg, dblp: "71/4546"}
+  - {id: name:sebastiano-fabio-schifano-dblpabxfddf, dblp: "01/5335"}
+  - {id: name:sergio-perez-gaviro-dblpbexgece, dblp: "14/6424"}
+  - {id: name:thomas-lippert-dblpbdxfbfj, dblp: "13/5159"}
+  - {id: name:victor-martin-mayor-dblpijxgigb, dblp: "89/6861"}

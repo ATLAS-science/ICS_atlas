@@ -1,0 +1,375 @@
+{
+ "year": 2015,
+ "source": "https://www.cs.ucr.edu/~ics15/program.htm",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Streaming Task Parallelism",
+     "authors": [
+      "Albert Cohen {Albert Cohen Dblpibxifiyb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "GPU Parallelism",
+   "chairs": [
+    "Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic Parallelization of Kernels in Shared-Memory Multi-GPU Nodes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Stall-Aware Warp Scheduling for Dynamically Optimizing Thread-level Parallelism in GPGPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PeerWave: Exploiting Wavefront Parallelism on GPUs with Peer-SM Synchronization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Communication and Computation Models",
+   "chairs": [
+    "Hari Sundar {Hari Sundar Dblpabxjjf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PaCMap: Topology Mapping of Unstructured Communication Patterns onto Non-contiguous Allocations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unique Worker model for OpenMP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Process Imbalance to Improve MPI Collective Operations in Hierarchical Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GPU Cache Management and Datastructures",
+   "chairs": [
+    "Mehmet Belviranli {Mehmet E. Belviranli Dblpjixjecd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Locality-Driven Dynamic GPU Cache Bypassing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SemCache++: Semantics-Aware Caching for Efficient Multi-GPU Offloading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DaCache: Memory Divergence-Aware GPU Cache Management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GPU Datastructures and Scheduling",
+   "chairs": [
+    "Arun Kejariwal {Arun Kejariwal Dblpahxbbcb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic Selection of Sparse Matrix Representation on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fine-Grained Synchronizations and Dataflow Programming on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling and Exploiting Flexible Task Assignment on GPU through SM-Centric Program Transformations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Fred Chong {Fred Chong Dblpcxftchong}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Datacenter Efficiency -- What's Next?",
+     "authors": [
+      "Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Big Data",
+   "chairs": [
+    "Evelyn Duesterwald {Evelyn Duesterwald Dblpbixfddf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Lightweight and Swift Storage Resource Management in Big Data Cloud Era",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hadoop+: Modeling and Evaluating the Heterogeneity for MapReduce Applications in Heterogeneous Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Access: A Mechanism for High-Performance Distributed Data-Centric Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exascaling Your Library: Will Your Implementation Meet Your Expectations?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Stencil Computation",
+   "chairs": [
+    "Walid Najjar {Walid A. Najjar Dblpnxwalidanajjar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MODESTO: Data-centric Analytic Optimization of Complex Stencil Programs on Heterogeneous Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FAST: A Fast Stencil Autotuning Framework Based On An Optimal-solution Space Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parameterized Diamond Tiling for Stencil Computations with Chapel parallel iterators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantifying Performance Bottlenecks of Stencil Computations Using the Execution-Cache-Memory Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Green Computing",
+   "chairs": [
+    "Iman Saleh"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GreenPar: Scheduling Parallel High Performance Applications in Green Datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Underprovisioning the Grid Power Infrastructure for Green Datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Building Fuel Powered Supercomputing Data Center at Low Cost",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Emerging Technologies",
+   "chairs": [
+    "James Goodman {James Goodman Dblpabxffbbyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "History-Assisted Adaptive-Granularity Caches (HAAG) for High Performance 3D DRAM Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time In-Memory Checkpointing for Future Hybrid Memory Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging Silicon-Photonic NoC for Designing Scalable GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Fred Chong {Fred Chong Dblpcxftchong}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Automatically Scalable Computation",
+     "authors": [
+      "Margo Seltzer {Margo I. Seltzer Dblpsxmargoiseltzer}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Microarchitecture",
+   "chairs": [
+    "Arrvindh Shriraman {Arrvindh Shriraman Dblphdxegjc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mower: A New Design for Non-blocking Misprediction Recovery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "zFENCE: Data-less Coherence for Efficient Fences",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Heterogeneous Systems",
+   "chairs": [
+    "Brian Demsky {Brian Demsky Dblpehxddib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PALMOS: A Transparent, Multi-tasking Acceleration Layer for Parallel Heterogeneous Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Criticality-Aware Dynamic Task Scheduling for Heterogeneous Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Nested Partitioning Algorithm for Adaptive Meshes on Heterogeneous Clusters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Structures",
+   "chairs": [
+    "Murali Annavaram {Murali Annavaram Dblpacxfibc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CSR5: An Efficient Storage Format for Cross-Platform Sparse Matrix-Vector Multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimistic Delinearization of Parametrically Sized Arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DASX: Hardware Accelerator for Software Data Structures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelization and Algorithms",
+   "chairs": [
+    "Lawrence Rauchwerger {Lawrence Rauchwerger Dblprxlawrencerauchwerger}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic Energy Efficient Parallelization of Uniform Dependence Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ASPaS: A Framework for Automatic SIMDization of Parallel Sorting on x86-based Many-core Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Overlapped Memory Accesses in User-directed Vectorization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications and Modeling",
+   "chairs": [
+    "Rosario Cammarota {Rosario Cammarota Dblpbexjjch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "COMPASS: A Framework for Automated Performance Modeling and Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Composing Algorithmic Skeletons to Express High-Performance Scientific Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "STAPL-RTS: An Application Driven Runtime System",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxffbbyb": "01/5511-1",
+  "Dblpabxjjf": "01/995",
+  "Dblpacxfibc": "02/5812",
+  "Dblpahxbbcb": "07/1121",
+  "Dblpbexjjch": "14/9927",
+  "Dblpbixfddf": "18/5335",
+  "Dblpcxftchong": "c/FTChong",
+  "Dblpehxddib": "47/3381",
+  "Dblphdxegjc": "73/4692",
+  "Dblpibxifiyb": "81/858-1",
+  "Dblpifxchcc": "85/2722",
+  "Dblpjixjecd": "98/9423",
+  "Dblpnxwalidanajjar": "n/WalidANajjar",
+  "Dblprxlawrencerauchwerger": "r/LawrenceRauchwerger",
+  "Dblpsxmargoiseltzer": "s/MargoISeltzer",
+  "Dblpsxviveksarkar": "s/VivekSarkar"
+ }
+}

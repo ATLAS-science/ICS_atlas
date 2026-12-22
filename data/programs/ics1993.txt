@@ -1,0 +1,49 @@
+# ICS 1993
+# source: https://dblp.org/ (conf/ics/1993)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Graph Contraction for Physical Optimization Methods: A Quality-Cost Tradeoff for Mapping Data on Parallel Computers | Nashat Mansour {Nashat Mansour Dblpbbxdebf}; Ravi Ponnusamy {Ravi Ponnusamy Dblpdaxehhg}; Alok N. Choudhary {Alok N. Choudhary Dblpcxaloknchoudhary}; Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}
+Managing Pages in Shared Virtual Memory Systems: Getting the Compiler into the Game | Elana D. Granston {Elana D. Granston Dblpcixeiii}; Harry A. G. Wijshoff {Harry A. G. Wijshoff Dblpwxharryagwijshoff}
+The EM-4 Under Implicit Parallelism | Lubomir Bic {Lubomir Bic Dblpbxlubomirbic}; Mayez A. Al-Mouhamed {Mayez A. Al-Mouhamed Dblpbjxdddh}
+Toward a Methodology of Optimizing Programs for High-Performance Computers | Rudolf Eigenmann {Rudolf Eigenmann Dblpexrudolfeigenmann}
+Data Stream Control Optimization in Dataflow Architectures | Sholin Kyo {Sholin Kyo Dblpkxshorinkyo}; Satoshi Sekiguchi {Satoshi Sekiguchi Dblpebxfaff}; Mitsuhisa Sato {Mitsuhisa Sato Dblpaexcfge}
+The Effectiveness of Decoupling | Peter L. Bird {Peter L. Bird Dblpchxdacc}; Alasdair Rawsthorne {Alasdair Rawsthorne Dblpefxgajb}; Nigel P. Topham {Nigel P. Topham Dblpdixeaca}
+Speculative Prefetching | Yvon Jégou {Yvon Jégou Dblphgxbfdj}; Olivier Temam {Olivier Temam Dblpdfxbbdj}
+Increasing the Instruction Fetch Rate via Multiple Branch Prediction and a Branch Address Cache | Tse-Yu Yeh {Tse-Yu Yeh Dblpfhxdjbi}; Deborah T. Marr {Deborah T. Marr Dblpfixcaji}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Speculative Execution and Branch Prediction on Parallel Machines | Kevin B. Theobald {Kevin B. Theobald Dblphhxgehf}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+PARADIGM: A Compiler for Automatic Data Distribution on Multicomputers | Manish Gupta {Manish Gupta Dblpbibxcicd}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
+A Massively Parallel Optimizer for Expression Evaluation | Srinivas Aluru {Srinivas Aluru Dblpaxsaluru}; John L. Gustafson {John L. Gustafson Dblpeexegag}
+Static and Dynamic Evaluation of Data Dependence Analysis | Paul Petersen {Paul Petersen Dblpjfxcggh}; David A. Padua {David A. Padua Dblppxdavidapadua}
+Performance Analysis of Four SIMD Machines | Rod Fatoohi {Rod Fatoohi Dblpjexgcgj}
+Processor Autonomy on SIMD Architectures | P. J. Narayanan {P. J. Narayanan Dblpnxpjnarayanan}
+Exact Side Effects for Interprocedural Dependence Analysis | Peiyi Tang {Peiyi Tang Dblpdjxggcc}
+CMAX: A Fortran Translator for the Connection Machine System | Gary Sabot {Gary Sabot Dblpbexdheg}; Skef Wholey {Skef Wholey Dblpeaxbbae}
+Scalable Parallel Memory Architecture with a Skew Scheme | Tadayuki Sakakibara {Tadayuki Sakakibara Dblpfjxgefg}; Katsuyoshi Kitai {Katsuyoshi Kitai Dblpecxbjdd}; Tadaaki Isobe {Tadaaki Isobe Dblpigxgjbg}; Shigeko Yazawa {Shigeko Yazawa Dblpbcxgge}; Teruo Tanaka {Teruo Tanaka Dblpajxbbgg}; Yasuhiro Inagami {Yasuhiro Inagami Dblpcaxiaa}; Yoshiko Tamaki {Yoshiko Tamaki Dblpiixeiih}
+EMC-Y: Parallel Processing Element Optimizing Communication and Computation | Yuetsu Kodama {Yuetsu Kodama Dblpbbxdfhf}; Yasuhito Koumura {Yasuhito Koumura Dblpaaxfaha}; Mitsuhisa Sato {Mitsuhisa Sato Dblpaexcfge}; Hirohumi Sakane {Hirohumi Sakane Dblpfbxbeei}; Shuichi Sakai {Shuichi Sakai Dblpfgxccgd}; Yoshinori Yamaguchi {Yoshinori Yamaguchi Dblpfgxegga}
+Toward Automatic Partitioning of Arrays on Distributed Memory Computers | Paul Feautrier {Paul Feautrier Dblpfcxffdh}
+Dynamic Control of Performance Monitoring on Large Scale Parallel Systems | Jeffrey K. Hollingsworth {Jeffrey K. Hollingsworth Dblphxjeffreykhollingsworth}; Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}
+Anatomy of a Message in the Alewife Multiprocessor | John Kubiatowicz {John Kubiatowicz Dblpkxjohnkubiatowicz}; Anant Agarwal {Anant Agarwal Dblpaxaagarwal}
+A Static Parameter Based Performance Prediction Tool for Parallel Programs | Thomas Fahringer {Thomas Fahringer Dblpdbxfeee}; Hans P. Zima {Hans P. Zima Dblpghxfcff}
+Empirical Study of Latency Hiding on a Fine-Grain Parallel Processor | Kei Hiraki {Kei Hiraki Dblpaexefcc}; Toshio Shimada {Toshio Shimada Dblphixdbfc}; Satoshi Sekiguchi {Satoshi Sekiguchi Dblpebxfaff}
+The NuMesh: A Modular, Scalable Communications Substrate | Steve Ward {Steve Ward Dblpidxebce}; Karim Abdalla {Karim Abdalla Dblpiexdhfi}; Rajeev Dujari {Rajeev Dujari Dblpagxdhbb}; Michael Fetterman {Michael Fetterman Dblpdbxgcbj}; Frank Honoré {Frank Honoré Dblpffxebec}; Ricardo Jenez {Ricardo Jenez Dblpjhxgfh}; Philippe Laffont {Philippe Laffont Dblpfixdggj}; Kenneth Mackenzie {Kenneth Mackenzie Dblpcixdbe}; Chris Metcalf {Chris Metcalf Dblpabxgedj}; Milan Minsky {Milan Minsky Dblpjixcbcd}; John Nguyen {John Nguyen Dblpidxehjg}; John Pezaris {John Pezaris Dblpdixcdfi}; Gill A. Pratt {Gill A. Pratt Dblpiixegec}; Russell Tessier {Russell Tessier Dblpcdxcdfd}
+Evaluating the Communication Performance of MPPs Using Synthetic Sparse Matrix Multiplication Workloads | Eric L. Boyd {Eric L. Boyd Dblpacxdegg}; John-David Wellman {John-David Wellman Dblpjaxdhbf}; Santosh G. Abraham {Santosh G. Abraham Dblpabxgaeg}; Edward S. Davidson {Edward S. Davidson Dblpdxesdavidson}
+Super-Threading: Architectural and Software Mechanisms for Optimizing Parallel Computation | Shuichi Sakai {Shuichi Sakai Dblpfgxccgd}; Kazuaki Okamoto {Kazuaki Okamoto Dblpbgxjjf}; Hiroshi Matsuoka {Hiroshi Matsuoka Dblpfcxcce}; Hideo Hirono {Hideo Hirono Dblpifxciad}; Yuetsu Kodama {Yuetsu Kodama Dblpbbxdfhf}; Mitsuhisa Sato {Mitsuhisa Sato Dblpaexcfge}
+Parallel Direct Solution of Large Sparse Systems in Finite Element Computations | Hai-Xiang Lin {Hai-Xiang Lin Dblplxhaixianglin}; Henk J. Sips {Henk J. Sips Dblpsxhjsips}
+Parallel Triangular Decompositions of an Oil Refining Simulation | Xiaodong Zhang {Xiaodong Zhang Dblpdhxedfgyb}
+Parallel Eigenanalysis for Nested Grids | Giorgio Pini {Giorgio Pini Dblpibxcijh}; Giuseppe Gambolati {Giuseppe Gambolati Dblpefxeegi}
+Parallel Processing Architecture for the Hitachi S-3800 Shared-Memory Vector Multiprocessor | Katsuyoshi Kitai {Katsuyoshi Kitai Dblpecxbjdd}; Tadaaki Isobe {Tadaaki Isobe Dblpigxgjbg}; Yoshikazu Tanaka {Yoshikazu Tanaka Dblpfcxfijd}; Yoshiko Tamaki {Yoshiko Tamaki Dblpiixeiih}; Masakazu Fukagawa {Masakazu Fukagawa Dblpacxdf}; Teruo Tanaka {Teruo Tanaka Dblpajxbbgg}; Yasuhiro Inagami {Yasuhiro Inagami Dblpcaxiaa}
+A Scalar Architecture for Pseudo Vector Processing Based on Slide-Windowed Registers | Hiroshi Nakamura {Hiroshi Nakamura Dblpjexffje}; Taisuke Boku {Taisuke Boku Dblpcgxbdcd}; Hideo Wada {Hideo Wada Dblpihxedeh}; Hiromitsu Imori {Hiromitsu Imori Dblpigxeec}; Ikuo Nakata {Ikuo Nakata Dblphixjjf}; Yasuhiro Inagami {Yasuhiro Inagami Dblpcaxiaa}; Kisaburo Nakazawa {Kisaburo Nakazawa Dblphgxceif}; Yoshiyuki Yamashita {Yoshiyuki Yamashita Dblphdxcche}
+A Micro-Vectorprocessor Architecture: Performance Modeling and Benchmarking | Takashi Hashimoto {Takashi Hashimoto Dblpghxfdgh}; Kazuaki J. Murakami {Kazuaki J. Murakami Dblphaxbggd}; Tetsuo Hironaka {Tetsuo Hironaka Dblphbxcdjf}; Hiroto Yasuura {Hiroto Yasuura Dblpedxebej}
+Performance Prediction of Parallel Processing Systems: The PAMELA Methodology | Arjan J. C. van Gemund {Arjan J. C. van Gemund Dblpibxdeag}
+Dynamic Switching of Coherent Cache Protocols and its Effects on Doacross Loops | Takashi Matsumoto {Takashi Matsumoto Dblpjdxedgjyc}; Kei Hiraki {Kei Hiraki Dblpaexefcc}
+Effects of Memory Latencies on Non-Blocking Processor/Cache Architectures | Koray Öner {Koray Öner Dblphdxgbii}; Michel Dubois {Michel Dubois Dblpiaxbidgyb}
+A Cellular Automation Methodology for Solving the Wave Equation | James B. Cole {James B. Cole Dblpbixfbcf}; Rudolph A. Krutar {Rudolph A. Krutar Dblpcjxbgii}; Dennis B. Creamer {Dennis B. Creamer Dblpgixgadj}; Susan K. Numrich {Susan K. Numrich Dblpijxdceh}
+Parallel Two-Level Simulated Annealing | Guoliang Xue {Guoliang Xue Dblpgexedje}
+An Experimental Performance Evaluation of Touchstone Delta Concurrent File System | Rajesh Bordawekar {Rajesh Bordawekar Dblpcixgifb}; Alok N. Choudhary {Alok N. Choudhary Dblpcxaloknchoudhary}; Juan Miguel del Rosario {Juan Miguel del Rosario Dblpcfxfecj}
+A High-Performance Parallel Database Architecture | Clement H. C. Leung {Clement H. C. Leung Dblplxchcleung}; H. T. Ghogomu {H. T. Ghogomu Dblpjaxdbd}
+File Archive Activity in a Supercomputing Environment | David W. Jensen {David W. Jensen Dblphixgchg}; Daniel A. Reed {Daniel A. Reed Dblpihxcbab}
+A Proposal of Level 3 Interface for Band and Skyline Matrix Factorization Subroutine | Hikaru Samukawa {Hikaru Samukawa Dblpdgxegjc}
+Partitioning the Statement per Iteration Space Using Non-Singular Matrices | Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Jordi Torres {Jordi Torres Dblpjexghfb}
+Compilation Techniques for Sparse Matrix Computations | Aart J. C. Bik {Aart J. C. Bik Dblphgxffci}; Harry A. G. Wijshoff {Harry A. G. Wijshoff Dblpwxharryagwijshoff}

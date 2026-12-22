@@ -1,0 +1,31 @@
+{
+ "year": 2012,
+ "source": "https://www.nic.uoregon.edu/~khuck/get-2012-again/ICS12Work_Tut.html",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Parallel Programming with Cilk Plus using the Intel Compiler and Autotuning",
+     "authors": [
+      "Knud Kirkegaard"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "SnuCL: An OpenCL Framework for Heterogeneous CPU/GPU Clusters",
+     "authors": [
+      "Jaejin Lee {Jaejin Lee Dblpdaxiia}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdaxiia": "30/880"
+ }
+}

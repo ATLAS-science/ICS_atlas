@@ -1,0 +1,56 @@
+# ICS 1996
+# source: https://dblp.org/ (conf/ics/1996)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Compiler Support for Hybrid Irregular Accesses on Multicomputers | Antonio Lain {Antonio Lain Dblphhxbbhf}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
+Analysis of Local Enumeration and Storage Schemes in HPF | Henk J. Sips {Henk J. Sips Dblpsxhjsips}; Kees van Reeuwijk {Kees van Reeuwijk Dblpgixegif}; Will Denissen {Will Denissen Dblpchxfgdb}
+Detection and Global Optimization of Reduction Operations for Distributed Parallel Machines | Toshio Suganuma {Toshio Suganuma Dblpdfxbdjc}; Hideaki Komatsu {Hideaki Komatsu Dblpcbxfcie}; Toshio Nakatani {Toshio Nakatani Dblpfhxggaj}
+Memory Organization in Multi-Channel Optical Networks: NUMA and COMA Revisited | Yan Yang Xiao {Yan Yang Xiao Dblpibxgdij}; John K. Bennett {John K. Bennett Dblpbxjkbennett}
+The GLOW Cache Coherence Protocol Extensions for Widely Shared Data | Stefanos Kaxiras {Stefanos Kaxiras Dblpkxstefanoskaxiras}; James R. Goodman {James R. Goodman Dblpgxjamesrgoodman}
+A Cost-Comparison Approach for Adaptive Distributed Shared Memory | Jai-Hoon Kim {Jai-Hoon Kim Dblpebxcife}; Nitin H. Vaidya {Nitin H. Vaidya Dblpvxnitinhvaidya}
+Minimizing Communication While Preserving Parallelism | Wayne Kelly {Wayne Kelly Dblpdixbhbb}; William W. Pugh {William W. Pugh Dblppxwilliampugh}
+Data-Localization for Fortran Macro-Dataflow Computation Using Partial Static Task Assignment | Akimasa Yoshida {Akimasa Yoshida Dblpgcxgcaa}; Kenichi Koshizuka {Kenichi Koshizuka Dblpcexeica}; Hironori Kasahara {Hironori Kasahara Dblphbxicf}
+Mapping Performance Data for High-Level and Data Views of Parallel Program Performance | R. Bruce Irvin {R. Bruce Irvin Dblphaxcba}; Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}
+Experimental Evaluation of Efficient Sparse Matrix Distributions | Manuel Ujaldon {Manuel Ujaldon Dblpfixcgce}; Shamik D. Sharma {Shamik D. Sharma Dblpdhxdjha}; Emilio L. Zapata {Emilio L. Zapata Dblpzxemiliolzapata}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
+CTADEL: A Generator of Multi-Platform High Performance Codes for PDE-Based Scientific Applications | Robert van Engelen {Robert van Engelen Dblpvxrobertavanengelen}; Lex Wolters {Lex Wolters Dblpeixdcae}; Gerard Cats {Gerard Cats Dblpgdxfadb}
+A Performance Study of Cosmological Simulations on Message-Passing and Shared-Memory Multiprocessors | Marios D. Dikaiakos {Marios D. Dikaiakos Dblpagxbhac}; Joachim Stadel {Joachim Stadel Dblphexehaa}
+Parallel Additive Lagged Fibonacci Random Number Generators | Srinivas Aluru {Srinivas Aluru Dblpaxsaluru}
+Data Prefetching and Multilevel Blocking for Linear Algebra Operations | Juan J. Navarro {Juan J. Navarro Dblpgaxeec}; Elena García-Diego {Elena García-Diego Dblpjfxfcej}; José R. Herrero {José R. Herrero Dblpgaxcifd}
+A Template for Non-Uniform Parallel Loops Based on Dynamic Scheduling and Prefetching Techniques | Salvatore Orlando {Salvatore Orlando Dblpoxsalvatoreorlando}; Raffaele Perego {Raffaele Perego Dblppxraffaeleperego}
+Design and Evaluation of Dynamic Access Ordering Hardware | Sally A. McKee {Sally A. McKee Dblpmxsallyamckee}; Assaji Aluwihare {Assaji Aluwihare Dblpbhxjja}; Benjamin H. Clark {Benjamin H. Clark Dblphfxbba}; Robert H. Klenke {Robert H. Klenke Dblphexdfee}; Trevor C. Landon {Trevor C. Landon Dblpfjxjic}; Christopher W. Oliver {Christopher W. Oliver Dblpgexdcda}; Maximo H. Salinas {Maximo H. Salinas Dblpcfxgdha}; Adam E. Szymkowiak {Adam E. Szymkowiak Dblpabxfgaa}; Kenneth L. Wright {Kenneth L. Wright Dblpaixeea}; William A. Wulf {William A. Wulf Dblpwxwilliamawulf}; James H. Aylor {James H. Aylor Dblpigxcjbf}
+Examination of a Memory Access Classification Scheme for Pointer-Intensive and Numeric Programs | Luddy Harrison {Luddy Harrison Dblpfexecdj}
+Optimizing Primary Data Caches for Parallel Scientific Applications: The Pool Buffer Approach | Liuxi Yang {Liuxi Yang Dblpgcxedfd}; Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}
+ParInt: A Software Package for Parallel Integration | Elise de Doncker {Elise de Doncker Dblphfxbcbb}; Ajay Gupta {Ajay Gupta Dblpgxajaykgupta}; Jay Ball {Jay Ball Dblpaaxcaji}; Patricia Ealy {Patricia Ealy Dblpcaxgdba}; Alan Genz {Alan Genz Dblpecxbijf}
+Automatic Partitioning Techniques for Solving Partial Differential Equations on Irregular Adaptive Meshes | Jérôme Galtier {Jérôme Galtier Dblpfexdega}
+Profile Driven Weighted Decomposition | Karen A. Tomko {Karen A. Tomko Dblptxkarenatomko}; Edward S. Davidson {Edward S. Davidson Dblpdxesdavidson}
+Evaluating the Limits of Message Passing via the Shared Attraction Memory on CC-COMA Machines: Experiences with TCGMSG and PVM | Kaushik Ghosh {Kaushik Ghosh Dblpgixffbe}; Stephen R. Breit {Stephen R. Breit Dblphbxcgi}
+Hybrid Algorithms for Complete Exchange in 2D Meshes | N. S. Sundar {N. S. Sundar Dblpdgxehgg}; Doddaballapur Narasimha-Murthy Jayasimha {Doddaballapur Narasimha-Murthy Jayasimha Dblpiaxcdjc}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+The Effect of Interrupts on Software Pipeline Execution on Message-Passing Architectures | Rob F. Van der Wijngaart {Rob F. Van der Wijngaart Dblpiexcbgd}; Sekhar R. Sarukkai {Sekhar R. Sarukkai Dblpagxeeej}; Pankaj Mehra {Pankaj Mehra Dblpjbxbfgg}
+Amon2: A Parallel Wire Routing Algorithm on a Torus Network Parallel Computer | Hesham Keshk {Hesham Keshk Dblpadxedic}; Shin-ichiro Mori {Shin-ichiro Mori Dblpfgxcjda}; Hiroshi Nakashima {Hiroshi Nakashima Dblpjexgfdf}; Shinji Tomita {Shinji Tomita Dblpiexgdha}
+Parallel Construction of Multidimensional Binary Search Trees | Ibraheem Al-Furaih {Ibraheem Al-Furaih Dblpjhxcggh}; Srinivas Aluru {Srinivas Aluru Dblpaxsaluru}; Sanjay Goil {Sanjay Goil Dblpfhxgbie}; Sanjay Ranka {Sanjay Ranka Dblprxsanjayranka}
+Satisfiability Test with Synchronous Simulated Annealing on the Fujitsu AP1000 Massively-Parallel Multiprocessor | Andrew Sohn {Andrew Sohn Dblpajxfdaa}; Rupak Biswas {Rupak Biswas Dblpbhxcfie}
+Automating Parallel Runtime Optimizations Using Post-Mortem Analysis | Sanjeev Krishnan {Sanjeev Krishnan Dblpefxgcga}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+Runtime Coupling of Data-Parallel Programs | M. Ranganathan {M. Ranganathan Dblpadxfcfi}; Anurag Acharya {Anurag Acharya Dblpaexfcih}; Guy Edjlali {Guy Edjlali Dblpjhxbcca}; Alan Sussman {Alan Sussman Dblpsxalansussman}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
+Run-Time Compilation for Parallel Sparse Matrix Computations | Cong Fu {Cong Fu Dblpefxdjjayc}; Tao Yang {Tao Yang Dblpghxbbcayj}
+Synchronization Hardware for Networks of Workstations: Performance vs. Cost | Rahmat S. Hyder {Rahmat S. Hyder Dblpgcxfgeg}; David A. Wood {David A. Wood Dblpwxdavidawood}
+Evaluating Virtual Channels for Cache-Coherent Shared-Memory Multiprocessors | Akhilesh Kumar {Akhilesh Kumar Dblpgbxfbdj}; Laxmi N. Bhuyan {Laxmi N. Bhuyan Dblpbxlaxminbhuyan}
+A New Guaranteed Heuristic for the Software Pipelining Problem | Pierre-Yves Calland {Pierre-Yves Calland Dblpcixgbji}; Alain Darte {Alain Darte Dblpdxalaindarte}; Yves Robert {Yves Robert Dblprxyvesrobert}
+A Register Allocation Technique Using Guarded PDG | Akira Koseki {Akira Koseki Dblpigxcghg}; Hideaki Komatsu {Hideaki Komatsu Dblpcbxfcie}; Yoshiaki Fukazawa {Yoshiaki Fukazawa Dblpjfxeaca}
+Counting Solutions to Linear and Nonlinear Constraints Through Ehrhart Polynomials: Applications to Analyze and Transform Scientific Programs | Philippe Clauss {Philippe Clauss Dblpgfxbgic}
+An Efficient Steepest-Edge Simplex Algorithm for SIMD Computers | Michael E. Thomadakis {Michael E. Thomadakis Dblpfcxcdcd}; Jyh-Charn Liu {Jyh-Charn Liu Dblpcexfbag}
+Parallel Implementation of the Lanczos Method for Sparse Matrices: Analysis of Data Distributions | Ester M. Garzón {Ester M. Garzón Dblpajxcijg}; Inmaculada García {Inmaculada García Dblpgxinmgarciaf}
+Block Algorithms for Sparse Matrix Computations on High Performance Workstations | Juan J. Navarro {Juan J. Navarro Dblpgaxeec}; Elena García-Diego {Elena García-Diego Dblpjfxfcej}; Josep Lluís Larriba-Pey {Josep Lluís Larriba-Pey Dblpadxfhgh}; Toni Juan {Toni Juan Dblpeixdhae}
+A MATLAB to Fortran 90 Translator and Its Effectiveness | Luiz De Rose {Luiz De Rose Dblpjbxdfh}; David A. Padua {David A. Padua Dblppxdavidapadua}
+Integrating Task and Data Parallelism Using Shared Objects | Saniya Ben Hassen {Saniya Ben Hassen Dblpfbxedje}; Henri E. Bal {Henri E. Bal Dblpbxhenriebal}
+Eliminating Redundant Barrier Synchronizations in Rule-Based Programs | Anurag Acharya {Anurag Acharya Dblpaexfcih}
+Benchmark Tests on the Digital Equipment Corporation Alpha AXP 21164-based AlphaServer 8400, Including a Comparison of Optimized Vector and Superscalar Processing | Harvey J. Wasserman {Harvey J. Wasserman Dblpebxedbc}
+Fine Grain Parallel Communication on General Purpose LANs | Todd W. Mummert {Todd W. Mummert Dblpfhxdbeg}; Corey Kosak {Corey Kosak Dblpbdxghij}; Peter Steenkiste {Peter Steenkiste Dblpsxpetersteenkiste}; Allan Fisher {Allan Fisher Dblpebxgejc}
+Improving Single-Process Performance with Multithreaded Processors | Alexandre Farcy {Alexandre Farcy Dblpfcxcegh}; Olivier Temam {Olivier Temam Dblpdfxbbdj}
+An Interprocedural Framework for Placement of Asynchronous I/O Operations | Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}; Anurag Acharya {Anurag Acharya Dblpaexfcih}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
+Automatic Optimization of Communication in Compiling Out-of-Core Stencil Codes | Rajesh Bordawekar {Rajesh Bordawekar Dblpcixgifb}; Alok N. Choudhary {Alok N. Choudhary Dblpcxaloknchoudhary}; J. Ramanujam {J. Ramanujam Dblprxjramanujam}
+The Galley Parallel File System | Nils Nieuwejaar {Nils Nieuwejaar Dblpihxcijc}; David Kotz {David Kotz Dblpkxdavidkotz}
+Reducing Inter-Vector-Conflicts in Complex Memory Systems | Anna M. del Corral {Anna M. del Corral Dblpeexecac}; José M. Llabería {José M. Llabería Dblplxjmllaberia}
+Performance of the Vectorial Processor VEC-SM2 Using Serial Multiport Memory | Jacques Jorda {Jacques Jorda Dblpcaxfdi}; Abdelaziz Mzoughi {Abdelaziz Mzoughi Dblpddxeadb}; O. Lafontaine {O. Lafontaine Dblpjfxgahh}; Daniel Litaize {Daniel Litaize Dblpjaxeiaa}
+Are There Advantages to High-Dimension Architectures? Analysis of k-ary n-Cubes for the Class of Parallel Divide-and-Conquer Algorithms | Shantanu Dutt {Shantanu Dutt Dblpdxshantanudutt}; Nam Trinh {Nam Trinh Dblpebxcjff}

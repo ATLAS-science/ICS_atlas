@@ -1,0 +1,249 @@
+{
+ "year": 2017,
+ "source": "https://wordpress.cels.anl.gov/ics2017/program-details/",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Intel Nervana: Leading the Evolution of Enterprise AI",
+     "authors": [
+      "Amir Khosrowshahi {Amir Khosrowshahi Dblpbiaxffig}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Automata and Tree Mining Optimization",
+   "chairs": [
+    "V. Krishna Nandivada {V. Krishna Nandivada Dblpcaxddbf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Demystifying automata processing: GPUs, FPGAs or Micron's AP?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling scalability-sensitive speculative parallelization for FSM computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SPIRIT: a framework for creating distributed recursive tree applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Frequent subtree mining on the automata processor: challenges and opportunities",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GPUs, Part 1",
+   "chairs": [
+    "Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Novel HPC techniques to batch execution of many variable size BLAS computations on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Packet coalescing exploiting data redundancy in GPGPU architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic scheduling for efficient hierarchical sparse matrix operations on the GPU",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilation Techniques",
+   "chairs": [
+    "Kyle C. Hale {Kyle C. Hale Dblpbdixjeed}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compile-time optimized and statically scheduled N-D convnet primitives for multi-core and many-core (Xeon Phi) CPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HPAT: high performance analytics with scripting ease-of-use",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On improving performance of sparse matrix-matrix multiplication on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing recursive task parallel programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Architecture and Optimization on Baidu's AI Computing Platform",
+     "authors": [
+      "Long Wang {Long Wang Dblpgixeefj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "GPUs, Part 2",
+   "chairs": [
+    "Woongki Baek {Woongki Baek Dblpdhxgibb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast segmented sort on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Globally homogeneous, locally adaptive sparse matrix-vector multiplication on the GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simplification and runtime resolution of data dependence constraints for loop transformations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A performance analysis framework for exploiting GPU microarchitectural capability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Application Load Imbalance, Task and Data Mapping",
+   "chairs": [
+    "Lei Liu"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GraphGrind: addressing load imbalance of graph partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic topology mapping of diverse large-scale parallel applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and implementation of bandwidth-aware memory placement and migration policies for heterogeneous memory systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Hardware Design",
+   "chairs": [
+    "Michela Becchi {Michela Becchi Dblpgfxjid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Carpool: a bufferless on-chip network supporting adaptive multicast and hotspot alleviation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Way-combining directory: an adaptive and scalable low-cost coherence directory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Runtimes and algorithms for parallel-application performance and reliability support",
+   "chairs": [
+    "Markus Steinberger {Markus Steinberger Dblpijxjdjf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Iteration-fusing conjugate gradient",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supporting automatic recovery in offloaded distributed programming models through MPI-3 techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HiPA: history-based piecewise approximation for functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Aggregation and Hardware/Software Co-design Approaches",
+   "chairs": [
+    "Manuel E. Acacio {Manuel E. Acacio Dblpbfxfjaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient SIMD and MIMD parallelization of hash-based aggregation by conflict mitigation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revisiting phased transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware/software cooperative caching for hybrid DRAM/NVM memory architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SSDUP: a traffic-aware ssd burst buffer for HPC systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "libPRISM: an intelligent adaptation of prefetch and SMT levels",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaxgagrawal": "a/GAgrawal",
+  "Dblpbdixjeed": "138/9443",
+  "Dblpbfxfjaf": "15/5905",
+  "Dblpbiaxffig": "180/5586",
+  "Dblpcaxddbf": "20/3315",
+  "Dblpdhxgibb": "37/6811",
+  "Dblpgfxjid": "65/983",
+  "Dblpgixeefj": "68/4459",
+  "Dblpijxjdjf": "89/9395"
+ }
+}

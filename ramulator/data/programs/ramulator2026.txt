@@ -1,0 +1,11 @@
+# Ramulator & DRAM Bender 2026 (workshop no. 3), held with ICS 2026
+# source: https://dblp.org/ (conf/ics/2026w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (the workshop's programme, read 2026-12-21)
+@talk DRAM Bender (Introduction + Research Highlights) | Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}
+@talk Deep Dive into Ramulator 2.1 | Haocong Luo {Haocong Luo Dblpcggxbefa}
+@talk Introduction to Ramulator and Memory System Simulation | Haocong Luo {Haocong Luo Dblpcggxbefa}
+@talk Realistic DRAM Timing for HLS: Closing the Memory Fidelity Gap with Ramulator-Backed Co-Simulation | Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe}
+@talk Tools for Evaluating Memory and Memory-Centric Computing DRAM, Storage, Virtual Memory | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+Extended Abstract: Re-Evaluating the Real-System Modeling Accuracy of Ramulator 2.0 | F. Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii}; Haocong Luo {Haocong Luo Dblpcggxbefa}; Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}; Maria Makeenkova {Maria Makeenkova Dblpecaxagad}; Geraldo F. Oliveira {Geraldo F. Oliveira Dblpbjhxjfie}; Abdullah Giray Yaglikçi {Abdullah Giray Yaglikçi Dblpbehxeabj}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+A Modern Large-Scale Memory Characterization Laboratory | Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}; Haocong Luo {Haocong Luo Dblpcggxbefa}; Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid}; Fatma Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii}; Abdullah Giray Yaglikçi {Abdullah Giray Yaglikçi Dblpbehxeabj}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+Ramulator 2.1: A Composable Memory System Simulator for Modern DRAM Systems | Haocong Luo {Haocong Luo Dblpcggxbefa}; F. Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii}; Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}; Maria Makeenkova {Maria Makeenkova Dblpecaxagad}; Ziad Malik {Ziad Malik Dblpedjxiihi}; Ipek Akdeniz {Ipek Akdeniz Dblpeajxefai}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}

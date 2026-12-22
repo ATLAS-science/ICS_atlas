@@ -1,0 +1,4 @@
+edition,year,kind,title,people,session,programme
+1,2012,paper,EURORA: a European architecture toward exascale,Carlo Cavazzoni,,futurehpc2012.txt
+1,2012,paper,Janus2: an FPGA-based supercomputer for spin glass simulations,Marco Baity-Jesi; Rachel A. Baños; Andres Cruz Flor; Luis Antonio Fernández; José Miguel Gil-Narvión; Antonio Gordillo-Guerrero; Marco Guidetti; David Iñiguez; Andrea Maiorano; Filippo Mantovani; Enzo Marinari; Victor Martin-Mayor; Jorge Monforte-Garcia; Antonio Munoz Sudupe; Denis Navarro; Giorgio Parisi; Sergio Perez Gaviro; Marcello Pivanti; Federico Ricci-Tersenghi; Juan Jesus Ruiz-Lorenzo; Sebastiano Fabio Schifano; Beatriz Seoane; Alfonso Tarancón; Raffaele Tripiccione; David Yllanes,,futurehpc2012.txt
+1,2012,paper,On the scalability of the clusters-booster concept: a critical assessment of the DEEP architecture,Damián Alvarez Mallón; Norbert Eicker; Maria Elena Innocenti; Giovanni Lapenta; Thomas Lippert; Estela Suarez,,futurehpc2012.txt

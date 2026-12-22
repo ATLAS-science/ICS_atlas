@@ -1,0 +1,609 @@
+{
+ "year": 2025,
+ "source": "https://hpcrl.github.io/ICS2025-webpage/program/program.html",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Supercomputing after Device Scaling Stops: Limits, Tradeoffs, and What Comes Next",
+     "authors": [
+      "Mike O'Connor {Mike O'Connor Dblpbdxede}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Approximation",
+   "chairs": [
+    "Wei Niu {Wei Niu Dblpgixiciyc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SYprox: Combining Host and Device Perforation with Mixed Precision Approximation on Heterogeneous Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BitWeaver: Read-Time Truncation in Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NeurLZ: An Online Neural Learning-based Method to Enhance Scientific Lossy Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ghZCCL: Advancing GPU-aware Collective Communications with Homomorphic Compression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Neural Networks",
+   "chairs": [
+    "Ali Jannesari {Ali Jannesari Dblphexbchh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scaling Large-scale GNN Training to Thousands of Processors on CPU-based Supercomputers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CoLa: Towards Communication-efficient Distributed Sparse Matrix-Matrix Multiplication on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cherry: Breaking the GPU Memory Wall for Large-Scale GNN Training via Micro-Batching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fused3S: Fast Sparse Attention on Tensor Cores",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sparse Linear Algebra",
+   "chairs": [
+    "Kazem Cheshmi {Kazem Cheshmi Dblpbdjxidbi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "StructILU: Dependency-Preserving Incomplete LU with Hierarchical Parallelism for Structured Grid PDEs on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IA-Chol: Input-Aware Cholesky Decomposition on CPU and GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CB-SpMV: A Data Aggregating and Balance Algorithm for for Cache-Friendly Block-Based SpMV on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HR-SpMM: Adaptive Row Partitioning and Hybrid Kernel Design for Sparse Matrix Multiplication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Acceleration",
+   "chairs": [
+    "Antonia Zhai {Antonia Zhai Dblpgixbfef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "G^3SA: A GPU-Accelerated Gold Standard Genomics Library for End-to-End Sequence Alignment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph Convolutional Network Acceleration Using Adiabatic Superconductor Josephson Devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TMModel: Modeling Texture Memory and Mobile GPU Performance to Accelerate DNN Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DR-CircuitGNN: Training Acceleration of Heterogeneous Circuit Graph Neural Network on GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Tsung-Wei Huang {Tsung-Wei Huang Dblpbdxhjdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CLOVER: A GPU-native, Spatio-graph-based Approach to Exact kNN",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Locality-aware Instruction Stream Scheduling for Stencil Computation on ARM Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Complex Stencil Computations with Adaptive Fusion Strategy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A3FR: Agile 3D Gaussian Splatting with Incremental Gaze Tracked Foveated Rendering in Virtual Reality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EPIClear: Exploiting Domain-Specific Features for Epistasis Detection Acceleration on Tensor Cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Treatment of Variable MPI Latencies and MPI-Communication Hiding for Matrix-Free Finite Element Operators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GPU Scheduling",
+   "chairs": [
+    "Dimitrios Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast and Fair Training for Deep Learning in Heterogeneous GPU Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SortingHat: System Topology-aware Scheduling of Deep Neural Network Models on Multi-GPU Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CTCCL: Cost-Efficient Joint Device-Network Load Balancing for LLM Training in RoCE-based Intelligent Computing Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cephalo: Harnessing Heterogeneous GPU Clusters for Training Transformer Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Device-Side Execution Model for Multi-GPU Task Graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Solvers & Sparsity",
+   "chairs": [
+    "In-Saeng Suh {In-Saeng Suh Dblpbgjxfiga}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CRAMG: A Communication-Reduced Algebraic Multigrid Method",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient 2D Fusion Method for High-Performance Two-Stage Eigensolvers on Modern Heterogeneous Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SnuSOLVER: Optimizing Sparse Direct Solvers for Heterogeneous Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MAGNUS: Generating Data Locality to Accelerate Sparse Matrix-Matrix Multiplication on CPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Processing-in-Memory",
+   "chairs": [
+    "Ioannis Sourdis {Ioannis Sourdis Dblpbixbfa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PIM-CARE: A Compiler-Assisted Dynamic Resource Allocation Framework for Real-world DRAM PIM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proteus: Achieving High-Performance Processing-Using-DRAM with Dynamic Bit-Precision, Adaptive Data Representation, and Flexible Arithmetic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SparsePIM: An Efficient HBM-Based PIM Architecture for Sparse Matrix-Vector Multiplications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Efficiency",
+   "chairs": [
+    "Xiaoyi Lu {Xiaoyi Lu Dblpchxfggayb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DALdex: A DPU-Accelerated Persistent Learned Index via Incremental Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Islands to Archipelago: Towards Collaborative and Adaptive Burst Buffer for HPC Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PIE: Enabling Fast and Scalable Incremental Evolving Graph Analytics on Persistent Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DEDUPKV: A Space-Efficient and High-Performance Key-Value Store via Fine-Grained Deduplication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimizing Compilation",
+   "chairs": [
+    "Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ConTraPh: Contrastive Learning for Parallelization and Performance Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "UJOpt: Heuristic Approach for Applying Unroll-and-Jam Optimization and Loop Order Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Loop Fusion in Matrix Multiplications with Sparse Dependence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ConCo: Optimizing Compilation of Concurrent Tensor Programs on Shared GPU",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Papers",
+   "chairs": [
+    "Xipeng Shen {Xipeng Shen Dblpdgxebhc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pushing the Limits of GPU Lossy Compression: A Hierarchical Delta Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Contraction Hierarchies Can Be Efficient and Scalable",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BMQSim: Overcoming Memory Constraints in Quantum Circuit Simulation with a High-Fidelity Compression Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DIV: An Index & Value compression method for SpMV on large matrices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DIMPLES: Distributed Influence Maximization for Pandemic pLanning on Exascale Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Light-FP: Analyze Floating-Point Error in a Highly Condensed Approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Analysis",
+   "chairs": [
+    "Jason Liu {Jason Liu Dblpahxgibjye}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "WisIO: Automated I/O Bottleneck Detection with Multi-Perspective Views for HPC Workflows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Server Consolidation through a balanced mix of Transformer-based and Conventional Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Taking GPU Programming Models to Task for Performance Portability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analyzing the Performance of Applications at Exascale",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Heterogeneity",
+   "chairs": [
+    "Abdullah Muzahid {Abdullah Muzahid Dblpefxhbbf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Understanding the Idiosyncrasies of Emerging BlueField DPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Node Multi-GPU Datalog",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SmartNIC-GPU-CPU Heterogeneous System for Large Machine Learning Model with Software-Hardware Codesign",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "D-Rex: Heterogeneity-Aware Reliability Framework and Adaptive Algorithms for Distributed Storage",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource Management",
+   "chairs": [
+    "Varun Shankar {Varun Shankar Dblpbcaxhfai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ORION: Optimizing OLAP Query Execution with Proactive Caching and Separate Operators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ORA: Job Runtime Prediction for High-Performance Computing Platforms Using the Online Retrieval-Augmented Language Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generating Microservice Graphs with Production Characteristics for Efficient Resource Scaling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HARNESS: Holistic Resource Management for Diversely Scaled Edge Cloud Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Code Optimization",
+   "chairs": [
+    "Jinsung Kim {Jinsung Kim Dblphexdecd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Leonid: Exploring Automated Kernel Fusion in Performance-Portable Programming Models for Scientific Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DeCOS: Data-Efficient Reinforcement Learning for Compiler Optimization Selection Ignited by LLM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pearl: Automatic Code Optimization Using Deep Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CIExplorer: Microarchitecture-Aware Exploration for Tightly Integrated Custom Instruction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Energy & Servers",
+   "chairs": [
+    "Ponnuswamy Sadayappan {P. Sadayappan Dblpsxpsadayappan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "EVeREST-C: An Effective and Versatile Runtime Energy Saving Tool for CPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EDAN: Towards Understanding Memory Parallelism and Latency Sensitivity in HPC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ROCKET: An RNS-based Photonic Accelerator for High-Precision and Energy-Efficient DNN Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Global Perspective on Supercomputer Power Provisioning: Case Studies from United States and Europe",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Potpourri",
+   "chairs": [
+    "Jinsung Kim {Jinsung Kim Dblphexdecd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PortFC: Designing High-performance Deadlock-free BCube Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Auto-Healer: Self-Healing Hardware for Perception Stage Faults in Autonomous Driving Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OpaQue: Program Output Obfuscation for Quantum Software Circuits in Quantum Clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "JBSA: A Bit-Serial Accelerator for Deep Neural Networks Using Superconducting SFQ Logic",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Algorithms",
+   "chairs": [
+    "Seung-Hwan Lim {Seung-Hwan Lim Dblpfhxbdbf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "YH-Light: Yielding Hierarchy-aware Partitioner for Large-scale Graph Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MG-αGCD: Accelerating Graph Community Detection on Multi-GPU Platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GraCFL: A Holistically Designed Vertex-Centric Graph System for CFL Reachability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OPMOS: Ordered Parallel Algorithm for Multi-Objective Shortest-Paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Multi-GPU Algorithm for Computing Maximal Independent Sets in Large Graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Systems",
+   "chairs": [
+    "Mike Ferdman {Mike Ferdman Dblpegxedhh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Cost-Effective Dueling Framework for Set-Associative Cache Indexing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DREAM: Device-Driven Efficient Access to Virtual Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Page Migration for Hardware Memory Disaggregation Across a Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MEMPLEX: A Memory System with Replication and Migration of Data for Multi-Chiplet NUMA Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Persistent Memory Objects on the Cheap",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpahxgibjye": "07/6819-4",
+  "Dblpaxgagrawal": "a/GAgrawal",
+  "Dblpbcaxhfai": "120/7508",
+  "Dblpbdjxidbi": "139/8318",
+  "Dblpbdxede": "13/434",
+  "Dblpbdxhjdd": "13/7933",
+  "Dblpbgjxfiga": "169/5860",
+  "Dblpbixbfa": "18/150",
+  "Dblpchxfggayb": "27/5660-1",
+  "Dblpdgxebhc": "36/4172",
+  "Dblpefxhbbf": "45/7115",
+  "Dblpegxedhh": "46/4377",
+  "Dblpfaxbcdf": "50/1235",
+  "Dblpfhxbdbf": "57/1315",
+  "Dblpgixbfef": "68/1545",
+  "Dblpgixiciyc": "68/828-2",
+  "Dblphexbchh": "74/1277",
+  "Dblphexdecd": "74/3423",
+  "Dblpsxpsadayappan": "s/PSadayappan"
+ }
+}

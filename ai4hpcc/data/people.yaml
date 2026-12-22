@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:chenxi-wang-dblpfcxdbcbyf, dblp: "52/3121-5"}
+  - {id: name:chunwei-xia-dblpbijxigbi, dblp: "189/8618"}
+  - {id: name:di-wang-dblpbixfebaybh, dblp: "18/5410-17"}
+  - {id: name:fang-lv-dblpjhxbagch, dblp: "97/10627"}
+  - {id: name:guangli-li-dblpafxhafc, dblp: "05/7052"}
+  - {id: name:hanning-lu-dblpdihxeiic, dblp: "387/4882"}
+  - {id: name:hongna-geng-dblpbjdxccjd, dblp: "193/2293"}
+  - {id: name:jiahao-chen-dblpbejxcggb, dblp: "149/2661"}
+  - {id: name:kai-zhang-dblpffxjfh, dblp: "55/957"}
+  - {id: name:lei-qiu-dblpjaxheahyh, dblp: "90/7407-7"}
+  - {id: name:leslie-kanthan-dblpcacxbjeb, dblp: "202/1941"}
+  - {id: name:lulin-wang-dblpcgjxdijj, dblp: "269/3899"}
+  - {id: name:mike-basios-dblpbcdxfcjd, dblp: "123/5293"}
+  - {id: name:ming-zhong-dblpjcxccjcybg, dblp: "92/2292-16"}
+  - {id: name:qiuchu-yu-dblpdfixbibf, dblp: "358/1815"}
+  - {id: name:ruiyuan-xu-dblpbedxiebj, dblp: "143/8419"}
+  - {id: name:shigang-li-dblpcexgbhiyc, dblp: "24/6178-2"}
+  - {id: name:shuhui-jia-dblpeebxiaeg, dblp: "441/8046"}
+  - {id: name:vardan-voskanyan-dblpddgxgdaf, dblp: "336/6305"}
+  - {id: name:xianbo-he-dblpcfgxhfeh, dblp: "256/7547"}
+  - {id: name:xiao-qin-dblpbjjxehae, dblp: "199/4704"}
+  - {id: name:xin-sun-dblpcaxdfdf, dblp: "20/3535"}
+  - {id: name:xueying-wang-dblpicxbaefyd, dblp: "82/1045-3"}
+  - {id: name:yassine-marzouki-dblpeebxihbi, dblp: "441/8718"}
+  - {id: name:yixian-chen-dblpbicxjbdd, dblp: "182/9133"}
+  - {id: name:zexin-jian-dblpdfbxfgca, dblp: "351/5620"}
+  - {id: name:zheng-wang-dblpwxzhengwangb, dblp: "w/ZhengWang1"}

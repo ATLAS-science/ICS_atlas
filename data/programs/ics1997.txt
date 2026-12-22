@@ -1,0 +1,49 @@
+# ICS 1997
+# source: https://dblp.org/ (conf/ics/1997)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Scalable Instruction-Level Parallelism Through Tree-Instructions | Jaime H. Moreno {Jaime H. Moreno Dblpebxdbgh}; Mayan Moudgill {Mayan Moudgill Dblpahxghbf}
+Increasing Memory Bandwidth with Wide Buses: Compiler, Hardware and Performance Trade-Offs | David López {David López Dblpafxcgjyb}; Mateo Valero {Mateo Valero Dblpvxmateovalero}; Josep Llosa {Josep Llosa Dblpjcxbgbb}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}
+Implementation of Collective I/O in the Intel Paragon Parallel File System: Initial Experiences | Rajesh Bordawekar {Rajesh Bordawekar Dblpcixgifb}
+Optimizing Collective I/O Performance on Parallel Computers: A Multisystem Study | Ying Chen {Ying Chen Dblpcbxffcbyb}; Jarek Nieplocha {Jarek Nieplocha Dblpfdxbibc}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Marianne Winslett {Marianne Winslett Dblpwxmariannewinslett}
+Performance Improvement through Overhead Analysis: A Case Study in Molecular Dynamics | Graham D. Riley {Graham D. Riley Dblpbdxfgjh}; J. Mark Bull {J. Mark Bull Dblpdaxeifa}; John R. Gurd {John R. Gurd Dblpecxdgdc}
+Generalized Cannon's Algorithm for Parallel Matrix Multiplication | Hyuk-Jae Lee {Hyuk-Jae Lee Dblpgfxbcfc}; James P. Robertson {James P. Robertson Dblpabxjjj}; José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+A Highly Accurate Fast Solver for Helmholtz Equations | Xian-He Sun {Xian-He Sun Dblpsxxhsun}; Yu Zhuang {Yu Zhuang Dblpegxdagc}
+Data Caches for Superscalar Processors | Toni Juan {Toni Juan Dblpeixdhae}; Juan J. Navarro {Juan J. Navarro Dblpgaxeec}; Olivier Temam {Olivier Temam Dblpdfxbbdj}
+Improving Data Cache Performance by Pre-Executing Instructions Under a Cache Miss | James Dundas {James Dundas Dblpdexege}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
+Eliminating Cache Conflict Misses through XOR-Based Placement Functions | Antonio González {Antonio González Dblpgxantoniogonzalezb}; Mateo Valero {Mateo Valero Dblpvxmateovalero}; Nigel P. Topham {Nigel P. Topham Dblpdixeaca}; Joan-Manuel Parcerisa {Joan-Manuel Parcerisa Dblpgixgffa}
+Performance Study on Optimal Processor Assignment in Parallel Relational Databases | Kevin H. Liu {Kevin H. Liu Dblpbfxfccc}
+Multiprocessor Scheduling with Client Resources to Improve the Response Time of WWW Applications | Daniel Andresen {Daniel Andresen Dblpaaxfdbi}; Tao Yang {Tao Yang Dblpghxbbcayj}
+pSNOW: A Tool to Evaluate Architectural Issues for NOW Environments | Mangesh Kasbekar {Mangesh Kasbekar Dblphhxfhjc}; Shailabh Nagar {Shailabh Nagar Dblpaexdehi}; Anand Sivasubramaniam {Anand Sivasubramaniam Dblphcxddfg}
+CP-PACS: A Massively Parallel Processor for Large Scale Scientific Calculations | Taisuke Boku {Taisuke Boku Dblpcgxbdcd}; Ken'ichi Itakura {Ken'ichi Itakura Dblpaaxdibd}; Hiroshi Nakamura {Hiroshi Nakamura Dblpjexffje}; Kisaburo Nakazawa {Kisaburo Nakazawa Dblphgxceif}
+A Methodology for Specifying Data Distribution Using Only Standard Object-Oriented Features | Naohito Sato {Naohito Sato Dblpcfxbdcg}; Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}; Jean-Marc Jézéquel {Jean-Marc Jézéquel Dblpjxjeanmarcjezequel}; Akinori Yonezawa {Akinori Yonezawa Dblpyxakinoriyonezawa}
+HPC++: Experiments with the Parallel Standard Template Library | Elizabeth Johnson {Elizabeth Johnson Dblpdgxfafj}; Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}
+Impact of Selection Functions on Routing Algorithm Performance in Multicomputer Networks | Wu-chang Feng {Wu-chang Feng Dblpeaxcidd}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}
+Performance Benefits of Virtual Channels and Adaptive Routing: An Application-Driven Study | Aniruddha S. Vaidya {Aniruddha S. Vaidya Dblpgixeega}; Anand Sivasubramaniam {Anand Sivasubramaniam Dblphcxddfg}; Chita R. Das {Chita R. Das Dblpdxchitardas}
+Distributed Shared Memory Systems with Improved Barrier Synchronization and Data Transfer | Nian-Feng Tzeng {Nian-Feng Tzeng Dblpicxeich}; Angkul Kongmunvattana {Angkul Kongmunvattana Dblpigxfagc}
+A Graph Based Approach to Barrier Synchronisation Minimisation | Elena Stöhr {Elena Stöhr Dblpgfxbhhc}; Michael F. P. O'Boyle {Michael F. P. O'Boyle Dblpahxfcb}
+The Importance of Synchronization Structure in Parallel Program Optimization | Arjan J. C. van Gemund {Arjan J. C. van Gemund Dblpibxdeag}
+Performance Evaluation of Message-Driven Parallel VLSI CAD Applications on General Purpose Multiprocessors | John G. Holm {John G. Holm Dblpjbxcegi}; John A. Chandy {John A. Chandy Dblpcxjohnachandy}; Steven Parkes {Steven Parkes Dblpcjxfbfe}; Sumit Roy {Sumit Roy Dblpfhxdbjbyd}; Venkatram Krishnaswamy {Venkatram Krishnaswamy Dblphcxdibc}; Gagan Hasteer {Gagan Hasteer Dblpfdxfeci}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
+Incorporating Application Dependent Information in an Automatic Code Generating Environment | Robert van Engelen {Robert van Engelen Dblpvxrobertavanengelen}; Ilja Heitlager {Ilja Heitlager Dblphfxdcbf}; Lex Wolters {Lex Wolters Dblpeixdcae}; Gerard Cats {Gerard Cats Dblpgdxfadb}
+Sparse Code Generation for Imperfectly Nested Loops with Dependences | Vladimir Kotlyar {Vladimir Kotlyar Dblpjcxegbe}; Keshav Pingali {Keshav Pingali Dblphbxfhdf}
+Speculative Execution via Address Prediction and Data Prefetching | José González {José González Dblpbcxbfaiyc}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
+Adaptive Data Prefetching Using Cache Information | Ando Ki {Ando Ki Dblpfaxeab}; Alan E. Knowles {Alan E. Knowles Dblpdexfeej}
+Performance considerations in software multicasts | Jörg Cordsen {Jörg Cordsen Dblpefxcaf}; Hans Werner Pohl {Hans Werner Pohl Dblpbhxgej}; Wolfgang Schröder-Preikschat {Wolfgang Schröder-Preikschat Dblpcgxgeii}
+Iteration Space Slicing and Its Application to Communication Optimization | William W. Pugh {William W. Pugh Dblppxwilliampugh}; Evan Rosser {Evan Rosser Dblpbjxbgec}
+Compiler and Run-Time Support for Semi-Structured Applications | Nikos Chrisochoides {Nikos Chrisochoides Dblpebxfccc}; Induprakas Kodukula {Induprakas Kodukula Dblpedxeid}; Keshav Pingali {Keshav Pingali Dblphbxfhdf}
+Conflict-Free Template Access in k-ary and Binomial Trees | Maria Cristina Pinotti {Maria Cristina Pinotti Dblppxmcpinotti}; Sajal K. Das {Sajal K. Das Dblpdxsajalkdas}; Falguni Sarkar {Falguni Sarkar Dblpihxdcch}
+Design and Performance of the Shasta Distributed Shared Memory Protocol | Daniel J. Scales {Daniel J. Scales Dblpfjxdhfc}; Kourosh Gharachorloo {Kourosh Gharachorloo Dblphjxdghe}
+An I/O Network Architecture of the Distributed Shared-Memory Massively Parallel Computer JUMP-1 | Hironori Nakajo {Hironori Nakajo Dblpjhxgicg}; Satoshi Ohtani {Satoshi Ohtani Dblphgxcjja}; Takashi Matsumoto {Takashi Matsumoto Dblpjdxedgjyc}; Masadi Kohata {Masadi Kohata Dblpbgxbif}; Kei Hiraki {Kei Hiraki Dblpaexefcc}; Yukio Kaneda {Yukio Kaneda Dblpgexfjgf}
+Symbolic Evaluation for Parallelizing Compilers | Thomas Fahringer {Thomas Fahringer Dblpdbxfeee}; Bernhard Scholz {Bernhard Scholz Dblpdfxcide}
+A Compiler Algorithm for Optimizing Locality in Loop Nests | Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; J. Ramanujam {J. Ramanujam Dblprxjramanujam}; Alok N. Choudhary {Alok N. Choudhary Dblpcxaloknchoudhary}
+Compile-Time Minimisation of Load Imbalance in Loop Nests | Rizos Sakellariou {Rizos Sakellariou Dblpeixc}; John R. Gurd {John R. Gurd Dblpecxdgdc}
+Implementation and Analysis of Path History in Dynamic Branch Prediction Schemes | Shlomo Reches {Shlomo Reches Dblpjhxdbfj}; Shlomo Weiss {Shlomo Weiss Dblpgbxefhh}
+A Victim Cache for Vector Registers | Roger Espasa {Roger Espasa Dblpdixgdgb}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
+Performance Analysis of Tree VLIW Architecture for Exploiting Branch ILP in Non-Numerical Code | Soo-Mook Moon {Soo-Mook Moon Dblpdhxehge}; Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}
+Non-Singular Data Transformations: Definition, Validity and Applications | Michael F. P. O'Boyle {Michael F. P. O'Boyle Dblpahxfcb}; Peter M. W. Knijnenburg {Peter M. W. Knijnenburg Dblpdgxeba}
+Cache Miss Equations: An Analytical Representation of Cache Misses | Somnath Ghosh {Somnath Ghosh Dblpibxfeae}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; Sharad Malik {Sharad Malik Dblphjxgjde}
+Adaptive Migratory Scheme for Distributed Shared Memory | Jai-Hoon Kim {Jai-Hoon Kim Dblpebxcife}; Nitin H. Vaidya {Nitin H. Vaidya Dblpvxnitinhvaidya}
+Developing Architecture Adaptive Algorithms Using Simulation with MISS-PVM for Performance Prediction | Dieter F. Kvasnicka {Dieter F. Kvasnicka Dblpdhxbdej}; Christoph W. Ueberhuber {Christoph W. Ueberhuber Dblpedxdcej}
+Optimizing Matrix Multiply Using PHiPAC: A Portable, High-Performance, ANSI C Coding Methodology | Jeff A. Bilmes {Jeff A. Bilmes Dblpbxjeffabilmes}; Krste Asanovic {Krste Asanovic Dblpaxkrsteasanovic}; Chee-Whye Chin {Chee-Whye Chin Dblpgexecaj}; James Demmel {James Demmel Dblpdxjdemmel}

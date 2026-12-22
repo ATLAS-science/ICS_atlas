@@ -1,0 +1,26 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: ics                        # short id, lower case; ids of papers start with it ("ics2025:004")
+short: "ICS"
+name: "ACM International Conference on Supercomputing"
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ZeboZebo702/ICS_atlas
+site: https://zebozebo702.github.io/ICS_atlas/
+intro: >-
+  Every circle is a person who wrote at least one paper at ICS, the ACM International Conference on
+  Supercomputing: the meeting on very fast computers, how to build them and how to write programs for them.
+  ICS began in 1987 in Athens and has met every year since then; ICS 2026 in Belfast was the 40th.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are authors who wrote alone at the conference.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not in yet: the sessions and session chairs of the years before 2013 and of 2014, 2016, 2018 and 2020, and
+  the tutorials and panels of most of these years. The workshops held with the conference are atlases of their own.
+talks_note: >-
+  The keynotes, invited talks, tutorials and panels are shown with a label and
+  counted apart from the papers; turn them off with the box “talks, panels and session chairs”.
+  The short texts of the poster sessions are counted as posters.

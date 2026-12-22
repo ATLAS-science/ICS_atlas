@@ -1,0 +1,466 @@
+{
+ "year": 2013,
+ "source": "https://ics-conference.org/archive/ics2013/program.php.html",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Compiler Optimization",
+     "authors": [
+      "J. Ramanujam {J. Ramanujam Dblprxjramanujam}",
+      "P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Fault-tolerance Techniques for HPC",
+     "authors": [
+      "Thomas Hérault {Thomas Hérault Dblphixdfdc}",
+      "Yves Robert {Yves Robert Dblprxyvesrobert}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "It's Elemental",
+     "authors": [
+      "Bryan Marker {Bryan Marker Dblpgaxcich}",
+      "Jack Poulson {Jack Poulson Dblpgfxbajfe}",
+      "Robert A. van de Geijn {Robert A. van de Geijn Dblpgxrobertavandegeijn}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "DLA on Multicore with Accelerators",
+     "authors": [
+      "Piotr Luszczek {Piotr Luszczek Dblpjaxebhf}",
+      "Aurelien Bouteiller {Aurélien Bouteiller Dblpjgxffej}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "PerfExpert and MACPO",
+     "authors": [
+      "James C. Browne {James C. Browne Dblpbdxbacc}",
+      "Leonardo Fialho {Leonardo Fialho Dblpdexgieh}",
+      "Ashay Rane {Ashay Rane Dblpgdxbadgh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "SnuCL",
+     "authors": [
+      "Jaejin Lee {Jaejin Lee Dblpdaxiia}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Advanced MPI",
+     "authors": [
+      "Pavan Balaji {Pavan Balaji Dblphaxcejb}",
+      "Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Charm++",
+     "authors": [
+      "Laxmikant V. Kale {Laxmikant V. Kalé Dblpkxlaxmikantvkale}",
+      "Jonathan Lifflander {Jonathan Lifflander Dblpgaxbahgb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote Address 1",
+   "chairs": [
+    "Samuel P. Midkiff {Samuel P. Midkiff Dblpjfxcedi}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Business Meets Supercomputing",
+     "authors": [
+      "Bob Blainey {Bob Blainey Dblpbxbobblainey}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "DSLs and Semantic Based Compilation",
+   "chairs": [
+    "Boyana Norris {Boyana Norris Dblpcgxcebi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Abstractions to separate concerns in semi-regular grids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A stencil compiler for short-vector SIMD architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting domain knowledge to optimize parallel computational mechanics codes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tools and Performance Debugging",
+   "chairs": [
+    "Sameer Shende {Sameer Shende Dblpfhxgedb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TEAPOT: a toolset for evaluating performance, power and image quality on mobile graphics systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scaling data race detection for partitioned global address space programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Elastic and scalable tracing and accurate replay of non-deterministic events",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A new approach for performance analysis of openMP programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory and Storage",
+   "chairs": [
+    "Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Conservative row activation to improve memory power efficiency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active disk meets flash: a case for intelligent SSDs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of a large-scale storage-class RRAM system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memorage: emerging persistent RAM based malleable main memory and storage architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote Address 2",
+   "chairs": [
+    "Mario Nemirovsky {Mario Nemirovsky Dblpjgxghgc}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Function, Latency, Bandwidth, Power: Towards A Better Computer",
+     "authors": [
+      "Steven L. Teig {Steven L. Teig Dblpgixfgga}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Communication and Heterogeneous Systems",
+   "chairs": [
+    "Costin Iancu {Costin Iancu Dblpjhxggc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving communication in PGAS environments: static and dynamic coalescing in UPC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bandwidth-optimal all-to-all exchanges in fat tree networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An automatic input-sensitive approach for heterogeneous task partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LibWater: heterogeneous distributed computing made easy",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture 1",
+   "chairs": [
+    "Valentin Puente {Valentin Puente Dblpcaxcafc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exploring hardware overprovisioning in power-constrained, high performance computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The power 775 architecture at scale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bubble coloring: avoiding routing- and protocol-induced deadlocks with minimal virtual channel requirement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating on-die interconnects for a 4 TB/s router",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms",
+   "chairs": [
+    "Sathish Vadhiyar {Sathish S. Vadhiyar Dblpvxsathishsvadhiyar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving numerical accuracy for non-negative matrix multiplication on GPUs using recursive algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward a scalable multi-GPU eigensolver via compute-intensive kernels and efficient communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High quality real-time image-to-mesh conversion for finite element simulations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture 2",
+   "chairs": [
+    "Gabriel Marin {Gabriel Marin Dblpfhxfeje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tuning the continual flow pipeline architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards more efficient execution: a decoupled access-execute approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantifying performance bottleneck cost through differential analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Irregular Algorithms",
+   "chairs": [
+    "Jim Dehnert {James C. Dehnert Dblpicxigg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient sparse matrix-vector multiplication on x86-based many-core processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expressing graph algorithms using generalized active messages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HykSort: a new variant of hypercube quicksort on distributed memory architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory",
+   "chairs": [
+    "Myoungsoo Jung {Myoungsoo Jung Dblpbbfxgchj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Diagnosis and optimization of application prefetching performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Address-aware fences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prefetching and cache management using task lifetimes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote Address 3",
+   "chairs": [
+    "Allen D. Malony {Allen D. Malony Dblpdfxehgb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Role Of Computer Designers In Reverse-Engineering The Brain",
+     "authors": [
+      "James E. Smith {James E. Smith Dblpbhxbjihyb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Runtime Techniques",
+   "chairs": [
+    "Eric Van Hensbergen {Eric Van Hensbergen Dblpjbxhch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "G-Charm: an adaptive runtime system for message-driven parallel applications on hybrid systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Holistic run-time parallelism management for time and energy efficiency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementing OmpSs support for regions of data in architectures with multiple address spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatically adapting programs for mixed-precision floating-point computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Order in the House",
+   "chairs": [
+    "Catalin Bogdan Ciobanu {Catalin Bogdan Ciobanu Dblpidxehae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CMP off-chip bandwidth scheduling guided by instruction criticality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Massively parallel loading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MIC-RO: enabling efficient remote offload on heterogeneous many integrated core (MIC) clusters with InfiniBand",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GPUs",
+   "chairs": [
+    "Rudolf Eigenmann {Rudolf Eigenmann Dblpexrudolfeigenmann}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient scheduling of recursive control flow on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SemCache: semantics-aware caching for efficient GPU offloading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting uniform vector instructions for GPGPU performance, energy efficiency, and opportunistic reliability enhancement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scaling large-data computations on multi-GPU accelerators",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbbfxgchj": "115/6279",
+  "Dblpbdxbacc": "13/1022",
+  "Dblpbgxdigj": "16/3869",
+  "Dblpbhxbjihyb": "17/1987-1",
+  "Dblpbxbobblainey": "b/BobBlainey",
+  "Dblpcaxcafc": "20/2052",
+  "Dblpcgxcebi": "26/2418",
+  "Dblpdaxiia": "30/880",
+  "Dblpdexgieh": "34/6847",
+  "Dblpdfxehgb": "35/4761",
+  "Dblpexrudolfeigenmann": "e/RudolfEigenmann",
+  "Dblpfhxfeje": "57/5494",
+  "Dblpfhxgedb": "57/6431",
+  "Dblpgaxbahgb": "60/10761",
+  "Dblpgaxcich": "60/2827",
+  "Dblpgdxbadgh": "63/10367",
+  "Dblpgfxbajfe": "65/10954",
+  "Dblpgixfgga": "68/5660",
+  "Dblpgxrobertavandegeijn": "g/RobertAvandeGeijn",
+  "Dblphaxcejb": "70/2491",
+  "Dblphixdfdc": "78/3532",
+  "Dblpicxigg": "82/866",
+  "Dblpidxehae": "83/4704",
+  "Dblpjaxebhf": "90/4175",
+  "Dblpjbxhch": "91/727",
+  "Dblpjfxcedi": "95/2438",
+  "Dblpjgxffej": "96/5549",
+  "Dblpjgxghgc": "96/6762",
+  "Dblpjhxggc": "97/662",
+  "Dblpkxlaxmikantvkale": "k/LaxmikantVKale",
+  "Dblprxjramanujam": "r/JRamanujam",
+  "Dblprxyvesrobert": "r/YvesRobert",
+  "Dblpsxpsadayappan": "s/PSadayappan",
+  "Dblpvxsathishsvadhiyar": "v/SathishSVadhiyar"
+ }
+}

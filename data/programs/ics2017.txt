@@ -1,0 +1,47 @@
+# ICS 2017
+# source: https://dblp.org/ (conf/ics/2017)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://wordpress.cels.anl.gov/ics2017/program-details/ (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 28 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | 
+@keynote Intel Nervana: Leading the Evolution of Enterprise AI | Amir Khosrowshahi {Amir Khosrowshahi Dblpbiaxffig}
+@session Automata and Tree Mining Optimization | V. Krishna Nandivada {V. Krishna Nandivada Dblpcaxddbf}
+Demystifying automata processing: GPUs, FPGAs or Micron's AP? | Marziyeh Nourian {Marziyeh Nourian Dblpbidxehdh}; Xiang Wang {Xiang Wang Dblpdbxcige}; Xiaodong Yu {Xiaodong Yu Dblpjhxeeadyb}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}; Michela Becchi {Michela Becchi Dblpgfxjid}
+Enabling scalability-sensitive speculative parallelization for FSM computations | Junqiao Qiu {Junqiao Qiu Dblpbifxacdh}; Zhijia Zhao {Zhijia Zhao Dblpeaxghdc}; Bo Wu {Bo Wu Dblpehxgfdeyc}; Abhinav Vishnu {Abhinav Vishnu Dblpjcxcfib}; Shuaiwen Leon Song {Shuaiwen Leon Song Dblpcdxhfbc}
+SPIRIT: a framework for creating distributed recursive tree applications | Nikhil Hegde {Nikhil Hegde Dblpbhexeigg}; Jianqiao Liu {Jianqiao Liu Dblpbgdxdbfd}; Milind Kulkarni {Milind Kulkarni Dblpehxbaad}
+Frequent subtree mining on the automata processor: challenges and opportunities | Elaheh Sadredini {Elaheh Sadredini Dblpbiaxhjbh}; Reza Rahimi {Reza Rahimi Dblpbedxhfci}; Ke Wang {Ke Wang Dblpbibxcgbdybb}; Kevin Skadron {Kevin Skadron Dblpsxkevinskadron}
+@session GPUs, Part 1 | Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}
+Novel HPC techniques to batch execution of many variable size BLAS computations on GPUs | Ahmad Abdelfattah {Ahmad Abdelfattah Dblpbcfxigii}; Azzam Haidar {Azzam Haidar Dblpgcxbabab}; Stanimire Tomov {Stanimire Tomov Dblpacxfgae}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Packet coalescing exploiting data redundancy in GPGPU architectures | Kyung Hoon Kim {Kyung Hoon Kim Dblpbecxjigj}; Rahul Boyapati {Rahul Boyapati Dblpadxiifh}; Jiayi Huang {Jiayi Huang Dblpbiaxejhgyb}; Yuho Jin {Yuho Jin Dblpccxgj}; Ki Hwan Yum {Ki Hwan Yum Dblphcxcaji}; Eun Jung Kim {Eun Jung Kim Dblpihxfaiayb}
+Dynamic scheduling for efficient hierarchical sparse matrix operations on the GPU | Andreas Derler {Andreas Derler Dblpbgexibeg}; Rhaleb Zayer {Rhaleb Zayer Dblpjgxecai}; Hans-Peter Seidel {Hans-Peter Seidel Dblpsxhanspeterseidel}; Markus Steinberger {Markus Steinberger Dblpijxjdjf}
+@session Compilation Techniques | Kyle C. Hale {Kyle C. Hale Dblpbdixjeed}
+Compile-time optimized and statically scheduled N-D convnet primitives for multi-core and many-core (Xeon Phi) CPUs | Aleksandar Zlateski {Aleksandar Zlateski Dblpbgdxcbaa}; H. Sebastian Seung {H. Sebastian Seung Dblpadxeiid}
+HPAT: high performance analytics with scripting ease-of-use | Ehsan Totoni {Ehsan Totoni Dblpdbxjaib}; Todd A. Anderson {Todd A. Anderson Dblpjaxejbgyb}; Tatiana Shpeisman {Tatiana Shpeisman Dblpibxgfcb}
+On improving performance of sparse matrix-matrix multiplication on GPUs | Rakshith Kunchum {Rakshith Kunchum Dblpbjixihjb}; Ankur Chaudhry {Ankur Chaudhry Dblpcabxbdjj}; Aravind Sukumaran-Rajam {Aravind Sukumaran-Rajam Dblpbdcxgjgf}; Qingpeng Niu {Qingpeng Niu Dblpbbixfdgb}; Israt Nisa {Israt Nisa Dblpbjixihdi}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+Optimizing recursive task parallel programs | Suyash Gupta {Suyash Gupta Dblpbdgxfggc}; Rahul Shrivastava {Rahul Shrivastava Dblpdixgfje}; V. Krishna Nandivada {V. Krishna Nandivada Dblpcaxddbf}
+@session Keynote | 
+@keynote Architecture and Optimization on Baidu's AI Computing Platform | Long Wang {Long Wang Dblpgixeefj}
+@session GPUs, Part 2 | Woongki Baek {Woongki Baek Dblpdhxgibb}
+Fast segmented sort on GPUs | Kaixi Hou {Kaixi Hou Dblpbbxbadba}; Weifeng Liu {Weifeng Liu Dblpcdxbbbcyc}; Hao Wang {Hao Wang Dblpwxhaowangyc}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}
+Globally homogeneous, locally adaptive sparse matrix-vector multiplication on the GPU | Markus Steinberger {Markus Steinberger Dblpijxjdjf}; Rhaleb Zayer {Rhaleb Zayer Dblpjgxecai}; Hans-Peter Seidel {Hans-Peter Seidel Dblpsxhanspeterseidel}
+Simplification and runtime resolution of data dependence constraints for loop transformations | Diogo Nunes Sampaio {Diogo Nunes Sampaio Dblpaexbafcd}; Louis-Noël Pouchet {Louis-Noël Pouchet Dblpebxfbcj}; Fabrice Rastello {Fabrice Rastello Dblphgxiei}
+A performance analysis framework for exploiting GPU microarchitectural capability | Keren Zhou {Keren Zhou Dblpbgdxbhibyb}; Guangming Tan {Guangming Tan Dblpiaxcchc}; Xiuxia Zhang {Xiuxia Zhang Dblpbcaxhdbg}; Chaowei Wang {Chaowei Wang Dblphdxigaf}; Ninghui Sun {Ninghui Sun Dblpcdxgdce}
+@session Application Load Imbalance, Task and Data Mapping | Lei Liu
+GraphGrind: addressing load imbalance of graph partitioning | Jiawen Sun {Jiawen Sun Dblpbhgxfaab}; Hans Vandierendonck {Hans Vandierendonck Dblpdexbdfa}; Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}
+Automatic topology mapping of diverse large-scale parallel applications | Juan J. Galvez {Juan J. Galvez Dblpcabxbegi}; Nikhil Jain {Nikhil Jain Dblpeexccid}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+Design and implementation of bandwidth-aware memory placement and migration policies for heterogeneous memory systems | Seongdae Yu {Seongdae Yu Dblpcabxbedb}; Seongbeom Park {Seongbeom Park Dblpcabxbegf}; Woongki Baek {Woongki Baek Dblpdhxgibb}
+@session Hardware Design | Michela Becchi {Michela Becchi Dblpgfxjid}
+Carpool: a bufferless on-chip network supporting adaptive multicast and hotspot alleviation | Xi-Yue Xiang {Xi-Yue Xiang Dblpbdaxhgfb}; Wentao Shi {Wentao Shi Dblpbcaxgjbg}; Saugata Ghose {Saugata Ghose Dblpjexhdfh}; Lu Peng {Lu Peng Dblpbgxgbjjyb}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}; Nian-Feng Tzeng {Nian-Feng Tzeng Dblpicxeich}
+Way-combining directory: an adaptive and scalable low-cost coherence directory | J. Rubén Titos Gil {J. Rubén Titos Gil Dblpfjxcjfj}; Antonio Flores {Antonio Flores Dblpjbxgafj}; Ricardo Fernández-Pascual {Ricardo Fernández-Pascual Dblphdxghhj}; Alberto Ros {Alberto Ros Dblpicxdffg}; Manuel E. Acacio {Manuel E. Acacio Dblpbfxfjaf}
+@session Runtimes and algorithms for parallel-application performance and reliability support | Markus Steinberger {Markus Steinberger Dblpijxjdjf}
+Iteration-fusing conjugate gradient | Sicong Zhuang {Sicong Zhuang Dblpcabxbefe}; Marc Casas {Marc Casas Dblpgixgdfc}
+Supporting automatic recovery in offloaded distributed programming models through MPI-3 techniques | Antonio J. Peña {Antonio J. Peña Dblpjbxicdj}; Vicenç Beltran {Vicenç Beltran Dblpaixcbfi}; Carsten Clauss {Carsten Clauss Dblpihxddbg}; Thomas Moschny {Thomas Moschny Dblpfaxchi}
+HiPA: history-based piecewise approximation for functions | Aurangzeb {Aurangzeb Dblpfbxjhcg}; Rudolf Eigenmann {Rudolf Eigenmann Dblpexrudolfeigenmann}
+@session Data Aggregation and Hardware/Software Co-design Approaches | Manuel E. Acacio {Manuel E. Acacio Dblpbfxfjaf}
+Efficient SIMD and MIMD parallelization of hash-based aggregation by conflict mitigation | Peng Jiang {Peng Jiang Dblpjcxbbaeye}; Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}
+Revisiting phased transactional memory | Joao P. L. de Carvalho {Joao P. L. de Carvalho Dblpbccxjjig}; Guido Araujo {Guido Araujo Dblpaxguidoaraujo}; Alexandro Baldassin {Alexandro Baldassin Dblpccxdfef}
+Hardware/software cooperative caching for hybrid DRAM/NVM memory architectures | Haikun Liu {Haikun Liu Dblpedxiej}; Yujie Chen {Yujie Chen Dblphexdcha}; Xiaofei Liao {Xiaofei Liao Dblpfgxeeac}; Hai Jin {Hai Jin Dblpjixebfg}; Bingsheng He {Bingsheng He Dblphxbingshenghe}; Long Zheng {Long Zheng Dblpgixgcheyd}; Rentong Guo {Rentong Guo Dblpbgcxaijb}
+SSDUP: a traffic-aware ssd burst buffer for HPC systems | Xuanhua Shi {Xuanhua Shi Dblpifxfdbh}; Ming Li {Ming Li Dblpbibxcicb}; Wei Liu {Wei Liu Dblpejxdcidye}; Hai Jin {Hai Jin Dblpjixebfg}; Chen Yu {Chen Yu Dblpjixeidjyd}; Yong Chen {Yong Chen Dblpghxgdfbyb}
+libPRISM: an intelligent adaptation of prefetch and SMT levels | Cristobal Ortega {Cristobal Ortega Dblpbfhxidfi}; Miquel Moretó {Miquel Moretó Dblpiaxbjae}; Marc Casas {Marc Casas Dblpgixgdfc}; Ramon Bertran {Ramon Bertran Dblpfixibgf}; Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}; Alexandre E. Eichenberger {Alexandre E. Eichenberger Dblpexalexandreeeichenberger}; Pradip Bose {Pradip Bose Dblpcbxegbc}
