@@ -1,0 +1,346 @@
+{
+ "year": 2010,
+ "source": "https://web.archive.org/web/2021/http://pcsostres.ac.upc.edu/ics-conference/archive/ics10/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "The Speedup-Test: a rigorous statistical protocol for declaring program speedups with high confidence",
+     "authors": [
+      "Sid Touati {Sid Touati Dblpabxbjfa}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Architecture Specific Optimizations for modern CPU and GPU",
+     "authors": [
+      "Victor W. Lee {Victor W. Lee Dblpfdxbic}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Monolithic Supercomputing; what it is, why it's important and how to design for it",
+     "authors": [
+      "Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}",
+      "Dennis Allison {Dennis Allison Dblpchgxcdge}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Designing High-End Computing Systems with InfiniBand and High-speed Ethernet",
+     "authors": [
+      "Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}",
+      "Pavan Balaji {Pavan Balaji Dblphaxcejb}",
+      "Sayantan Sur {Sayantan Sur Dblpebxfjb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Avi Mendelson {Avi Mendelson Dblpabxbdjh}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Exascale Science: The next frontier in High Performance Computing",
+     "authors": [
+      "Stephen S. Pawlowski {Stephen S. Pawlowski Dblpbjxibgf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "MPI",
+   "chairs": [
+    "Yunquan Zhang {Yunquan Zhang Dblpbhxggga}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Overlapping communication and computation by using a hybrid MPI/SMPSs approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantifying performance benefits of overlap using MPI-2 in a seismic modeling application",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal bucket algorithms for large MPI collectives on torus interconnects",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cache & Transaction Memory",
+   "chairs": [
+    "Hironori Kasahara {Hironori Kasahara Dblphbxicf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The auction: optimizing banks usage in Non-Uniform Cache Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache oblivious parallelograms in iterative stencil computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Making nested parallel transactions practical using lightweight hardware support",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications (1)",
+   "chairs": [
+    "Takeshi Iwashita {Takeshi Iwashita Dblpicxfdjc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast and accurate NCBI BLASTP: acceleration with multiphase FPGA-based prefiltering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ParaLearn: a massively parallel, scalable system for learning interaction networks on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-throughput Bayesian network learning using heterogeneous multicore computers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of parallel H.264 decoding strategies for the Cell Broadband Engine",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Taisuke Boku {Taisuke Boku Dblpcgxbdcd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Throughput Computing",
+     "authors": [
+      "William J. Dally {William J. Dally Dblpdxwjdally}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "GPGPU & Accelerators (1)",
+   "chairs": [
+    "Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Streamlining GPU applications on the fly: thread divergence elimination through runtime thread-data remapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An experimental approach to performance measurement of heterogeneous parallel applications using CUDA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler and runtime support for enabling generalized reduction computations on heterogeneous parallel configurations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture",
+   "chairs": [
+    "Koji Inoue {Koji Inoue Dblpgcxifc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Decomposable and responsive power models for multicore processors using performance counters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enigma: architectural and operating system support for reducing the impact of address translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Timing local streams: improving timeliness in data prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SAMS multi-layout memory: providing multiple views of data to boost SIMD performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "System & IO Issues",
+   "chairs": [
+    "Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An approach to resource-aware co-scheduling for CMPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A query language for understanding component interactions in production systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive multi-level cache allocation in distributed storage architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "InterferenceRemoval: removing interference of disk access for MPI programs through data replication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 3",
+   "chairs": [
+    "Hiroshi Nakashima {Hiroshi Nakashima Dblpjexgfdf}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Next-Generation Supercomputer Project and a Plan for the Advanced Institute for Computational Science",
+     "authors": [
+      "Kimihiko Hirao {Kimihiko Hirao Dblpddxddhc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Applications (2)",
+   "chairs": [
+    "Osamu Tatebe {Osamu Tatebe Dblpfbxdiac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Indemics: an interactive data intensive framework for high performance epidemic simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustering performance data efficiently at massive scales",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speeding up Nek5000 with autotuning and specialization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilers",
+   "chairs": [
+    "Hiroshi Nakamura {Hiroshi Nakamura Dblpjexffje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Handling task dependencies under strided and aliased references",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How to unleash array optimizations on code using recursive data structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A compiler-automated array compression scheme for optimizing memory intensive programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Static reuse distances for locality-based optimizations in MATLAB",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GPGPU & Accelerators (2)",
+   "chairs": [
+    "Daisuke Takahashi {Daisuke Takahashi Dblpiixccgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An empirically tuned 2D and 3D FFT library on CUDA GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large-scale FFT on GPU clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA accelerating double/quad-double high precision floating-point applications for ExaScale computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Small-ruleset regular expression matching on GPGPUs: quantitative performance analysis and optimization",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxbdjh": "01/1397",
+  "Dblpabxbjfa": "01/1950",
+  "Dblpbhxggga": "17/6660",
+  "Dblpbjxibgf": "19/8165",
+  "Dblpcgxbdcd": "26/1323",
+  "Dblpchgxcdge": "276/2364",
+  "Dblpddxddhc": "33/3372",
+  "Dblpdxwjdally": "d/WJDally",
+  "Dblpebxfjb": "41/591",
+  "Dblpfbxdiac": "51/3802",
+  "Dblpfdxbic": "53/182",
+  "Dblpfxmichaeljflynn": "f/MichaelJFlynn",
+  "Dblpgcxgidf": "62/6835",
+  "Dblpgcxifc": "62/852",
+  "Dblphaxcejb": "70/2491",
+  "Dblphbxicf": "71/825",
+  "Dblpicxfdjc": "82/5392",
+  "Dblpiixccgg": "88/2266",
+  "Dblpjexffje": "94/5594",
+  "Dblpjexgfdf": "94/6535",
+  "Dblpjhxgcbh": "97/6217",
+  "Dblppxdhabaleswarkpanda": "p/DhabaleswarKPanda"
+ }
+}

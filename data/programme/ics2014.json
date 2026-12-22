@@ -1,0 +1,299 @@
+{
+ "year": 2014,
+ "source": "https://web.archive.org/web/201407/http://www.lrr.in.tum.de/~gerndt/ICS2014/program/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "PGAS and Hybrid MPI+PGAS Programming Models on Modern HPC Clusters",
+     "authors": [
+      "Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}",
+      "Jithin Jose {Jithin Jose Dblpecxbadde}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "HPC for the Human Brain Project",
+     "authors": [
+      "Thomas Lippert {Thomas Lippert Dblpbdxfbfj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Programming Models",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LAWS: locality-aware work-stealing for multi-socket multi-core architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effective automatic computation placement and dataallocation for parallelization of regular programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the conditions for efficient interoperability with threads: an experience with PGAS languages using cray communication domains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HOMR: a hybrid approach to exploit maximum overlapping in MapReduce over high performance interconnects",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DTail: a flexible approach to DRAM refresh management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Last-level cache deduplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Block value based insertion policy for high performance last-level caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-stage coordinated prefetching for present-day processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications and Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluation of methods to integrate analysis into a large-scale shock shock physics code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Input-adaptive parallel sparse fast fourier transform for stream processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Thread-cooperative, bit-parallel computation of levenshtein distance on GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load balancing n-body simulations with highly non-uniform density",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "21st century computer architecture keynote at 2014 international conference on supercomputing (ICS)",
+     "authors": [
+      "Mark D. Hill {Mark D. Hill Dblphxmarkdhill}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "High-Performance Computing in Horizon 2020",
+     "authors": [
+      "Panagiotis Tsarchopoulos"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "MPI",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MT-MPI: multithreaded MPI for many-core environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementing a classic: zero-copy all-to-all communication with mpi datatypes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Value influence analysis for message passing applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable performance analysis of exascale MPI programs through signature-based clustering algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "I/O and NVRAM",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Revealing applications' access pattern in collective I/O for cache management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supporting storage configuration for I/O intensive workflows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding the impact of threshold voltage on MLC flash memory performance and reliability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DWC: dynamic write consolidation for phase change memory systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Modeling and Optimization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Palm: easing the burden of analytical performance modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An end-to-end analysis of file system features on sparse virtual disks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving performance by matching imbalanced workloads with heterogeneous platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Long-term resource fairness: towards economic fairness on pay-as-you-use computing systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Future of Supercomputing",
+     "authors": [
+      "Marc Snir {Marc Snir Dblpeaxdaeh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Accelerators",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Acceleration of derivative calculations with application to radial basis function: finite-differences on the intel mic architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An efficient two-dimensional blocking strategy for sparse matrix-vector multiplication on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A programming system for xeon phis with runtime SIMD parallelization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unified on-chip memory allocation for SIMT architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Interconnect and Microarchitecture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Galaxy: a high-performance energy-efficient multi-chip architecture using photonic interconnects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A performance perspective on energy efficient HPC links",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verifying micro-architecture simulators using event traces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multi- and Many-core Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scaling up matrix computations on shared-memory manycore systems with 1000 CPU cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collective memory transfers for multi-core chips",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable analysis of multicore data reuse and sharing",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbdxfbfj": "13/5159",
+  "Dblpeaxdaeh": "40/3047",
+  "Dblpecxbadde": "42/10334",
+  "Dblphxmarkdhill": "h/MarkDHill",
+  "Dblppxdhabaleswarkpanda": "p/DhabaleswarKPanda"
+ }
+}

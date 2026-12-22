@@ -3,50 +3,63 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
 # checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
-# programme: https://lists.mcs.anl.gov/pipermail/hpc-announce/2020-May/006987.html (read 2026-12-21)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 1 talks only in the programme, 42 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
-Post-moore server architecture | Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}
-Optimizing supercompilers for supercomputers | Michael Wolfe {Michael Wolfe Dblpacxbce}
+# programme: https://web.archive.org/web/2021/https://ics2020.bsc.es/program (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 42 papers of the proceedings placed in their sessions, 4 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Tutorials | 
+@talk MUSA Tutorial: A Tool for Design-Space Exploration of Large-Scale HPC Machines | Adrià Armejach {Adrià Armejach Dblpgixhieg}; Miquel Moretó {Miquel Moretó Dblpiaxbjae}; Marc Casas {Marc Casas Dblpgixgdfc}
+@talk Xilinx Tutorial: Developing HPC accelerators using Xilinx FPGAs | Cathal McCabe {Cathal McCabe Dblpdgcxdjfg}
+@session Algorithms/Applications keynote | Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}
+@keynote Computing, Data and COVID-19 | Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
+@session Algorithms I | Carla Osthoff {Carla Osthoff Dblphgxgeed}
 A scalable framework for solving fractional diffusion equations | Max Carlson {Max Carlson Dblpcdbxdhgf}; Robert M. Kirby {Robert M. Kirby Dblpkxrobertmkirby}; Hari Sundar {Hari Sundar Dblpabxjjf}
 CFDNet: a deep learning-based accelerator for fluid simulations | Octavi Obiols-Sales {Octavi Obiols-Sales Dblpcgexjgag}; Abhinav Vishnu {Abhinav Vishnu Dblpjcxcfib}; Nicholas Malaya {Nicholas Malaya Dblpbdexfbea}; Aparna Chandramowlishwaran {Aparna Chandramowlishwaran Dblpecxfjja}
 Fast distributed bandits for online recommendation systems | Kanak Mahadik {Kanak Mahadik Dblpcexbaeeb}; Qingyun Wu {Qingyun Wu Dblpbidxafhj}; Shuai Li {Shuai Li Dblpfhxccibybb}; Amit Sabne {Amit Sabne Dblpdcxjcjb}
 Wavefront parallelization of recurrent neural networks on multi-core architectures | Robin Kumar Sharma {Robin Kumar Sharma Dblpchexafad}; Marc Casas {Marc Casas Dblpgixgdfc}
 NV-group: link-efficient reduction for distributed deep learning on modern dense GPU systems | Ching-Hsiang Chu {Ching-Hsiang Chu Dblpgaxjeih}; Pouya Kousha {Pouya Kousha Dblpcchxibid}; Ammar Ahmad Awan {Ammar Ahmad Awan Dblphfxbbbja}; Kawthar Shafie Khorassani {Kawthar Shafie Khorassani Dblpcfexhgih}; Hari Subramoni {Hari Subramoni Dblpgfxbjfi}; Dhabaleswar K. D. K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
 TensorSVM: accelerating kernel machines with tensor engine | Shaoshuai Zhang {Shaoshuai Zhang Dblpcbfxhfgb}; Ruchi Shah {Ruchi Shah Dblpcfjxgaha}; Panruo Wu {Panruo Wu Dblpbcbxbjej}
+@session Algorithms II | Manuel Prieto-Matias {Manuel Prieto Dblppxmanuelprietomatias}
 A coordinate-oblivious index for high-dimensional distance similarity searches on the GPU | Brian Donnelly {Brian Donnelly Dblpchexagbg}; Michael Gowanlock {Michael Gowanlock Dblpjjxbbcgf}
 V-Combiner: speeding-up iterative graph processing on a shared-memory platform with vertex merging | Azin Heidarshenas {Azin Heidarshenas Dblpcfcxegba}; Serif Yesil {Serif Yesil Dblpbhaxabci}; Dimitrios Skarlatos {Dimitrios Skarlatos Dblpbjbxhhjdyc}; Sasa Misailovic {Sasa Misailovic Dblpaaxehde}; Adam Morrison {Adam Morrison Dblpeaxjee}; Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}
 Efficient parallel algorithms for betweenness- and closeness-centrality in dynamic graphs | Kshitij Shukla {Kshitij Shukla Dblpchexagbf}; Sai Charan Regunta {Sai Charan Regunta Dblpcegxafgd}; Sai Harsh Tondomker {Sai Harsh Tondomker Dblpcegxafec}; Kishore Kothapalli {Kishore Kothapalli Dblpiexcgii}
 Parallelizing pruned landmark labeling: dealing with dependencies in graph algorithms | Ruoming Jin {Ruoming Jin Dblphcxeggc}; Zhen Peng {Zhen Peng Dblpfixgbjh}; Wendell Wu {Wendell Wu Dblpcedxhagj}; Feodor F. Dragan {Feodor F. Dragan Dblpdxffdragan}; Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}; Bin Ren {Bin Ren Dblpacxgifeyc}
 cuRipples: influence maximization on multi-GPU systems | Marco Minutoli {Marco Minutoli Dblpbgfxeegh}; Maurizio Drocco {Maurizio Drocco Dblphdxicgd}; Mahantesh Halappanavar {Mahantesh Halappanavar Dblpebxdebd}; Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe}; Ananth Kalyanaraman {Ananth Kalyanaraman Dblpkxanantharamankalyanaraman}
 Graptor: efficient pull and push style vectorized graph processing | Hans Vandierendonck {Hans Vandierendonck Dblpdexbdfa}
+@session Architecture keynote | Rosa M. Badia {Rosa M. Badia Dblpiixjcj}
+@keynote Post-moore server architecture | Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}
+@session Architecture I | Greg Byrd {Greg Byrd Dblpgbxbafae}
 SB-Fetch: synchronization aware hardware prefetching for chip multiprocessors | Laith M. AlBarakat {Laith M. AlBarakat Dblpccixdefh}; Paul V. Gratz {Paul V. Gratz Dblpbixeadi}; Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}
 RICH: implementing reductions in the cache hierarchy | Vladimir Dimic {Vladimir Dimic Dblpcaexffgd}; Miquel Moretó {Miquel Moretó Dblpiaxbjae}; Marc Casas {Marc Casas Dblpgixgdfc}; Jan Ciesko {Jan Ciesko Dblpbddxdhdf}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
 AMOEBA: a coarse grained reconfigurable architecture for dynamic GPU scaling | Xianwei Cheng {Xianwei Cheng Dblpccbxcihg}; Hui Zhao {Hui Zhao Dblpdjxgbfdybd}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Beilei Jiang {Beilei Jiang Dblpcfbxdccc}; Gayatri Mehta {Gayatri Mehta Dblpfhxebab}
 Snug: architectural support for relaxed concurrent priority queueing in chip multiprocessors | Azin Heidarshenas {Azin Heidarshenas Dblpcfcxegba}; Tanmay Gangwani {Tanmay Gangwani Dblpbhhxigbb}; Serif Yesil {Serif Yesil Dblpbhaxabci}; Adam Morrison {Adam Morrison Dblpeaxjee}; Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}
 Sparse-TPU: adapting systolic arrays for sparse matrices | Xin He {Xin He Dblpgjxbhjiybb}; Subhankar Pal {Subhankar Pal Dblpcaexedda}; Aporva Amarnath {Aporva Amarnath Dblpcaexedjg}; Siying Feng {Siying Feng Dblpcaexedah}; Dong-Hyeon Park {Dong-Hyeon Park Dblpcagxeacb}; Austin Rovinski {Austin Rovinski Dblpbfjxaahg}; Haojie Ye {Haojie Ye Dblpchexagbb}; Kuan-Yu Chen {Kuan-Yu Chen Dblpdfxgdbdyb}; Ronald G. Dreslinski {Ronald G. Dreslinski Dblpidxbgbd}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
+@session Architecture II | Philippe Navaux {Philippe Olivier Alexandre Navaux Dblphexbcgc}
 Bundlefly: a low-diameter topology for multicore fiber | Fei Lei {Fei Lei Dblpbibxahci}; Dezun Dong {Dezun Dong Dblpagxbfbb}; Xiangke Liao {Xiangke Liao Dblpccxfgc}; José Duato {José Duato Dblphgxchgg}
 Global link arrangement for practical Dragonfly | Zaid Salamah A. Alzaid {Zaid Salamah A. Alzaid Dblpchexagag}; Saptarshi Bhowmik {Saptarshi Bhowmik Dblpcfcxefij}; Xin Yuan {Xin Yuan Dblphixhbdyb}; Michael Lang {Michael Lang Dblpaaxbghj}
 Fuzzy fairness controller for NVMe SSDs | Shivani Tripathy {Shivani Tripathy Dblpccjxdaei}; Debiprasanna Sahoo {Debiprasanna Sahoo Dblpbhhxfhjb}; Manoranjan Satpathy {Manoranjan Satpathy Dblpbexeghh}; Madhu Mutyam {Madhu Mutyam Dblpmxmadhumutyam}
 Leveraging intra-page update diversity for mitigating write amplification in SSDs | Imran Fareed {Imran Fareed Dblpchexafjf}; Mincheol Kang {Mincheol Kang Dblpeixfj}; Wonyoung Lee {Wonyoung Lee Dblpdjxjadjyb}; Soontae Kim {Soontae Kim Dblpkxsoontaekim}
 CSB-RNN: a faster-than-realtime RNN acceleration framework with compressed structured blocks | Runbin Shi {Runbin Shi Dblpbhaxafhh}; Peiyan Dong {Peiyan Dong Dblpcfexbdcj}; Tong Geng {Tong Geng Dblpbiixffdb}; Yuhao Ding {Yuhao Ding Dblpcbixcidh}; Xiaolong Ma {Xiaolong Ma Dblpehxfhbe}; Hayden Kwok-Hay So {Hayden Kwok-Hay So Dblpjfxefhf}; Martin C. Herbordt {Martin C. Herbordt Dblpihxdce}; Ang Li {Ang Li Dblpddxciafyg}; Yanzhi Wang {Yanzhi Wang Dblpefxhhdhyb}
 BurstZ: a bandwidth-efficient scientific computing accelerator platform for large-scale data | Gongjin Sun {Gongjin Sun Dblpceixejhc}; Seongyoung Kang {Seongyoung Kang Dblpchbxghce}; Sang-Woo Jun {Sang-Woo Jun Dblpbcexhcab}
+@session Performance | Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe}
 Tools for top-down performance analysis of GPU-accelerated applications | Keren Zhou {Keren Zhou Dblpbgdxbhibyb}; Mark W. Krentel {Mark W. Krentel Dblpihxggba}; John M. Mellor-Crummey {John M. Mellor-Crummey Dblpmxjmmellorcrummey}
 Identifying and (automatically) remedying performance problems in CPU/GPU applications | Benjamin Welton {Benjamin Welton Dblpgexbadgh}; Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}
 AutoParBench: a unified test framework for OpenMP-based parallelizers | Gleison Souza Diniz Mendonca {Gleison Souza Diniz Mendonca Dblpbjcxheed}; Chunhua Liao {Chunhua Liao Dblpeexgehi}; Fernando Magno Quintão Pereira {Fernando Magno Quintão Pereira Dblppxfmqpereira}
 Characterization and identification of HPC applications at leadership computing facility | Zhengchun Liu {Zhengchun Liu Dblpbdixieie}; Ryan Lewis {Ryan Lewis Dblpbgdxhafh}; Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}; Kevin Harms {Kevin Harms Dblpagxhfff}; Philip H. Carns {Philip H. Carns Dblphexcbdb}; Nageswara S. V. Rao {Nageswara S. V. Rao Dblpbdxdaae}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Michael E. Papka {Michael E. Papka Dblpcbxfgcd}
 End-to-end performance modeling of distributed GPU applications | Jaemin Choi {Jaemin Choi Dblpjhxeceb}; David F. Richards {David F. Richards Dblphdxefci}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}; Abhinav Bhatele {Abhinav Bhatele Dblpicxgeeb}
 Fast, accurate, and scalable memory modeling of GPGPUs using reuse profiles | Yehia Arafa {Yehia Arafa Dblpccdxbghh}; Abdel-Hameed A. Badawy {Abdel-Hameed A. Badawy Dblpigxghdh}; Gopinath Chennupati {Gopinath Chennupati Dblpbeixaigg}; Atanu Barai {Atanu Barai Dblpbcjxbfai}; Nandakishore Santhi {Nandakishore Santhi Dblpdjxcec}; Stephan J. Eidenbenz {Stephan J. Eidenbenz Dblpfexfjcj}
+@session Compilers and languages keynote | Peter Hofstee {H. Peter Hofstee Dblpghxbagh}
+@keynote Optimizing supercompilers for supercomputers | Michael Wolfe {Michael Wolfe Dblpacxbce}
+@session Runtime | Lucia Drummond {Lúcia M. A. Drummond Dblpebxcice}
 Mapping and scheduling HPC applications for optimizing I/O | Jesus Carretero {Jesus Carretero Dblpcxjcarretero}; Emmanuel Jeannot {Emmanuel Jeannot Dblpegxfhbh}; Guillaume Pallez {Guillaume Pallez Dblphcxjdfh}; David E. Singh {David E. Singh Dblphdxeeja}; Nicolas Vidal {Nicolas Vidal Dblpiixiihfyb}
 Modeling and optimizing NUMA effects and prefetching with machine learning | Isaac Sánchez Barrera {Isaac Sánchez Barrera Dblpcbexhbdg}; David Black-Schaffer {David Black-Schaffer Dblpfixghib}; Marc Casas {Marc Casas Dblpgixgdfc}; Miquel Moretó {Miquel Moretó Dblpiaxbjae}; Anastasiia Stupnikova {Anastasiia Stupnikova Dblpchexafbe}; Mihail Popov {Mihail Popov Dblpbebxeeaj}
 How I learned to stop worrying about user-visible endpoints and love MPI | Rohit Zambre {Rohit Zambre Dblpbjexfedc}; Aparna Chandramowlishwaran {Aparna Chandramowlishwaran Dblpecxfjja}; Pavan Balaji {Pavan Balaji Dblphaxcejb}
 Accelerating relax-ordered task-parallel workloads using multi-level dependency checking | Masab Ahmad {Masab Ahmad Dblpbejxehjj}; Mohsin Shan {Mohsin Shan Dblpcfcxiafj}; Akif Rehman {Akif Rehman Dblpbfexdfae}; Omer Khan {Omer Khan Dblpbaxfaaf}
 Tuning applications for efficient GPU offloading to in-memory processing | Yudong Wu {Yudong Wu Dblpbebxehcf}; Mingyao Shen {Mingyao Shen Dblpcfcxdjed}; Yi-Hui Chen {Yi-Hui Chen Dblpijxeddf}; Yuanyuan Zhou {Yuanyuan Zhou Dblpjjxchehyb}
 Ouroboros: virtualized queues for dynamic memory management on GPUs | Martin Winter {Martin Winter Dblpffxgdaj}; Daniel Mlakar {Daniel Mlakar Dblpcbixfiej}; Mathias Parger {Mathias Parger Dblpcdaxicbf}; Markus Steinberger {Markus Steinberger Dblpijxjdjf}
+@session Compilers | Dimitrios Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}
 MKPipe: a compiler framework for optimizing multi-kernel workloads in OpenCL for FPGA | Ji Liu {Ji Liu Dblpfbxeeddyh}; Abdullah-Al Kafi {Abdullah-Al Kafi Dblpcfixagji}; Xipeng Shen {Xipeng Shen Dblpdgxebhc}; Huiyang Zhou {Huiyang Zhou Dblpjbxdbbb}
 Chunking loops with non-uniform workloads | Indu K. Prabhu {Indu K. Prabhu Dblpchexafhd}; V. Krishna Nandivada {V. Krishna Nandivada Dblpcaxddbf}
 Compiler aided checkpointing using crash-consistent data structures in NVMM systems | Tyler Coy {Tyler Coy Dblpcfgxgige}; Shuibing He {Shuibing He Dblpgaxhfei}; Bin Ren {Bin Ren Dblpacxgifeyc}; Xuechen Zhang {Xuechen Zhang Dblpfbxhedfyb}
 What every scientific programmer should know about compiler optimizations? | Jialiang Tan {Jialiang Tan Dblpchexafgf}; Shuyin Jiao {Shuyin Jiao Dblpcfcxegde}; Milind Chabbi {Milind Chabbi Dblpbbfxeiha}; Xu Liu {Xu Liu Dblpjdxdbghyb}
 CodeSeer: input-dependent code variants selection via machine learning | Tao Wang {Tao Wang Dblpbcxfidiyhh}; Nikhil Jain {Nikhil Jain Dblpeexccid}; David Böhme {David Böhme Dblpijxffbg}; David Beckingsale {David Beckingsale Dblpbcfxgcde}; Frank Mueller {Frank Mueller Dblpegxcjddyb}; Todd Gamblin {Todd Gamblin Dblpbjxgfaf}
-@session Keynote: Algorithms and applications | 
-@keynote Computing, Data and COVID-19 | Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
+@session Featured interview | Wen-mei Hwu {Wen-mei W. Hwu Dblpadxegda}
+@panel Featured Interview: Yale Patt | Yale Patt {Yale N. Patt Dblppxyalenpatt}

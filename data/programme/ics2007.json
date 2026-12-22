@@ -1,0 +1,251 @@
+{
+ "year": 2007,
+ "source": "https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/2007/program.php",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "How to think algorithmically in parallel?",
+     "authors": [
+      "Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Current trends in computer architectures: Multi-cores, Many-cores and Special-cores",
+     "authors": [
+      "Avi Mendelson {Avi Mendelson Dblpabxbdjh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Algorithms and applications I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalability of the Nutch search engine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalability analysis of SPMD codes using expectations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Runtime systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Proactive fault tolerance for HPC with Xen virtualization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization and bottleneck analysis of network block I/O in commodity storage systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GridRod: a dynamic runtime scheduler for grid workflows",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Workload characterization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Locality of sampling and diversity in parallel system workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling correlated workloads by combining model based clustering and a localized sampling algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characteristics of workloads used in high performance and technical computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms and applications II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An operation stacking framework for large ensemble computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Executing irregular scientific applications on stream architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A symmetric transformation for 3-body potential molecular dynamics using force-decomposition in a heterogeneous distributed environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Representation-transparent matrix algorithms with scalable performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Harnessing Massive Parallelism in the era of Parallelism for the Masses",
+     "authors": [
+      "Craig B. Stunkel {Craig B. Stunkel Dblpsxcraigbstunkel}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Architecture - Processor",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tradeoff between data-, instruction-, and thread-level parallelism in stream processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An L2-miss-driven early register deallocation for SMT processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequencer virtualization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Message passing systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic nonblocking communication for partitioned global address space programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A study of process arrival patterns for MPI collective operations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High performance MPI design using unreliable datagram for ultra-scale InfiniBand clusters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture - Memory hierarchy",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compression in cache design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance driven data cache prefetching in a dynamic software optimization system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization of data prefetch helper threads with path-expression based statistical modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Increasing cache capacity through word filtering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture - Multiprocessor systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Active memory operations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cooperative cache partitioning for chip multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A low-cost mixed-mode parallel processor architecture for embedded systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Application optimization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sensitivity analysis for automatic parallelization on multi-cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive performance control for distributed scientific coupled models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Strassen's matrix multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling FFT computation on SMP and multicore systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxbdjh": "01/1397",
+  "Dblpsxcraigbstunkel": "s/CraigBStunkel",
+  "Dblpvxuzivishkin": "v/UziVishkin"
+ }
+}

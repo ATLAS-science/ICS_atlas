@@ -1,7 +1,7 @@
 {
  "year": 2012,
- "source": "https://www.nic.uoregon.edu/~khuck/get-2012-again/ICS12Work_Tut.html",
- "read": "2026-12-21",
+ "source": "https://web.archive.org/web/20130905200021/http://verona.dei.unipd.it/ics2012/program.html",
+ "read": "2026-12-22",
  "note": "",
  "sessions": [
   {
@@ -23,9 +23,307 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Keynote Address 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "High Performance Supercomputers: should the individual processor be more than a brick?",
+     "authors": [
+      "Yale N. Patt {Yale N. Patt Dblppxyalenpatt}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Micro-Architecture 1",
+   "chairs": [
+    "Manolis Katevenis {Manolis Katevenis Dblpkxmanoliskatevenis}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed replay protocol for distributed uniprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GPU, Compilers",
+   "chairs": [
+    "David Padua {David A. Padua Dblppxdavidapadua}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Characterizing and improving the use of demand-fetched caches in GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "One stone two birds: synchronization relaxation and redundancy removal in GPU-CPU translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast loop-level data dependence profiling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Apricot: an optimizing compiler and productivity tool for x86-compatible many-core coprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fault Tolerance",
+   "chairs": [
+    "Eli Upfal {Eli Upfal Dblpuxeliupfal}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "UniFI: leveraging non-volatile memories for a unified fault tolerance and idle power management technique",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fault tolerant preconditioned conjugate gradient for sparse linear system solution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data-driven fault tolerance for work stealing computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fault resilience of the algebraic multi-grid solver",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Micro-Architecture 2, Interconnection Networks",
+   "chairs": [
+    "Kei Hiraki {Kei Hiraki Dblpaexefcc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Overcoming single-thread performance hurdles in the core fusion reconfigurable multicore architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CVP: an energy-efficient indirect branch prediction with compiler-guided value pattern",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Congestion avoidance on manycore high performance computing systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Channel borrowing: an energy-efficient nanophotonic crossbar architecture with light-weight arbitration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Runtime, Dependences, Load Balancing",
+   "chairs": [
+    "Jose Moreira {José Moreira Dblpddaxdidj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HiRe: using hint & release to improve synchronization of speculative threads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancing the performance of assisted execution runtime systems through hardware/software techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CATS: cache aware task-stealing based on online profiling in multi-socket multi-core architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CRQ-based fair scheduling on composable multicore architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantifying the effectiveness of load balance algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Communication, HPC Applications",
+   "chairs": [
+    "Nancy Amato {Nancy M. Amato Dblpaxnmamato}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sparse matrix-vector multiply on the HICAMP architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the communication complexity of 3D FFTs and its implications for Exascale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Composable, non-blocking collective operations on power7 IH",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collective algorithms for sub-communicators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Space-round tradeoffs for MapReduce computations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote Address 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Blue Gene/Q: Design for Sustained Multi-Petaflop Computing",
+     "authors": [
+      "Michael Gschwind {Michael Gschwind Dblpgxmichaelgschwind}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Workloads",
+   "chairs": [
+    "Gianfranco Bilardi {Gianfranco Bilardi Dblpdgxbadg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An analysis of computational workloads for the ORNL Jaguar system",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Hierarchies and Interconnects",
+   "chairs": [
+    "Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multiple sub-row buffers in DRAM: unlocking performance and energy improvement opportunities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unified memory optimizing architecture: memory subsystem control with a unified predictor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Locality & utility co-optimization for practical capacity management of shared last level caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting communication and packaging locality for cost-effective large scale networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GPUs and Parallel Programming",
+   "chairs": [
+    "Keshav Pingali {Keshav Pingali Dblphbxfhdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardware support for enforcing isolation in lock-based parallel programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-performance code generation for stencil computations on GPU architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An efficient work-distribution strategy for gridding radio-telescope data on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GPU merge path: a GPU merging algorithm",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GPUs, CPUs, and Linear Algebra",
+   "chairs": [
+    "Hironori Nakajo {Hironori Nakajo Dblpjhxgicg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SnuCL: an OpenCL framework for heterogeneous CPU/GPU clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "clSpMV: A Cross-Platform OpenCL SpMV Framework on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling and scaling matrix computations on heterogeneous multi-core and multi-GPU systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An optimized large-scale hybrid DGEMM design for CPUs and ATI GPUs",
+     "authors": []
+    }
+   ]
   }
  ],
  "dblp": {
-  "Dblpdaxiia": "30/880"
+  "Dblpaexefcc": "04/4522",
+  "Dblpaxnmamato": "a/NMAmato",
+  "Dblpdaxiia": "30/880",
+  "Dblpddaxdidj": "330/3839",
+  "Dblpdgxbadg": "36/1036",
+  "Dblpgxmichaelgschwind": "g/MichaelGschwind",
+  "Dblphbxfhdf": "71/5735",
+  "Dblpjhxgicg": "97/6826",
+  "Dblpkxmanoliskatevenis": "k/ManolisKatevenis",
+  "Dblppxdavidapadua": "p/DavidAPadua",
+  "Dblppxdhabaleswarkpanda": "p/DhabaleswarKPanda",
+  "Dblppxyalenpatt": "p/YaleNPatt",
+  "Dblpuxeliupfal": "u/EliUpfal"
  }
 }

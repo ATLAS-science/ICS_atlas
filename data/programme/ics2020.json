@@ -1,12 +1,36 @@
 {
  "year": 2020,
- "source": "https://lists.mcs.anl.gov/pipermail/hpc-announce/2020-May/006987.html",
- "read": "2026-12-21",
+ "source": "https://web.archive.org/web/2021/https://ics2020.bsc.es/program",
+ "read": "2026-12-22",
  "note": "",
  "sessions": [
   {
-   "title": "Keynote: Algorithms and applications",
+   "title": "Tutorials",
    "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "MUSA Tutorial: A Tool for Design-Space Exploration of Large-Scale HPC Machines",
+     "authors": [
+      "Adrià Armejach {Adrià Armejach Dblpgixhieg}",
+      "Miquel Moretó {Miquel Moretó Dblpiaxbjae}",
+      "Marc Casas {Marc Casas Dblpgixgdfc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Xilinx Tutorial: Developing HPC accelerators using Xilinx FPGAs",
+     "authors": [
+      "Cathal McCabe {Cathal McCabe Dblpdgcxdjfg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Algorithms/Applications keynote",
+   "chairs": [
+    "Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}"
+   ],
    "items": [
     {
      "kind": "keynote",
@@ -16,9 +40,328 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Algorithms I",
+   "chairs": [
+    "Carla Osthoff {Carla Osthoff Dblphgxgeed}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A scalable framework for solving fractional diffusion equations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CFDNet: a deep learning-based accelerator for fluid simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast distributed bandits for online recommendation systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wavefront parallelization of recurrent neural networks on multi-core architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NV-group: link-efficient reduction for distributed deep learning on modern dense GPU systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TensorSVM: accelerating kernel machines with tensor engine",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms II",
+   "chairs": [
+    "Manuel Prieto-Matias {Manuel Prieto Dblppxmanuelprietomatias}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A coordinate-oblivious index for high-dimensional distance similarity searches on the GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "V-Combiner: speeding-up iterative graph processing on a shared-memory platform with vertex merging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient parallel algorithms for betweenness- and closeness-centrality in dynamic graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelizing pruned landmark labeling: dealing with dependencies in graph algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "cuRipples: influence maximization on multi-GPU systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graptor: efficient pull and push style vectorized graph processing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture keynote",
+   "chairs": [
+    "Rosa M. Badia {Rosa M. Badia Dblpiixjcj}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Post-Moore Server Architecture",
+     "authors": [
+      "Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Architecture I",
+   "chairs": [
+    "Greg Byrd {Greg Byrd Dblpgbxbafae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SB-Fetch: synchronization aware hardware prefetching for chip multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RICH: implementing reductions in the cache hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AMOEBA: a coarse grained reconfigurable architecture for dynamic GPU scaling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Snug: architectural support for relaxed concurrent priority queueing in chip multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse-TPU: adapting systolic arrays for sparse matrices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture II",
+   "chairs": [
+    "Philippe Navaux {Philippe Olivier Alexandre Navaux Dblphexbcgc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bundlefly: a low-diameter topology for multicore fiber",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Global link arrangement for practical Dragonfly",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fuzzy fairness controller for NVMe SSDs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging intra-page update diversity for mitigating write amplification in SSDs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CSB-RNN: a faster-than-realtime RNN acceleration framework with compressed structured blocks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BurstZ: a bandwidth-efficient scientific computing accelerator platform for large-scale data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance",
+   "chairs": [
+    "Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tools for top-down performance analysis of GPU-accelerated applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Identifying and (automatically) remedying performance problems in CPU/GPU applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AutoParBench: a unified test framework for OpenMP-based parallelizers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterization and identification of HPC applications at leadership computing facility",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "End-to-end performance modeling of distributed GPU applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast, accurate, and scalable memory modeling of GPGPUs using reuse profiles",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilers and languages keynote",
+   "chairs": [
+    "Peter Hofstee {H. Peter Hofstee Dblpghxbagh}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Optimizing Supercompilers for Supercomputers",
+     "authors": [
+      "Michael Wolfe {Michael Wolfe Dblpacxbce}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Runtime",
+   "chairs": [
+    "Lucia Drummond {Lúcia M. A. Drummond Dblpebxcice}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mapping and scheduling HPC applications for optimizing I/O",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling and optimizing NUMA effects and prefetching with machine learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How I learned to stop worrying about user-visible endpoints and love MPI",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating relax-ordered task-parallel workloads using multi-level dependency checking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tuning applications for efficient GPU offloading to in-memory processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ouroboros: virtualized queues for dynamic memory management on GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilers",
+   "chairs": [
+    "Dimitrios Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MKPipe: a compiler framework for optimizing multi-kernel workloads in OpenCL for FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chunking loops with non-uniform workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler aided checkpointing using crash-consistent data structures in NVMM systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What every scientific programmer should know about compiler optimizations?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CodeSeer: input-dependent code variants selection via machine learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Featured interview",
+   "chairs": [
+    "Wen-mei Hwu {Wen-mei W. Hwu Dblpadxegda}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Featured Interview: Yale Patt",
+     "authors": [
+      "Yale Patt {Yale N. Patt Dblppxyalenpatt}"
+     ]
+    }
+   ]
   }
  ],
  "dblp": {
+  "Dblpacxbce": "02/124",
+  "Dblpadxegda": "03/4630",
+  "Dblpdgcxdjfg": "362/3956",
+  "Dblpebxcice": "41/2824",
+  "Dblpfaxbcdf": "50/1235",
+  "Dblpfdxdgfe": "53/3654",
+  "Dblpfxbabakfalsafi": "f/BabakFalsafi",
+  "Dblpgbxbafae": "61/10504",
+  "Dblpgcxgidf": "62/6835",
+  "Dblpghxbagh": "67/1067",
+  "Dblpgixgdfc": "68/6352",
+  "Dblpgixhieg": "68/7846",
+  "Dblphexbcgc": "74/1262",
+  "Dblphgxgeed": "76/6443",
+  "Dblpiaxbjae": "80/1904",
+  "Dblpiixjcj": "88/929",
+  "Dblppxmanuelprietomatias": "p/ManuelPrietoMatias",
+  "Dblppxyalenpatt": "p/YaleNPatt",
   "Dblpyxkayelick": "y/KAYelick"
  }
 }

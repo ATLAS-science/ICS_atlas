@@ -1,0 +1,334 @@
+{
+ "year": 2003,
+ "source": "https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/2003/ics03/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Kyle A. Gallivan {Kyle A. Gallivan Dblpgxkyleagallivan}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Wireless Networks... What Does the Future Have in Store?",
+     "authors": [
+      "Louis Christodoulides {Louis Christodoulides Dblpccxdade}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Processor microarchitecture 1",
+   "chairs": [
+    "James R. Goodman {James R. Goodman Dblpgxjamesrgoodman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Selecting long atomic traces for high coverage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recycling waste: exploiting wrong-path execution to improve branch prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partitioned first-level cache design for clustered microarchitectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilers 1",
+   "chairs": [
+    "Kleanthis Psarris {Kleanthis Psarris Dblpebxjfj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A fast approximate interprocedural analysis for speculative multithreading compilers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler support for efficient processing of XML datasets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A framework for incremental extensible compiler construction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A performance analysis of the Berkeley UPC compiler",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel: Dynamic Data-driven Application Systems",
+   "chairs": [
+    "Frederica Darema {Frederica Darema Dblpgfxfcbd}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Dynamic Data-driven Application Systems",
+     "authors": [
+      "David Evans",
+      "Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}",
+      "Manish Parashar {Manish Parashar Dblppxmanishparashar}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Antonio González {Antonio González Dblpgxantoniogonzalezb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Is There Anything Left to Learn About High Performance Processors?",
+     "authors": [
+      "James E. Smith {James E. Smith Dblpbhxbjihyb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Power",
+   "chairs": [
+    "Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A compiler approach for reducing data cache energy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conserving disk energy in network servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PowerHerd: dynamic satisfaction of peak power constraints in interconnection networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predictive dynamic thermal management for multimedia applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance evaluation",
+   "chairs": [
+    "Roy Dz-Ching Ju {Roy Ju Dblpjxroydzchingju}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluation of the memory page migration influence in the system performance: the case of the SGI O2000",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling and optimization of non-blocking checkpointing for optimistic simulation on myrinet clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance characteristics of openMP constructs, and application benchmarks on a large symmetric multiprocessor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating cache misses and locality using stack distances",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Processor microarchitecture 2",
+   "chairs": [
+    "David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AEGIS: architecture for tamper-evident and tamper-resistant processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing register ports using delayed write-back queues and operand pre-fetch",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicate prediction for efficient out-of-order execution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilers 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A GSA-based compiler infrastructure to extract parallelism from complex loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The impact of data dependence analysis on compilation and program parallelization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inter-procedural stacked register allocation for itanium® like architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fault tolerance",
+   "chairs": [
+    "Claudia Di Napoli {Claudia Di Napoli Dblpaaxfigb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Result checking in global computing systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collective operations in application-level fault-tolerant MPI",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "I/O",
+   "chairs": [
+    "Claudia Di Napoli {Claudia Di Napoli Dblpaaxfigb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Placement of I/O servers to improve parallel I/O performance on switch-based clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Profile-guided I/O partitioning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel architectures",
+   "chairs": [
+    "Guang R. Gao {Guang R. Gao Dblpgxguangrgao}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "miNI: reducing network interface memory requirements with dynamic handle lookup",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inferential queueing and speculative push for reducing critical communication latencies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic fence insertion for shared memory multiprocessing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High performance RDMA-based MPI implementation over InfiniBand",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Speculative execution",
+   "chairs": [
+    "Allan D. Knies {Allan D. Knies Dblpedxfbg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A new speculation technique to optimize floating-point performance while preserving bit-by-bit reproducibility",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic memory instruction bypassing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancing memory level parallelism via recovery-free value prediction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications and problem solving environments",
+   "chairs": [
+    "Utpal Banerjee {Utpal Banerjee Dblphixehcd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enhancing scalability of parallel structured AMR calculations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A high performance multi-perspective vision studio",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Roccom: an object-oriented, data-centric software integration framework for multiphysics simulations",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxfigb": "00/5861",
+  "Dblpbhxbjihyb": "17/1987-1",
+  "Dblpccxdade": "22/3034",
+  "Dblpebxjfj": "41/959",
+  "Dblpedxfbg": "43/516",
+  "Dblpgfxfcbd": "65/5213",
+  "Dblpgxantoniogonzalezb": "g/AntonioGonzalez1",
+  "Dblpgxguangrgao": "g/GuangRGao",
+  "Dblpgxjamesrgoodman": "g/JamesRGoodman",
+  "Dblpgxkyleagallivan": "g/KyleAGallivan",
+  "Dblphixehcd": "78/4723",
+  "Dblpjxroydzchingju": "j/RoyDzChingJu",
+  "Dblpkxdavidrkaeli": "k/DavidRKaeli",
+  "Dblpmxdnmetaxas": "m/DNMetaxas",
+  "Dblpmxtrevornmudge": "m/TrevorNMudge",
+  "Dblppxmanishparashar": "p/ManishParashar"
+ }
+}

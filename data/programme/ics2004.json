@@ -1,0 +1,285 @@
+{
+ "year": 2004,
+ "source": "https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/2004/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Caches",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Effective stream-based and execution-based data prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancing data cache reliability by the addition of a small fully-associative replication cache",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inter-reference gap distribution replacement: an improved replacement algorithm for set-associative caches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel algorithms for mining frequent structural motifs in scientific data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Impact of far-field interactions on performance of multipole-based preconditioners for sparse linear systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical and efficient point insertion scheduling method for parallel guaranteed quality delaunay refinement",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Communication and Consistency protocols",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Detailed cache coherence characterization for OpenMP benchmarks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An analysis of the impact of MPI overlap and independent progress",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Input / Output",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Integrating collective I/O and cooperative caching into the \"clusterfile\" parallel file system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy conservation techniques for disk array-based servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PB-LRU: a self-tuning power aware storage cache replacement algorithm for conserving disk energy",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic re-scheduling of dependencies in a RPC-based grid",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time and space optimization for processing groups of multi-dimensional scientific queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A comparison of sequential consistency with home-based lazy release consistency for software distributed shared memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Software Tools",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A unified framework for nonlinear dependence testing and symbolic analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design space exploration of caches using compressed traces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EXPERT: expedited simulation exploiting program behavior repetition",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multilevel hierarchical matrix multiplication on clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A dynamic application-driven data communication strategy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementation and performance evaluation of CONFLEX-G: grid-enabled molecular conformational space search program with OmniRPC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited Speaker",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Supercomputing Past, Present and Future",
+     "authors": [
+      "Steve Scott {Steve Scott Dblpjcxhbj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Supercomputers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Characterizing a new class of threads in scientific applications for high end supercomputers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance characteristics of the Cray X1 and their implications for application performance tuning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating support for global address space languages on the Cray X1",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Microarchitectures",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The energy efficiency of CMP vs. SMT for multimedia workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data forwarding through in-memory precomputation threads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scaling the issue window with look-ahead latency prediction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited Speaker",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "High Performance Computational Methods in Systems Biology",
+     "authors": [
+      "Franck Delaplace {Franck Delaplace Dblpbexejij}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Middleware for high performance computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CQoS: a framework for enabling QoS in shared caches of CMP platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive paging for a multifrontal solver",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive incremental checkpointing for massively parallel systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Implicit java array bounds checking on 64-bit architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Java optimisation using instance-based learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applications of storage mapping optimization to register promotion",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Clustered microarchitectures",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Back-end assignment schemes for clustered multithreaded processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cluster prefetch: tolerating on-chip wire delays in clustered microarchitectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cluster scheduling for explicitly-speculative tasks",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbexejij": "14/4989",
+  "Dblpjcxhbj": "92/719"
+ }
+}

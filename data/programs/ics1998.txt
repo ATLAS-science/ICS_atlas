@@ -3,62 +3,83 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
 # checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/1998/body.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 59 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote 1 | 
+@keynote The Value of Diversity: Meet the Need in CS&E | Friedel Hossfeld {Friedel Hossfeld Dblpccxjji}
+@session High Performance Numerical Libraries | 
 Algorithms for Block Bidiagonal Systems on Vector and Parallel Computers | Markus Hegland {Markus Hegland Dblphxmarkushegland}; Michael R. Osborne {Michael R. Osborne Dblpdcxbec}
 A Parallel Iterative Linear System Solver with Dynamic Load Balancing | Peter Christen {Peter Christen Dblpcxpeterchristen}
 Development of a Mathematical Subroutine Library for Fujitsu Vector Parallel Processors | Richard P. Brent {Richard P. Brent Dblpbxrichardpbrent}; L. Grosz {L. Grosz Dblpifxgjga}; David L. Harrar II {David L. Harrar II Dblpjhxcjee}; Markus Hegland {Markus Hegland Dblphxmarkushegland}; Margaret Kahn {Margaret Kahn Dblpigxdadj}; G. Keating {G. Keating Dblpecxfffh}; G. Mercer {G. Mercer Dblpdbxfdcf}; Ole Møller Nielsen {Ole Møller Nielsen Dblpeaxgagf}; Michael R. Osborne {Michael R. Osborne Dblpdcxbec}; Bing Bing Zhou {Bing Bing Zhou Dblpgaxgfef}; M. Nakanishi {M. Nakanishi Dblpadxdjga}
+@session Architectural Resource Management | 
 The Potential of Data Value Speculation to Boost ILP | José González {José González Dblpbcxbfaiyc}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
 Load Execution Latency Reduction | Bryan Black {Bryan Black Dblpfgxefgd}; Brian Mueller {Brian Mueller Dblpcbxbfba}; Stephanie Postal {Stephanie Postal Dblpfjxfjcb}; Ryan N. Rakvic {Ryan N. Rakvic Dblpjixgcei}; Noppanunt Utamaphethai {Noppanunt Utamaphethai Dblpiaxhabg}; John Paul Shen {John Paul Shen Dblpjjxbehh}
 A Performance Study of Out-of-order Vector Architectures and Short Registers | Luis Villa {Luis Villa Dblpfdxccic}; Roger Espasa {Roger Espasa Dblpdixgdgb}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
+@session Sparse Computation and Data Layout | 
 Efficient Support of Parallel Sparse Computation for Array Intrinsic Functions of Fortran 90 | Rong-Guey Chang {Rong-Guey Chang Dblpfdxfhje}; Tyng-Ruey Chuang {Tyng-Ruey Chuang Dblpcxtyngrueychuang}; Jenq Kuen Lee {Jenq Kuen Lee Dblpecxdhab}
 Comparing Data Forwarding and Prefetching for Communication-induced Misses in Shared-memory MPs | David A. Koufaty {David A. Koufaty Dblpeexbfbh}; Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}
 An Efficient Uniform Run-time Scheme for Mixed Regular-irregular Applications | Dhruva R. Chakrabarti {Dhruva R. Chakrabarti Dblpfcxjad}; U. Nagaraj Shenoy {U. Nagaraj Shenoy Dblpchxcagf}; Alok N. Choudhary {Alok N. Choudhary Dblpcxaloknchoudhary}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
 A Hyperplane Based Approach for Optimizing Spatial Locality in Loop Nests | Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Alok N. Choudhary {Alok N. Choudhary Dblpcxaloknchoudhary}; U. Nagaraj Shenoy {U. Nagaraj Shenoy Dblpchxcagf}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}; J. Ramanujam {J. Ramanujam Dblprxjramanujam}
+@session Speculative Execution | 
 Speculative Multithreaded Processors | Pedro Marcuello {Pedro Marcuello Dblpifxbceh}; Antonio González {Antonio González Dblpgxantoniogonzalezb}; Jordi Tubella {Jordi Tubella Dblpbaxbaia}
 Hardware and Software Support for Speculative Execution of Sequential Binaries on a Chip-multiprocessor | Venkata Krishnan {Venkata Krishnan Dblpebxdaei}; Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}
 Coarse-grained Speculative Execution in Shared-memory Multiprocessors | Iffat H. Kazi {Iffat H. Kazi Dblpidxfidj}; David J. Lilja {David J. Lilja Dblpdixfgjc}
 Multipath Execution: Opportunities and Limits | Pritpal S. Ahuja {Pritpal S. Ahuja Dblpehxffhh}; Kevin Skadron {Kevin Skadron Dblpsxkevinskadron}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; Douglas W. Clark {Douglas W. Clark Dblpcxdouglaswclark}
+@session Compilation Technology I | 
 High-level Management of Communication Schedules in HPF-like Languages | Siegfried Benkner {Siegfried Benkner Dblpsxsiegfriedbenkner}; Piyush Mehrotra {Piyush Mehrotra Dblpddxdfe}; John Van Rosendale {John Van Rosendale Dblpfixgbgg}; Hans P. Zima {Hans P. Zima Dblpghxfcff}
 Problem and Machine Sensitive Communication Optimization | Thomas Fahringer {Thomas Fahringer Dblpdbxfeee}; Eduard Mehofer {Eduard Mehofer Dblpabxghag}
 Loop Fusion in High Performance Fortran | Gerald Roth {Gerald Roth Dblpecxdebb}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
 A General Algorithm for Tiling the Register Level | Marta Jiménez {Marta Jiménez Dblpcjxfggj}; José M. Llabería {José M. Llabería Dblplxjmllaberia}; Agustín Fernández {Agustín Fernández Dblpjixegig}; Enric Morancho {Enric Morancho Dblpfgxccic}
+@session Metacomputing and Cluster-Based Applications | 
 Application Level Scheduling of Gene Sequence Comparison on Metacomputers | Neil T. Spring {Neil T. Spring Dblpsxneiltspring}; Richard Wolski {Richard Wolski Dblpwxrichardwolski}
 Local Area Metacomputing for Multidisciplinary Problems: A Case Study for Fluid/Structure Coupled Simulation | Toshiya Kimura {Toshiya Kimura Dblpccxdhhf}; Hiroshi Takemiya {Hiroshi Takemiya Dblpbbxgc}
 Exploiting Heterogeneous Parallelism in the Presence of Communication Delays | Dingchao Li {Dingchao Li Dblpgcxicf}; Yuji Iwahori {Yuji Iwahori Dblpbfxgehb}; Naohiro Ishii {Naohiro Ishii Dblpcgxfjgg}
 Optimizing and Load Balancing Metacomputing Applications | Jörg Henrichs {Jörg Henrichs Dblpcixeejb}
 Predicting Parallel Applications Performance on Non-Dedicated Cluster Platforms | Cosimo Anglano {Cosimo Anglano Dblpdjxedji}
+@session Compilation Technology II | 
 A User Level Program Transformation Tool | François Bodin {François Bodin Dblpgcxbbgg}; Yann Mével {Yann Mével Dblpdaxehbg}; Rene Quiniou {Rene Quiniou Dblpbbxefcc}
 The Role of Associativity and Commutativity in the Detection and Transformation of Loop-level Parallelism | William M. Pottenger {William M. Pottenger Dblpffxbffa}
 The Infinity Lambda Test | Weng-Long Chang {Weng-Long Chang Dblpaixgjge}; Chih-Ping Chu {Chih-Ping Chu Dblpjjxfcjg}
 Predicated Array Data-flow Analysis for Run-time Parallelization | Sungdo Moon {Sungdo Moon Dblpjdxgeaa}; Mary W. Hall {Mary W. Hall Dblphxmarywhall}; Brian R. Murphy {Brian R. Murphy Dblpbhxdif}
 Measuring the Effectiveness of Automatic Parallelization in SUIF | Byoungro So {Byoungro So Dblpgexcjhc}; Sungdo Moon {Sungdo Moon Dblpjdxgeaa}; Mary W. Hall {Mary W. Hall Dblphxmarywhall}
+@session Keynote 2 | 
+@keynote Future Supercomputers: Supernodes for the Grid | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+@session Distributed Software Structures | 
 PARADISE: An Advanced Featured Parallel File System | Maciej Brodowicz {Maciej Brodowicz Dblpihxcjjh}; Olin G. Johnson {Olin G. Johnson Dblpfexeghc}
 Distributed Data Structure Design for Scientific Computation | Jan-Jan Wu {Jan-Jan Wu Dblpijxbjhi}; Pangfeng Liu {Pangfeng Liu Dblpahxfhbc}
 Bounding on the Gain of Optimizing Data Layout in Vector Processors | Lars Lundberg {Lars Lundberg Dblpfixdfg}; Daniel Häggander {Daniel Häggander Dblpdexcghd}
+@session Software Support for Memory Hierarchies | 
 The Design and Implementation of Zero Copy MPI Using Commodity Hardware with a High Performance Network | Francis O'Carroll {Francis O'Carroll Dblpiexcbbh}; Hiroshi Tezuka {Hiroshi Tezuka Dblpaixeebd}; Atsushi Hori {Atsushi Hori Dblpibxhabh}; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}
 Monitoring Shared Virtual Memory Performance on a Myrinet-based PC Cluster | Cheng Liao {Cheng Liao Dblpadxgejh}; Dongming Jiang {Dongming Jiang Dblpjhxedhd}; Liviu Iftode {Liviu Iftode Dblpcfxfebb}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; Douglas W. Clark {Douglas W. Clark Dblpcxdouglaswclark}
 MBCF: A Protected and Virtualized High-Speed User-Level Memory-Based Communication Facility | Takashi Matsumoto {Takashi Matsumoto Dblpjdxedgjyc}; Kei Hiraki {Kei Hiraki Dblpaexefcc}
 Highly Efficient Implementation of MPI Point-to-Point Communication Using Remote Memory Operations | Osamu Tatebe {Osamu Tatebe Dblpfbxdiac}; Yuetsu Kodama {Yuetsu Kodama Dblpbbxdfhf}; Satoshi Sekiguchi {Satoshi Sekiguchi Dblpebxfaff}; Yoshinori Yamaguchi {Yoshinori Yamaguchi Dblpfgxegga}
 Evaluation of Hardware Write Propagation Support for Next-generation Shared Virtual Memory Clusters | Angelos Bilas {Angelos Bilas Dblpjgxefhi}; Liviu Iftode {Liviu Iftode Dblpcfxfebb}; Jaswinder Pal Singh {Jaswinder Pal Singh Dblpsxjaswinderpalsingh}
+@session Parallel Applications and Algorithms | 
 Techniques for Empirical Testing of Parallel Random Number Generators | Paul D. Coddington {Paul D. Coddington Dblpgjxfdge}; Sung Hoon Ko {Sung Hoon Ko Dblpcexddab}
 Evaluation of High Performance Multicache Parallel Texture Mapping | Alexis Vartanian {Alexis Vartanian Dblpfdxecc}; Jean-Luc Béchennec {Jean-Luc Béchennec Dblphgxecjf}; Nathalie Drach-Temam {Nathalie Drach-Temam Dblpnxnathaliedrach}
 Parallel Compiled Event Driven VHDL Simulation | Venkatram Krishnaswamy {Venkatram Krishnaswamy Dblphcxdibc}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
 Load Balanced Parallel Radix Sort | Andrew Sohn {Andrew Sohn Dblpajxfdaa}; Yuetsu Kodama {Yuetsu Kodama Dblpbbxdfhf}
 Integer Sorting on Shared-Memory Vector Parallel Computers | Kenji Suehiro {Kenji Suehiro Dblpgjxdfja}; Hitoshi Murai {Hitoshi Murai Dblpdexhabj}; Yoshiki Seo {Yoshiki Seo Dblpjdxeehj}
-Speculative Execution Model with Duplication | Kei Hiraki {Kei Hiraki Dblpaexefcc}; Junji Tamatsukuri {Junji Tamatsukuri Dblpbexfica}; Takashi Matsumoto {Takashi Matsumoto Dblpjdxedgjyc}
+@session Keynote 3 | 
+@keynote Speculative Execution Model with Duplication | Kei Hiraki {Kei Hiraki Dblpaexefcc}; Junji Tamatsukuri {Junji Tamatsukuri Dblpbexfica}; Takashi Matsumoto {Takashi Matsumoto Dblpjdxedgjyc}
+@session Multithreaded Systems | 
 Dependence Driven Execution for Multiprogrammed Multiprocessor | Suvas Vajracharya {Suvas Vajracharya Dblpcjxfigg}; Dirk Grunwald {Dirk Grunwald Dblpgxdirkgrunwald}
 Kernel-level Scheduling for the Nano-threads Programming Model | Eleftherios D. Polychronopoulos {Eleftherios D. Polychronopoulos Dblpeexgjji}; Xavier Martorell {Xavier Martorell Dblpaexdabg}; Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}; Jesús Labarta {Jesús Labarta Dblpihxejde}; Theodore S. Papatheodorou {Theodore S. Papatheodorou Dblpgfxdjad}; Nacho Navarro {Nacho Navarro Dblpiixggca}
 Scalable On-the-fly Detection of the First Races in Parallel Programs | Jeong-Si Kim {Jeong-Si Kim Dblpefxhfi}; Yong-Kee Jun {Yong-Kee Jun Dblphcxfbb}
-Eliminating Conflict Misses for High Performance Architectures | Gabriel Rivera {Gabriel Rivera Dblphhxdgih}; Chau-Wen Tseng {Chau-Wen Tseng Dblptxchauwentseng}
+@session Prefetching | 
 Prefetching on the Cray-T3E | Matthias M. Müller {Matthias M. Müller Dblpecxcajiyc}; Thomas M. Warschko {Thomas M. Warschko Dblpjaxfcfa}; Walter F. Tichy {Walter F. Tichy Dblptxwalterftichy}
 Characterization and Improvement of Load/Store Cache-based Prefetching | Pablo Ibáñez {Pablo Ibáñez Dblpccxghc}; Víctor Viñals {Víctor Viñals Dblpfcxfbc}; José Luis Briz {José Luis Briz Dblpcgxfff}; María Jesús Garzarán {María Jesús Garzarán Dblpjfxgefb}
 Hardware-driven Prefetching for Pointer Data References | Chi-Hung Chi {Chi-Hung Chi Dblpdbxbaaab}; Chin-Ming Cheung {Chin-Ming Cheung Dblphixbjja}
 Data Prefetching for Software DSMs | Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}; Raquel Pinto {Raquel Pinto Dblpgexecif}; Claudio Luis de Amorim {Claudio Luis de Amorim Dblpafxedj}
+Eliminating Conflict Misses for High Performance Architectures | Gabriel Rivera {Gabriel Rivera Dblphhxdgih}; Chau-Wen Tseng {Chau-Wen Tseng Dblptxchauwentseng}
+@session Interconnection Networks | 
 Depth Contention-free Broadcasting on Torus Networks | Yomin Hou {Yomin Hou Dblpcfxdhcj}; Chien-Min Wang {Chien-Min Wang Dblpajxdjcb}; Lih-Hsing Hsu {Lih-Hsing Hsu Dblpccxbdce}
 OPTNET: A Cost-effective Optical Network for Multiprocessors | Enrique V. Carrera {Enrique V. Carrera Dblpajxjdj}; Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}
 Applying Segment Routing to k-ary n-cube Networks | Cruz Izu {Cruz Izu Dblphaxecfh}; Agustin Arruabarrena {Agustin Arruabarrena Dblpabxehdj}
 Dynamic Load Balancing for Adaptive Meshes Using Symmetric Broadcast Networks | Sajal K. Das {Sajal K. Das Dblpdxsajalkdas}; Daniel J. Harvey {Daniel J. Harvey Dblpjbxgfjh}; Rupak Biswas {Rupak Biswas Dblpbhxcfie}
-Vector Architectures: Past, Present and Future | Roger Espasa {Roger Espasa Dblpdixgdgb}; Mateo Valero {Mateo Valero Dblpvxmateovalero}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+@session Keynote 4 | 
+@keynote Vector Architectures: Past, Present and Future | Roger Espasa {Roger Espasa Dblpdixgdgb}; Mateo Valero {Mateo Valero Dblpvxmateovalero}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+@session Architecture | 
 Kin: A High Performance Asynchronous Processor Architecture | Rakefet Kol {Rakefet Kol Dblphbxfbic}; Ran Ginosar {Ran Ginosar Dblpjcxefj}
 Resource Widening Versus Replication: Limits and Performance-cost Trade-off | David López {David López Dblpafxcgjyb}; Josep Llosa {Josep Llosa Dblpjcxbgbb}; Mateo Valero {Mateo Valero Dblpvxmateovalero}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}
 Utilizing Reuse Information in Data Cache Management | Jude A. Rivers {Jude A. Rivers Dblpadxbjgd}; Edward S. Tam {Edward S. Tam Dblpbfxdhad}; Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}; Edward S. Davidson {Edward S. Davidson Dblpdxesdavidson}; Matthew K. Farrens {Matthew K. Farrens Dblpebxeijj}

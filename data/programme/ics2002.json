@@ -1,0 +1,411 @@
+{
+ "year": 2002,
+ "source": "https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/2002/ics02/program.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "InfiniBand Architecture: Where is it Headed and What will be the Impact on High Performance Computing?",
+     "authors": [
+      "Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Performance Analysis and Prediction for Large-Scale Scientific Applications",
+     "authors": [
+      "Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}",
+      "Harvey J. Wasserman {Harvey J. Wasserman Dblpebxedbc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Embedded wireless networking using Bluetooth and 802.11: state-of-the-art and research challenges",
+     "authors": [
+      "Pravin Bhagwat {Pravin Bhagwat Dblpgjxbfci}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Minimally clocked microprocessor design",
+     "authors": [
+      "Diana Marculescu {Diana Marculescu Dblpfjxchbf}",
+      "David H. Albonesi {David H. Albonesi Dblpeexbgej}",
+      "Pradip Bose {Pradip Bose Dblpcbxegbc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Energy Management for Server Clusters",
+     "authors": [
+      "Ram Rajamony {Ram Rajamony Dblpicxedi}",
+      "Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Can the Earth Simulator Change the Way Humans Think?",
+     "authors": [
+      "Tetsuya Sato {Tetsuya Sato Dblpedxfceg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Architecture I",
+   "chairs": [
+    "John R. Gurd {John R. Gurd Dblpecxdgdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Leveraging cache coherence in active memory systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The architecture of the DIVA processing-in-memory chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Heterogeneous multi-computer system: a new platform for multi-paradigm scientific simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Low Power",
+   "chairs": [
+    "Siddhartha Chatterjee {Siddhartha Chatterjee Dblpcxsiddharthachatterjee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Critical power slope: understanding the runtime effects of frequency scaling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Latency and energy aware value prediction for high-frequency processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-complexity reorder buffer architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks",
+   "chairs": [
+    "Guang R. Gao {Guang R. Gao Dblpgxguangrgao}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A deterministic fault-tolerant and deadlock-free routing protocol in 2-D meshes based on odd-even turn model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A network-failure-tolerant message-passing system for terascale clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Search and replication in unstructured peer-to-peer networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel: Programming Models for Future High Performance Computing Systems",
+   "chairs": [
+    "Hans P. Zima {Hans P. Zima Dblpghxfcff}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Programming Models for Future High Performance Computing Systems",
+     "authors": [
+      "William D. Gropp {William Gropp Dblpgxwilliamgropp}",
+      "John R. Gurd {John R. Gurd Dblpecxdgdc}",
+      "Mary W. Hall {Mary W. Hall Dblphxmarywhall}",
+      "Thomas L. Sterling {Thomas L. Sterling Dblpdexcgdf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Challenges and Opportunities in Autonomic Computing",
+     "authors": [
+      "Alfred Z. Spector {Alfred Z. Spector Dblpsxalfredzspector}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Compilers I",
+   "chairs": [
+    "Robert Schreiber {Robert Schreiber Dblpgjxcchh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A comparative study of modulo scheduling techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Affinity-based cluster assignment for unrolled loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal software pipelining of loops with control flows",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Operating Systems",
+   "chairs": [
+    "Jason Nieh {Jason Nieh Dblpnxjasonnieh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "BProc: the Beowulf distributed process space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DualFS: a new journaling file system without meta-data duplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Markov model prediction of I/O requests for scientific applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active buffering plus compressed migration: an integrated solution to parallel simulations' data transport needs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Wall",
+   "chairs": [
+    "David A. Padua {David A. Padua Dblppxdavidapadua}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Profile-guided post-link stride prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosting trace cache performance with nonhead miss speculation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bloom filtering cache misses for accurate data speculation and prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Execution history guided instruction prefetching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel: Autonomous Space Systems and Supercomputing",
+   "chairs": [
+    "Richard J. Doyle {Richard J. Doyle Dblpbaxbbjh}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Autonomous Space Systems and Supercomputing",
+     "authors": [
+      "James M. Crawford {James M. Crawford Dblpjhxgjib}",
+      "David Curkendall",
+      "Alan G. Ganek {Alan G. Ganek Dblpgaxdhaf}",
+      "Brian C. Williams {Brian C. Williams Dblpddxcbfdyb}",
+      "Paul Zetocha {Paul Zetocha Dblpeaxgaae}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Clustered Approaches to HPC via Commodity HW and SW",
+     "authors": [
+      "David J. Kuck {David J. Kuck Dblpfjxbigh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Architecture II",
+   "chairs": [
+    "Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An interleaved cache clustered VLIW processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dual path instruction processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using predicate path information in hardware to determine true dependences",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel: Dynamic Data Driven Application Systems",
+   "chairs": [
+    "Frederica Darema {Frederica Darema Dblpgfxfcbd}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Dynamic Data Driven Application Systems",
+     "authors": [
+      "Craig C. Douglas {Craig C. Douglas Dblpghxefha}",
+      "Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}",
+      "Nicholas M. Patrikalakis {Nicholas M. Patrikalakis Dblpegxcgej}",
+      "Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Compilers II",
+   "chairs": [
+    "Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compiler supported high-level abstractions for sparse disk-resident datasets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computation regrouping: restructuring programs for temporal data cache locality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Instance-wise points-to analysis for loop-based dependence testing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hybrid analysis: static & dynamic memory reference analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Keshav Pingali {Keshav Pingali Dblphbxfhdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A voxel-based parallel collision detection algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelization and performance of 3D ultrasound imaging beamforming algorithms on modern clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Experiences tuning SMG98: a semicoarsening multigrid benchmark based on the hypre library",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-optimal adaptive control of a large grid application",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbaxbbjh": "10/1197",
+  "Dblpcbxegbc": "21/4612",
+  "Dblpcxsiddharthachatterjee": "c/SiddharthaChatterjee",
+  "Dblpddxcbfdyb": "33/2153-1",
+  "Dblpdexcgdf": "34/2635",
+  "Dblpeaxgaae": "40/6004",
+  "Dblpebxedbc": "41/4312",
+  "Dblpecxdgdc": "42/3632",
+  "Dblpedxfceg": "43/5246",
+  "Dblpeexbgej": "44/1649",
+  "Dblpefxdbh": "45/317",
+  "Dblpegxcgej": "46/2649",
+  "Dblpfjxbigh": "59/1867",
+  "Dblpfjxchbf": "59/2715",
+  "Dblpgaxdhaf": "60/3705",
+  "Dblpgfxfcbd": "65/5213",
+  "Dblpgfxgjad": "65/6903",
+  "Dblpghxefha": "67/4570",
+  "Dblpghxfcff": "67/5255",
+  "Dblpgjxbfci": "69/1528",
+  "Dblpgjxcchh": "69/2277",
+  "Dblpgxguangrgao": "g/GuangRGao",
+  "Dblpgxwilliamgropp": "g/WilliamGropp",
+  "Dblphbxfhdf": "71/5735",
+  "Dblphxmarywhall": "h/MaryWHall",
+  "Dblpicxedi": "82/438",
+  "Dblpifxchcc": "85/2722",
+  "Dblpjhxgjib": "97/6981",
+  "Dblpmxdnmetaxas": "m/DNMetaxas",
+  "Dblpnxalexandrunicolau": "n/AlexandruNicolau",
+  "Dblpnxjasonnieh": "n/JasonNieh",
+  "Dblppxdavidapadua": "p/DavidAPadua",
+  "Dblppxdhabaleswarkpanda": "p/DhabaleswarKPanda",
+  "Dblpsxalfredzspector": "s/AlfredZSpector",
+  "Dblpsxjoelhsaltz": "s/JoelHSaltz"
+ }
+}

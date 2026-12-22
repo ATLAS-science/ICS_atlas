@@ -1,0 +1,494 @@
+{
+ "year": 1999,
+ "source": "https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/1999/allprogram.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "High Performance Computing Using Standard Building Blocks",
+     "authors": [
+      "Richard Wirt {Richard Wirt Dblpccxcefj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fine-grain Parallelism",
+   "chairs": [
+    "Arvind {Arvind Dblpaxarvind}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adding a vector unit to a superscalar processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting SIMD parallelism in DSP and multimedia algorithms using the AltiVec technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving the performance of speculatively parallel applications on the Hydra CMP",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cache Memories",
+   "chairs": [
+    "Mario Mango Furnari {Mario Mango Furnari Dblpahxeaib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The pool of subsectors cache design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Symmetry and performance in consistency protocols",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A locality sensitive multi-module cache with explicit management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling & Communication",
+   "chairs": [
+    "Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A new \"quad-tree-based\" sub-system allocation technique for mesh-connected parallel machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the complexity of list scheduling algorithms for distributed-memory systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication conscious radix sort",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "OS & Runtime Support",
+   "chairs": [
+    "Efthymios Housos {Efthymios Housos Dblpccxcbig}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Eliminating synchronization bottlenecks in object-based programs using adaptive replication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mechanisms and policies for supporting fine-grained cycle stealing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Responsiveness without interrupts",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Branch and Value Prediction Techniques",
+   "chairs": [
+    "Milind Girkar {Milind Girkar Dblpaaxcdad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reducing branch misprediction penalties via dynamic control independence detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Software trace cache",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cyclic dependence based data reference prediction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Instruction Level Distributed Processing",
+     "authors": [
+      "James E. Smith {James E. Smith Dblpbhxbjihyb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Adaptive Caches & Optimization",
+   "chairs": [
+    "Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CACHET: an adaptive cache coherence protocol for distributed shared-memory systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adapting cache line size to application behavior",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing cache misses using hardware and software page placement",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Shared Virtual Memory Systems",
+   "chairs": [
+    "Masaru Kitsuregawa {Masaru Kitsuregawa Dblpkxmasarukitsuregawa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Application scaling under shared virtual memory on a cluster of SMPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shared virtual memory with automatic update support",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Realizing the performance potential of the virtual interface architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Interconnection Networks",
+   "chairs": [
+    "Christos Nikolaou {Christos Nikolaou Dblpeaxegbe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Low-level router design and its impact on supercomputer system performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving the performance of bristled CC-NUMA systems using virtual channels and adaptivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A new method to make communication latency uniform: distributed routing balancing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelizing Compilers",
+   "chairs": [
+    "Utpal Banerjee {Utpal Banerjee Dblphixehcd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "New shape analysis techniques for automatic parallelization of C codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An affine partitioning algorithm to maximize parallelism and minimize communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A graphic parallelizing environment for user-compiler interaction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed & Cluster Computing",
+   "chairs": [
+    "Kai Li {Kai Li Dblplxkailib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic remote memory acquisition for parallel data mining on ATM-connected PC cluster",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel I/O for scientific applications on heterogeneous clusters: a resource-utilization approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The design and evaluation of high performance communication using a Gigabit Ethernet",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Systems: Modeling, Design & Performance",
+   "chairs": [
+    "Monica S. Lam {Monica S. Lam Dblplxmonicaslam}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The scalability of multigrain systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A comparative analysis of four parallelisation schemes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A design analysis of a hybrid technology multithreaded architecture for petaflops scale computation3",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Programming Models",
+   "chairs": [
+    "James C. Browne {James C. Browne Dblpbdxbacc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Thread fork/join techniques for multi-level parallelism exploitation in NUMA multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SMARTS: exploiting temporal locality and parallelism through vertical execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Problem space promotion and its evaluation as a technique for efficient parallel computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Evaluation",
+   "chairs": [
+    "Elias N. Houstis {Elias N. Houstis Dblpffxfgde}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A quantitative architectural evaluation of synchronization algorithms and disciplines on ccNUMA systems: the case of the SGI Origin2000",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A comparison of MPI, SHMEM and cache-coherent shared address space programming models on the SGI Origin2000",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparing the memory system performance of the HP V-class and SGI Origin 2000 multiprocessors using microbenchmarks and scientific applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multithreaded & ILP Architectures",
+   "chairs": [
+    "Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Increasing effective IPC by exploiting distant parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving virtual function call target prediction via dependence-based pre-computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustered speculative multithreaded processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cluster Computing",
+   "chairs": [
+    "Yoichi Muraoka {Yoichi Muraoka Dblpajxec}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast cluster failover using virtual memory-mapped communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance impact of proxies in data intensive client-server applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A comparison of two approaches for independent scaling up of processing and communication capacities in multicomputer networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Instruction-Level Parallelism",
+   "chairs": [
+    "Nicholas P. Carter {Nicholas P. Carter Dblpajxcfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Classifying load and store instructions for memory renaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reorganizing global schedules for register allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource usage models for instruction scheduling: two new models and a classification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Hierarchies",
+   "chairs": [
+    "Wolfgang E. Nagel {Wolfgang E. Nagel Dblpggxeabd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving memory hierarchy performance for irregular applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-level semantic optimization of numerical codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonlinear array layouts for hierarchical memory systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory & Processor Architectures",
+   "chairs": [
+    "Alexander V. Veidenbaum {Alexander V. Veidenbaum Dblpvxalexandervveidenbaum}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Microservers: a new memory semantics for massively parallel computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient management of memory hierarchies in embedded DRAM systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic removal of redundant computations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Hierarchy Optimizations",
+   "chairs": [
+    "Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An experimental evaluation of tiling and shackling for memory hierarchy management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A tile selection algorithm for data locality and cache interference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An integer linear programming approach for optimizing cache locality",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxcdad": "00/2303",
+  "Dblpahxeaib": "07/4081",
+  "Dblpajxcfe": "09/254",
+  "Dblpajxec": "09/42",
+  "Dblpaxarvind": "a/Arvind",
+  "Dblpbdxbacc": "13/1022",
+  "Dblpbhxbjihyb": "17/1987-1",
+  "Dblpccxcbig": "22/2186",
+  "Dblpccxcefj": "22/2459",
+  "Dblpeaxegbe": "40/4614",
+  "Dblpffxfgde": "55/5634",
+  "Dblpgfxgjad": "65/6903",
+  "Dblpggxeabd": "66/4013",
+  "Dblphixehcd": "78/4723",
+  "Dblpkxmasarukitsuregawa": "k/MasaruKitsuregawa",
+  "Dblplxkailib": "l/KaiLi1",
+  "Dblplxmonicaslam": "l/MonicaSLam",
+  "Dblpsxgurindarssohi": "s/GurindarSSohi",
+  "Dblpsxviveksarkar": "s/VivekSarkar",
+  "Dblptxjoseptorrellas": "t/JosepTorrellas",
+  "Dblpvxalexandervveidenbaum": "v/AlexanderVVeidenbaum"
+ }
+}

@@ -3,41 +3,58 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
 # checked 2026-12-21 against OpenAlex (the records of the proceedings): dblp lists every paper
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://web.archive.org/web/2010/http://www.ecse.monash.edu.au/conferences/ics/2003/ics03/program.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 36 papers of the proceedings placed in their sessions, 2 talks only in the programme, 1 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@keynote Keynote: Is there anything more to learn about high performance processors? | James E. Smith {James E. Smith Dblpbhxbjihyb}
+@session Keynote 1 | Kyle A. Gallivan {Kyle A. Gallivan Dblpgxkyleagallivan}
 @keynote Keynote: Wireless networks... what does the future have in store? | Louis Christodoulides {Louis Christodoulides Dblpccxdade}
+@session Processor microarchitecture 1 | James R. Goodman {James R. Goodman Dblpgxjamesrgoodman}
 Selecting long atomic traces for high coverage | Roni Rosner {Roni Rosner Dblpfbxfgdj}; Micha Moffie {Micha Moffie Dblpjaxfhdh}; Yiannakis Sazeides {Yiannakis Sazeides Dblpdixbbda}; Ronny Ronen {Ronny Ronen Dblpacxecji}
 Recycling waste: exploiting wrong-path execution to improve branch prediction | Haitham Akkary {Haitham Akkary Dblpdbxbjfc}; Srikanth T. Srinivasan {Srikanth T. Srinivasan Dblpcbxeahd}; Konrad Lai {Konrad Lai Dblplxkonradlai}
 Partitioned first-level cache design for clustered microarchitectures | Paul Racunas {Paul Racunas Dblpeexffbd}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+@session Compilers 1 | Kleanthis Psarris {Kleanthis Psarris Dblpebxjfj}
 A fast approximate interprocedural analysis for speculative multithreading compilers | Anasua Bhowmik {Anasua Bhowmik Dblpcexdeii}; Manoj Franklin {Manoj Franklin Dblpfxmanojfranklin}
 Compiler support for efficient processing of XML datasets | Xiaogang Li {Xiaogang Li Dblpadxcahiyb}; Renato Ferreira {Renato Ferreira Dblpfxracferreira}; Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}
 A framework for incremental extensible compiler construction | Steven Carroll {Steven Carroll Dblpdexfh}; Constantine D. Polychronopoulos {Constantine D. Polychronopoulos Dblpgcxcgce}
 A performance analysis of the Berkeley UPC compiler | Parry Husbands {Parry Husbands Dblpicxbbej}; Costin Iancu {Costin Iancu Dblpjhxggc}; Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
-@keynote Keynote: Is there anything more to learn about high performance processors? | James E. Smith {James E. Smith Dblpbhxbjihyb}
+@session Panel: Dynamic Data-driven Application Systems | Frederica Darema {Frederica Darema Dblpgfxfcbd}
+@panel Dynamic Data-driven Application Systems | David Evans; Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+@session Keynote 2 | Antonio González {Antonio González Dblpgxantoniogonzalezb}
+@keynote Is There Anything Left to Learn About High Performance Processors? | James E. Smith {James E. Smith Dblpbhxbjihyb}
+@session Power | Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
 A compiler approach for reducing data cache energy | Wei Zhang {Wei Zhang Dblpzxweizhangc}; Mustafa Karaköy {Mustafa Karaköy Dblpdbxbcfb}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Guangyu Chen {Guangyu Chen Dblpcxguangyuchen}
 Conserving disk energy in network servers | Enrique V. Carrera {Enrique V. Carrera Dblpajxjdj}; Eduardo Pinheiro {Eduardo Pinheiro Dblpgfxgccb}; Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}
 PowerHerd: dynamic satisfaction of peak power constraints in interconnection networks | Li Shang {Li Shang Dblpdcxeejc}; Li-Shiuan Peh {Li-Shiuan Peh Dblpigxcbga}; Niraj K. Jha {Niraj K. Jha Dblpjxnirajkjha}
 Predictive dynamic thermal management for multimedia applications | Jayanth Srinivasan {Jayanth Srinivasan Dblphexdddi}; Sarita V. Adve {Sarita V. Adve Dblpjhxebib}
+@session Performance evaluation | Roy Dz-Ching Ju {Roy Ju Dblpjxroydzchingju}
 Evaluation of the memory page migration influence in the system performance: the case of the SGI O2000 | Julita Corbalán {Julita Corbalán Dblpffxgfca}; Xavier Martorell {Xavier Martorell Dblpaexdabg}; Jesús Labarta {Jesús Labarta Dblpihxejde}
 Modeling and optimization of non-blocking checkpointing for optimistic simulation on myrinet clusters | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}; Andrea Santoro {Andrea Santoro Dblpiexegie}
 Performance characteristics of openMP constructs, and application benchmarks on a large symmetric multiprocessor | Nathan R. Fredrickson {Nathan R. Fredrickson Dblpafxfbgb}; Ahmad Afsahi {Ahmad Afsahi Dblpbbxbbbc}; Ying Qian {Ying Qian Dblpbbxbhce}
 Estimating cache misses and locality using stack distances | Calin Cascaval {Calin Cascaval Dblpcxcalincascaval}; David A. Padua {David A. Padua Dblppxdavidapadua}
+@session Processor microarchitecture 2 | David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}
 AEGIS: architecture for tamper-evident and tamper-resistant processing | G. Edward Suh {G. Edward Suh Dblpajxfgfh}; Dwaine Clarke {Dwaine Clarke Dblpihxfjij}; Blaise Gassend {Blaise Gassend Dblpaixbhj}; Marten van Dijk {Marten van Dijk Dblpdcxbdjj}; Srinivas Devadas {Srinivas Devadas Dblpbexdjhd}
 Reducing register ports using delayed write-back queues and operand pre-fetch | Nam Sung Kim {Nam Sung Kim Dblpbixbeac}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
 Predicate prediction for efficient out-of-order execution | Weihaw Chuang {Weihaw Chuang Dblpbixeeai}; Brad Calder {Brad Calder Dblpcxbradcalder}
+@session Compilers 2 | 
 A GSA-based compiler infrastructure to extract parallelism from complex loops | Manuel Arenaz {Manuel Arenaz Dblpbexdfdc}; Juan Touriño {Juan Touriño Dblptxjuantourino}; Ramon Doallo {Ramon Doallo Dblpaexfcga}
 The impact of data dependence analysis on compilation and program parallelization | Kleanthis Psarris {Kleanthis Psarris Dblpebxjfj}; Konstantinos Kyriakopoulos {Konstantinos Kyriakopoulos Dblpdgxfcg}
 Inter-procedural stacked register allocation for itanium® like architecture | Liu Yang {Liu Yang Dblpchxddgh}; Sun Chan {Sun Chan Dblphjxdihc}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}; Roy Ju {Roy Ju Dblpjxroydzchingju}; Guei-Yuan Lueh {Guei-Yuan Lueh Dblpbexggcj}; Zhaoqing Zhang {Zhaoqing Zhang Dblpijxdiae}
+@session Fault tolerance | Claudia Di Napoli {Claudia Di Napoli Dblpaaxfigb}
 Result checking in global computing systems | Cécile Germain-Renaud {Cécile Germain-Renaud Dblpgaxbhdc}; Nathalie Playez {Nathalie Playez Dblpfbxbhgi}
 Collective operations in application-level fault-tolerant MPI | Greg Bronevetsky {Greg Bronevetsky Dblpibxhif}; Daniel Marques {Daniel Marques Dblphexebig}; Keshav Pingali {Keshav Pingali Dblphbxfhdf}; Paul Stodghill {Paul Stodghill Dblpghxefje}
+@session I/O | Claudia Di Napoli {Claudia Di Napoli Dblpaaxfigb}
 Placement of I/O servers to improve parallel I/O performance on switch-based clusters | Jan-Jan Wu {Jan-Jan Wu Dblpijxbjhi}; Da-Wei Wang {Da-Wei Wang Dblpdjxcfdhye}; Yih-Fang Lin {Yih-Fang Lin Dblpjixfihe}
 Profile-guided I/O partitioning | Yijian Wang {Yijian Wang Dblpbbxiaa}; David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}
+@session Parallel architectures | Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
 miNI: reducing network interface memory requirements with dynamic handle lookup | Reza Azimi {Reza Azimi Dblpgcxcgfi}; Angelos Bilas {Angelos Bilas Dblpjgxefhi}
 Inferential queueing and speculative push for reducing critical communication latencies | Ravi Rajwar {Ravi Rajwar Dblpjixgiba}; Alain Kägi {Alain Kägi Dblpgdxbbjb}; James R. Goodman {James R. Goodman Dblpgxjamesrgoodman}
 Automatic fence insertion for shared memory multiprocessing | Xing Fang {Xing Fang Dblpbfxecch}; Jaejin Lee {Jaejin Lee Dblpdaxiia}; Samuel P. Midkiff {Samuel P. Midkiff Dblpjfxcedi}
 High performance RDMA-based MPI implementation over InfiniBand | Jiuxing Liu {Jiuxing Liu Dblphexcge}; Jiesheng Wu {Jiesheng Wu Dblpgexcbeg}; Sushmitha P. Kini {Sushmitha P. Kini Dblpjbxbfdg}; Pete Wyckoff {Pete Wyckoff Dblpbfjxbeid}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
+@session Speculative execution | Allan D. Knies {Allan D. Knies Dblpedxfbg}
 A new speculation technique to optimize floating-point performance while preserving bit-by-bit reproducibility | Mikio Takeuchi {Mikio Takeuchi Dblphexgjgi}; Hideaki Komatsu {Hideaki Komatsu Dblpcbxfcie}; Toshio Nakatani {Toshio Nakatani Dblpfhxggaj}
 Dynamic memory instruction bypassing | Daniel Ortega {Daniel Ortega Dblpgexgjic}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
 Enhancing memory level parallelism via recovery-free value prediction | Huiyang Zhou {Huiyang Zhou Dblpjbxdbbb}; Thomas M. Conte {Thomas M. Conte Dblpjbxbffh}
+@session Applications and problem solving environments | Utpal Banerjee {Utpal Banerjee Dblphixehcd}
 Enhancing scalability of parallel structured AMR calculations | Andrew M. Wissink {Andrew M. Wissink Dblphgxhdc}; David Hysom {David Hysom Dblpbbxdhbh}; Richard D. Hornung {Richard D. Hornung Dblphexdfbf}
 A high performance multi-perspective vision studio | Eugene Borovikov {Eugene Borovikov Dblpbhxdejf}; Alan Sussman {Alan Sussman Dblpsxalansussman}
 Roccom: an object-oriented, data-centric software integration framework for multiphysics simulations | Xiangmin Jiao {Xiangmin Jiao Dblpegxghfe}; Michael T. Campbell {Michael T. Campbell Dblpjaxghbd}; Michael T. Heath {Michael T. Heath Dblpdfxdha}
