@@ -5,8 +5,8 @@ id: physq
 short: "PhysQ"
 name: "Workshop on Physics-Driven Approaches to Quantum Computing"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICS_atlas
-site: https://zebozebo702.github.io/ICS_atlas/physq/
+repo: https://github.com/ATLAS-science/ICS_atlas
+site: https://atlas-science.github.io/ICS_atlas/physq/
 intro: >-
   Every circle is a person who gave a paper or a talk at PhysQ, the Workshop on Physics-Driven Approaches to Quantum Computing:
   a workshop on quantum computers seen from the side of physics: how real devices behave and how to model them.

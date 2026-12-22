@@ -4,8 +4,8 @@ id: ics                        # short id, lower case; ids of papers start with 
 short: "ICS"
 name: "ACM International Conference on Supercomputing"
 edition_word: conference       # "workshop" or "symposium" or "conference"
-repo: https://github.com/ZeboZebo702/ICS_atlas
-site: https://zebozebo702.github.io/ICS_atlas/
+repo: https://github.com/ATLAS-science/ICS_atlas
+site: https://atlas-science.github.io/ICS_atlas/
 intro: >-
   Every circle is a person who wrote at least one paper at ICS, the ACM International Conference on
   Supercomputing: the meeting on very fast computers, how to build them and how to write programs for them.

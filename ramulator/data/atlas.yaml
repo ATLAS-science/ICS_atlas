@@ -5,8 +5,8 @@ id: ramulator
 short: "Ramulator & DRAM Bender"
 name: "Workshop and Tutorial on Ramulator and DRAM Bender"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICS_atlas
-site: https://zebozebo702.github.io/ICS_atlas/ramulator/
+repo: https://github.com/ATLAS-science/ICS_atlas
+site: https://atlas-science.github.io/ICS_atlas/ramulator/
 intro: >-
   Every circle is a person who gave a paper or a talk at Ramulator & DRAM Bender, the Workshop and Tutorial on Ramulator and DRAM Bender:
   a meeting on two free tools for studying computer memory: Ramulator imitates a memory in a program, DRAM Bender tests real memory chips.

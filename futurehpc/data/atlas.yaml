@@ -5,8 +5,8 @@ id: futurehpc
 short: "FutureHPC"
 name: "Workshop on Future HPC Systems: the Challenges of Power-Constrained Performance"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICS_atlas
-site: https://zebozebo702.github.io/ICS_atlas/futurehpc/
+repo: https://github.com/ATLAS-science/ICS_atlas
+site: https://atlas-science.github.io/ICS_atlas/futurehpc/
 intro: >-
   Every circle is a person who gave a paper or a talk at FutureHPC, the Workshop on Future HPC Systems: the Challenges of Power-Constrained Performance:
   a one-time workshop on supercomputers that must stay fast although their electric power is limited.

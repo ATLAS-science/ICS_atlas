@@ -5,8 +5,8 @@ id: sfwqhpc
 short: "SFWQHPC"
 name: "International Workshop on Software Frameworks for Integrating Quantum and HPC Ecosystems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICS_atlas
-site: https://zebozebo702.github.io/ICS_atlas/sfwqhpc/
+repo: https://github.com/ATLAS-science/ICS_atlas
+site: https://atlas-science.github.io/ICS_atlas/sfwqhpc/
 intro: >-
   Every circle is a person who gave a paper or a talk at SFWQHPC, the International Workshop on Software Frameworks for Integrating Quantum and HPC Ecosystems:
   a workshop on programs that let a quantum computer and a supercomputer work together.

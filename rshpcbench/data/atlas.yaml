@@ -5,8 +5,8 @@ id: rshpcbench
 short: "RS-HPCBench"
 name: "Workshop on Reproducible and Sustainable HPC Benchmarking"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICS_atlas
-site: https://zebozebo702.github.io/ICS_atlas/rshpcbench/
+repo: https://github.com/ATLAS-science/ICS_atlas
+site: https://atlas-science.github.io/ICS_atlas/rshpcbench/
 intro: >-
   Every circle is a person who gave a paper or a talk at RS-HPCBench, the Workshop on Reproducible and Sustainable HPC Benchmarking:
   a workshop on measuring supercomputers so that other people can repeat the measurement and get the same result.

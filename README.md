@@ -1,6 +1,6 @@
 # ICS Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/ICS_atlas/**
+**Open the atlas: https://atlas-science.github.io/ICS_atlas/**
 
 A map of the people of **ICS, the ACM International Conference on Supercomputing**: the meeting on very fast
 computers, how to build them and how to write programs for them (for example, how to cut one long calculation
@@ -15,7 +15,7 @@ Click a circle to see the person's papers and co-authors.
 Type a name or a word of a title in the search box.
 
 ICS began in 1987 in Athens and met every year since then: ICS 2026 in Belfast was the 40th. It is not the same
-conference as SC (Supercomputing), which has [an atlas of its own](https://github.com/ZeboZebo702/SC_atlas).
+conference as SC (Supercomputing), which has [an atlas of its own](https://github.com/ATLAS-science/SC_atlas).
 
 ## What is inside
 
@@ -61,13 +61,13 @@ have atlases of their own in other repositories.
 
 | Workshop | Full name | Years | Folder |
 |---|---|---|---|
-| [FutureHPC](https://zebozebo702.github.io/ICS_atlas/futurehpc/) | Workshop on Future HPC Systems: the Challenges of Power-Constrained Performance | 2012 | [`futurehpc/`](futurehpc/) |
-| [SFWQHPC](https://zebozebo702.github.io/ICS_atlas/sfwqhpc/) | International Workshop on Software Frameworks for Integrating Quantum and HPC Ecosystems | 2025 | [`sfwqhpc/`](sfwqhpc/) |
-| [AI4HPCC](https://zebozebo702.github.io/ICS_atlas/ai4hpcc/) | Workshop on AI for High Performance Compiler Construction | 2026 | [`ai4hpcc/`](ai4hpcc/) |
-| [PhysQ](https://zebozebo702.github.io/ICS_atlas/physq/) | Workshop on Physics-Driven Approaches to Quantum Computing | 2026 | [`physq/`](physq/) |
-| [NextAccel](https://zebozebo702.github.io/ICS_atlas/nextaccel/) | International Workshop on Next-generation Accelerators for HPC, Data, and AI | 2026 | [`nextaccel/`](nextaccel/) |
-| [RS-HPCBench](https://zebozebo702.github.io/ICS_atlas/rshpcbench/) | Workshop on Reproducible and Sustainable HPC Benchmarking | 2026 | [`rshpcbench/`](rshpcbench/) |
-| [Ramulator & DRAM Bender](https://zebozebo702.github.io/ICS_atlas/ramulator/) | Workshop and Tutorial on Ramulator and DRAM Bender | 2026 | [`ramulator/`](ramulator/) |
+| [FutureHPC](https://atlas-science.github.io/ICS_atlas/futurehpc/) | Workshop on Future HPC Systems: the Challenges of Power-Constrained Performance | 2012 | [`futurehpc/`](futurehpc/) |
+| [SFWQHPC](https://atlas-science.github.io/ICS_atlas/sfwqhpc/) | International Workshop on Software Frameworks for Integrating Quantum and HPC Ecosystems | 2025 | [`sfwqhpc/`](sfwqhpc/) |
+| [AI4HPCC](https://atlas-science.github.io/ICS_atlas/ai4hpcc/) | Workshop on AI for High Performance Compiler Construction | 2026 | [`ai4hpcc/`](ai4hpcc/) |
+| [PhysQ](https://atlas-science.github.io/ICS_atlas/physq/) | Workshop on Physics-Driven Approaches to Quantum Computing | 2026 | [`physq/`](physq/) |
+| [NextAccel](https://atlas-science.github.io/ICS_atlas/nextaccel/) | International Workshop on Next-generation Accelerators for HPC, Data, and AI | 2026 | [`nextaccel/`](nextaccel/) |
+| [RS-HPCBench](https://atlas-science.github.io/ICS_atlas/rshpcbench/) | Workshop on Reproducible and Sustainable HPC Benchmarking | 2026 | [`rshpcbench/`](rshpcbench/) |
+| [Ramulator & DRAM Bender](https://atlas-science.github.io/ICS_atlas/ramulator/) | Workshop and Tutorial on Ramulator and DRAM Bender | 2026 | [`ramulator/`](ramulator/) |
 
 ## Not in yet
 
@@ -79,7 +79,7 @@ have atlases of their own in other repositories.
 ## One of several conference atlases
 
 This atlas is built with the same tools and the same data format as the other conference atlases
-(for example the [IWLS Authors Atlas](https://github.com/ZeboZebo702/IWLS_ATLAS)). Every build also writes
+(for example the [IWLS Authors Atlas](https://github.com/ATLAS-science/IWLS_ATLAS)). Every build also writes
 [`docs/exchange.json`](docs/exchange.json) in the shared format described in
 [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that a combined atlas can follow one person
 across conferences.
